@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-28T00:22:34.788527+00:00",
+  "updated_at_utc": "2026-12-01T07:29:43.734062+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
       "fetched_at_utc": "2026-11-28T00:11:22.092013+00:00",
@@ -387,88 +387,128 @@
       }
     },
     "96h|\"Bank of Japan\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-11-26T00:40:10.836295+00:00",
+      "fetched_at_utc": "2026-12-01T07:14:47.112869+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.vetogate.com/5777652",
+            "url": "https://www.ammonnews.net/article/1048857",
             "url_mobile": "",
-            "title": "\u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0630\u0647\u0628 \u0627\u0644\u064a\u0648\u0645 \u0641\u064a \u0645\u0635\u0631 \u060c \u0627\u0646\u062e\u0641\u0627\u0636 \u0639\u064a\u0627\u0631\u064a 21 \u064824 \u0648\u0627\u0644\u062c\u0646\u064a\u0647 \u0627\u0644\u0623\u0635\u0641\u0631 \u064a\u062a\u0647\u0627\u0648\u0649",
-            "seendate": "20261125T051500Z",
-            "socialimage": "",
-            "domain": "vetogate.com",
+            "title": "\u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u064a\u0642\u062a\u0631\u0628 \u0645\u0646 \u0623\u0639\u0644\u0649 \u0645\u0633\u062a\u0648\u0649 \u0641\u064a 20 \u0634\u0647\u0631\u0627 | \u0627\u0642\u062a\u0635\u0627\u062f | \u0648\u0643\u0627\u0644\u0629 \u0639\u0645\u0648\u0646 \u0627\u0644\u0627\u062e\u0628\u0627\u0631\u064a\u0629",
+            "seendate": "20261130T064500Z",
+            "socialimage": "https://www.ammonnews.net/image.php?token=96cefdcd0a34cda93c1bc16e1bd8c6f5&size=",
+            "domain": "ammonnews.net",
             "language": "Arabic",
-            "sourcecountry": "Egypt"
+            "sourcecountry": "Jordan"
           },
           {
-            "url": "https://www.thestar.com.my/business/business-news/2026/11/25/japan039s-key-services-inflation-gauge-hits-36-year-high",
+            "url": "https://econotimes.com/BOJ-Says-Japan-Core-Inflation-Could-Exceed-3-Toward-March-2027-1781581",
             "url_mobile": "",
-            "title": "Japan key services inflation gauge hits 36 - year high",
-            "seendate": "20261125T014500Z",
-            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/11/25/4230170.jpg",
-            "domain": "thestar.com.my",
+            "title": "BOJ Says Japan Core Inflation Could Exceed 3 % Toward March 2027",
+            "seendate": "20261130T023000Z",
+            "socialimage": "https://f1.econotimes.com/article-media/articles/8df090a66595b7d3a0004e6bd6dc7a72b46459b7996c9ff10c8a000d3d06cac9.webp",
+            "domain": "econotimes.com",
             "language": "English",
-            "sourcecountry": "Malaysia"
+            "sourcecountry": "United States"
           },
           {
-            "url": "https://www.jcp.or.jp/akahata/aik26/2026-11-24/2026112402_06_0.php",
-            "url_mobile": "",
-            "title": "\u5b9f\u8cea\u5e74\u91d1\u4f4e\u4e0b\u306f\u6df1\u523b / \u53c2\u9662\u8ca1\u91d1\u59d4 \u5c0f\u6c60\u66f8\u8a18\u5c40\u9577\u304c\u8ffd\u53ca | \u3057\u3093\u3076\u3093\u8d64\u65d7\uff5c\u65e5\u672c\u5171\u7523\u515a",
-            "seendate": "20261124T021500Z",
-            "socialimage": "https://www.jcp.or.jp/akahata/web_img/akahata-kakusan.jpg",
-            "domain": "jcp.or.jp",
-            "language": "Japanese",
-            "sourcecountry": "Japan"
+            "url": "https://www.newspim.com/news/view/20261130000206",
+            "url_mobile": "https://m.newspim.com/news/view/20261130000206",
+            "title": "\uc6b0\uc5d0\ub2e4 BOJ \ucd1d\uc7ac , 12\uc6d4 \uae08\ub9ac\uc778\uc0c1 \uc2e0\ud638 \uc904\uae4c ... \uc99d\uc2dc \ubd88\uc548\uc5d0  \uae5c\uc9dd \uc608\uace0  \uc5b4\ub824\uc6cc",
+            "seendate": "20261130T003000Z",
+            "socialimage": "https://img.newspim.com/news/2026/09/18/2609181659570290_319_tc.jpg",
+            "domain": "newspim.com",
+            "language": "Korean",
+            "sourcecountry": "South Korea"
           },
           {
-            "url": "https://akhbaregy.com/2026/11/25/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1%D8%8C-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%B9%D9%8A%D8%A7%D8%B1%D9%8A-2/",
+            "url": "https://dunyanews.tv/en/Business/985621-dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets",
+            "url_mobile": "https://dunyanews.tv/amp/english/985621.php",
+            "title": "Dollar hovers near 20 - month high on AI rally , hawkish Fed bets",
+            "seendate": "20261130T044500Z",
+            "socialimage": "https://img.dunyanews.tv/news/2026/November/11-30-26/news_big_images/985621_88455403.jpg",
+            "domain": "dunyanews.tv",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "https://econotimes.com/Bank-of-Japan-Lists-UEDA-Speech-on-Japan-s-Economy-and-Monetary-Policy-1781567",
             "url_mobile": "",
-            "title": "\u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0630\u0647\u0628 \u0627\u0644\u064a\u0648\u0645 \u0641\u064a \u0645\u0635\u0631 \u060c \u0627\u0646\u062e\u0641\u0627\u0636 \u0639\u064a\u0627\u0631\u064a 21 \u064824 \u0648\u0627\u0644\u062c\u0646\u064a\u0647 \u0627\u0644\u0623\u0635\u0641\u0631 \u064a\u062a\u0647\u0627\u0648\u0649",
-            "seendate": "20261125T051500Z",
-            "socialimage": "",
-            "domain": "akhbaregy.com",
+            "title": "Bank of Japan Lists UEDA Speech on Japan Economy and Monetary Policy",
+            "seendate": "20261130T023000Z",
+            "socialimage": "https://f1.econotimes.com/article-media/articles/642fb814e64db22e501b92a292225dbe0d6af2fd75dc2a9ab094d7d20c350fab.webp",
+            "domain": "econotimes.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+            "url_mobile": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.amp.html",
+            "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+            "seendate": "20261201T033000Z",
+            "socialimage": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_udaivnrymt.jpg",
+            "domain": "oilprice.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://alquds.com/ar/posts/280247",
+            "url_mobile": "",
+            "title": "\u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u064a\u0642\u062a\u0631\u0628 \u0645\u0646 \u0630\u0631\u0648\u0629 20 \u0634\u0647\u0631\u0627\u064b \u0645\u062f\u0641\u0648\u0639\u0627\u064b \u0628\u0637\u0641\u0631\u0629 \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0648\u062a\u0648\u0642\u0639\u0627\u062a \u0627\u0644\u0641\u0627\u0626\u062f\u0629 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a\u0629",
+            "seendate": "20261130T033000Z",
+            "socialimage": "https://cdn.alquds.com/uploads/924ffd85ece305bba239995c563bb11f.jpg",
+            "domain": "alquds.com",
             "language": "Arabic",
-            "sourcecountry": "Saudi Arabia"
+            "sourcecountry": "Israel"
           },
           {
-            "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/bank-japan-likely-lift-rate-2-mid-2027-ex-board-member-says",
-            "url_mobile": "",
-            "title": "Bank of Japan likely to lift rate to 2 % by mid - 2027 , ex - board member says",
-            "seendate": "20261125T014500Z",
-            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/a5e8e025c6ecbb18b06bbad86797eda5f969c483ba7bdaeec3175e922bde14ab?t=og&f=webp",
-            "domain": "businesstimes.com.sg",
+            "url": "https://www.dailysabah.com/business/economy/global-central-banks-pushed-back-into-rate-hikes-amid-energy-crisis",
+            "url_mobile": "https://www.dailysabah.com/business/economy/global-central-banks-pushed-back-into-rate-hikes-amid-energy-crisis/amp",
+            "title": "Global central banks pushed back into rate hikes amid energy crisis",
+            "seendate": "20261129T131500Z",
+            "socialimage": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/29/thumbs/1200x675/472422.jpg",
+            "domain": "dailysabah.com",
             "language": "English",
-            "sourcecountry": "Singapore"
+            "sourcecountry": "Turkey"
           },
           {
-            "url": "https://en.shafaqna.com/494730/japan-services-inflation-jumps-4-2/",
+            "url": "https://econotimes.com/Ueda-Says-BOJ-Will-Continue-Raising-Rates-as-Japan-Unwinds-Easing-1781576",
             "url_mobile": "",
-            "title": "Japan services inflation jumps 4 . 2 % - Shafaqna English | International Shia News & Fatwas",
-            "seendate": "20261125T034500Z",
-            "socialimage": "https://en.shafaqna.com/wp-content/uploads/2026/11/en.shafaqna-Japan-services-inflation-jumps-4.2.jpg",
-            "domain": "en.shafaqna.com",
+            "title": "Ueda Says BOJ Will Continue Raising Rates as Japan Unwinds Easing",
+            "seendate": "20261130T023000Z",
+            "socialimage": "https://f1.econotimes.com/article-media/articles/8df090a66595b7d3a0004e6bd6dc7a72b46459b7996c9ff10c8a000d3d06cac9.webp",
+            "domain": "econotimes.com",
             "language": "English",
-            "sourcecountry": "Saudi Arabia"
+            "sourcecountry": "United States"
           },
           {
-            "url": "https://www.actionforex.com/live-comments/661994-japan-services-producer-prices-jump-4-2-but-freight-costs-drive-much-of-the-surge/",
-            "url_mobile": "",
-            "title": "Japan Services Producer Prices Jump 4 . 2 %, but Freight Costs Drive Much of the Surge",
-            "seendate": "20261125T014500Z",
-            "socialimage": "https://www.actionforex.com/wp-content/uploads/2018/03/f-japan5.jpg",
-            "domain": "actionforex.com",
+            "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+            "url_mobile": "https://www.cnbc.com/amp/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+            "title": "Bank of Japan flags monthly core inflation could exceed 3 % in 2027",
+            "seendate": "20261130T024500Z",
+            "socialimage": "https://image.cnbcfm.com/api/v1/image/108243978-1766106767166-gettyimages-2247129723-JAPAN_BOJ.jpeg?v=1766106864",
+            "domain": "cnbc.com",
             "language": "English",
-            "sourcecountry": "United Kingdom"
+            "sourcecountry": "United States"
           },
           {
-            "url": "https://www.interest.co.nz/economy/141180/eyes-wall-street-japan-inflation-china-foreign-direct-investment-inflows-slow-taiwan",
-            "url_mobile": "",
-            "title": "Breakfast briefing : Waiting for the herd",
-            "seendate": "20261122T184500Z",
+            "url": "https://www.boursorama.com/bourse/actualites/rebond-des-marches-boursiers-asiatiques-nvidia-sous-les-projecteurs-b827d37a020b2ec93ad6e7b24aa0c8f2",
+            "url_mobile": "https://www.boursorama.com/bourse/actualites-amp/rebond-des-marches-boursiers-asiatiques-nvidia-sous-les-projecteurs-b827d37a020b2ec93ad6e7b24aa0c8f2",
+            "title": "Rebond des march\u00e9s boursiers asiatiques , Nvidia sous les projecteurs - 30 / 11 / 2026 \u00e0 06 : 12",
+            "seendate": "20261130T064500Z",
             "socialimage": "",
-            "domain": "interest.co.nz",
-            "language": "English",
-            "sourcecountry": "New Zealand"
+            "domain": "boursorama.com",
+            "language": "French",
+            "sourcecountry": "France"
+          },
+          {
+            "url": "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-nvidia-sous-les-feux-de-la-rampe-c80e9d5c42a1bdb7b7a077f423eed7a8",
+            "url_mobile": "https://www.boursorama.com/bourse/actualites-amp/les-marches-boursiers-asiatiques-rebondissent-nvidia-sous-les-feux-de-la-rampe-c80e9d5c42a1bdb7b7a077f423eed7a8",
+            "title": "Les march\u00e9s boursiers asiatiques rebondissent , Nvidia sous les feux de la rampe - 30 / 11 / 2026 \u00e0 03 : 47",
+            "seendate": "20261130T064500Z",
+            "socialimage": "",
+            "domain": "boursorama.com",
+            "language": "French",
+            "sourcecountry": "France"
           }
         ]
       }
@@ -1028,134 +1068,147 @@
       }
     },
     "96h|\"Swiss National Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-11-28T00:21:46.721031+00:00",
-      "payload": {}
+      "fetched_at_utc": "2026-12-01T07:28:20.441827+00:00",
+      "payload": {
+        "articles": [
+          {
+            "url": "https://www.dailyforex.com/forex-technical-analysis/2026/11/30th-to-4th-december-weekly-pairs-in-focus/252280",
+            "url_mobile": "",
+            "title": "Dollar Holds Firm : Can the Stock Market Rebound Last ? ",
+            "seendate": "20261129T161500Z",
+            "socialimage": "",
+            "domain": "dailyforex.com",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
+          }
+        ]
+      }
     },
     "7d|(\"Switzerland inflation\" OR \"Swiss growth\" OR \"Switzerland GDP\")": {
       "fetched_at_utc": "2026-11-28T00:22:20.439305+00:00",
       "payload": {}
     },
     "96h|\"Bank of England\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-11-28T00:17:33.811149+00:00",
+      "fetched_at_utc": "2026-12-01T07:17:49.491533+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.thetelegraphandargus.co.uk/news/national/26764762.million-homeowners-face-gbp200-jump-monthly-mortgage-payments-next-year/",
+            "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+            "url_mobile": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.amp.html",
+            "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+            "seendate": "20261201T033000Z",
+            "socialimage": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_udaivnrymt.jpg",
+            "domain": "oilprice.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.echo-news.co.uk/news/national/26773809.uk-mortgage-approvals-grow-home-buyers-take-plunge-amid-rising-costs/",
             "url_mobile": "",
-            "title": "A million homeowners face \u00a3200 jump in monthly mortgage payments next year",
-            "seendate": "20261127T004500Z",
-            "socialimage": "https://www.thetelegraphandargus.co.uk/resources/images/21671199.jpg?type=og-image",
-            "domain": "thetelegraphandargus.co.uk",
+            "title": "UK mortgage approvals grow as home buyers  take the plunge  amid rising costs",
+            "seendate": "20261130T113000Z",
+            "socialimage": "https://www.echo-news.co.uk/resources/images/21779022.jpg?type=og-image",
+            "domain": "echo-news.co.uk",
             "language": "English",
             "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.salisburyjournal.co.uk/news/national/26764762.million-homeowners-face-gbp200-jump-monthly-mortgage-payments-next-year/",
-            "url_mobile": "",
-            "title": "A million homeowners face \u00a3200 jump in monthly mortgage payments next year",
-            "seendate": "20261127T001500Z",
-            "socialimage": "https://www.salisburyjournal.co.uk/resources/images/21671199.jpg?type=og-image",
-            "domain": "salisburyjournal.co.uk",
+            "url": "https://www.express.co.uk/finance/personalfinance/2269545/mortgage-warning-one-million-homeowners",
+            "url_mobile": "https://www.express.co.uk/finance/personalfinance/2269545/mortgage-warning-one-million-homeowners/amp",
+            "title": "Mortgage warning as one million homeowners face \u00a3200 bill increase | Personal Finance | Finance",
+            "seendate": "20261129T143000Z",
+            "socialimage": "https://cdn.images.express.co.uk/img/dynamic/23/1200x630/7250196.jpg",
+            "domain": "express.co.uk",
             "language": "English",
             "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.shorouknews.com/news/view.aspx?cdate=27112026&id=446e0cfa-20a8-4111-88d2-6e2d0681fa25",
-            "url_mobile": "",
-            "title": "\u0628\u0646\u0643 \u0625\u0646\u062c\u0644\u062a\u0631\u0627 \u064a\u062d\u0630\u0631 \u0645\u0646 \u0627\u0631\u062a\u0641\u0627\u0639 \u0623\u0642\u0633\u0627\u0637 \u0627\u0644\u0631\u0647\u0646 \u0627\u0644\u0639\u0642\u0627\u0631\u064a \u0644\u0646\u062d\u0648 6 . 5 \u0645\u0644\u064a\u0648\u0646 \u0623\u0633\u0631\u0629 \u062e\u0644\u0627\u0644 3 \u0633\u0646\u0648\u0627\u062a",
-            "seendate": "20261127T063000Z",
-            "socialimage": "https://www.shorouknews.com/uploadedimages/Sections/Politics/original/653060.jpeg",
-            "domain": "shorouknews.com",
-            "language": "Arabic",
-            "sourcecountry": "Egypt"
+            "url": "https://www.dailysabah.com/business/economy/global-central-banks-pushed-back-into-rate-hikes-amid-energy-crisis",
+            "url_mobile": "https://www.dailysabah.com/business/economy/global-central-banks-pushed-back-into-rate-hikes-amid-energy-crisis/amp",
+            "title": "Global central banks pushed back into rate hikes amid energy crisis",
+            "seendate": "20261129T131500Z",
+            "socialimage": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/29/thumbs/1200x675/472422.jpg",
+            "domain": "dailysabah.com",
+            "language": "English",
+            "sourcecountry": "Turkey"
           },
           {
-            "url": "https://defimedia.info/hausse-des-prix-linflation-pourrait-depasser-le-seuil-de-6-au-premier-semestre-2027",
+            "url": "https://www.lemauricien.com/actualites/tour-dhorizon-inflation-et-compensation-salariale/724314/",
             "url_mobile": "",
-            "title": "Hausse des prix : linflation pourrait d\u00e9passer le seuil de 6 % au premier semestre 2027",
-            "seendate": "20261126T051500Z",
-            "socialimage": "https://media.defimedia.info/sites/default/files/2026-11/251126-inflation.jpg",
-            "domain": "defimedia.info",
+            "title": "Tour dhorizon\u00a0 : Inflation et compensation salariale",
+            "seendate": "20261128T144500Z",
+            "socialimage": "https://lmwebstatic.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2026/11/tour-d-horizon-ia-a-maurice-un-debat-salutaire.png",
+            "domain": "lemauricien.com",
             "language": "French",
             "sourcecountry": "Mauritius"
           },
           {
-            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-sees-growing-financial-risks-as-ai-borrowing-surges/articleshow/136206858.cms",
+            "url": "https://www.leicestermercury.co.uk/news/uk-world-news/nationwide-confirms-440m-fairer-share-11259293",
             "url_mobile": "",
-            "title": "Bank of England sees growing financial risks as AI borrowing surges",
-            "seendate": "20261127T033000Z",
-            "socialimage": "https://img.etimg.com/thumb/msid-136188104,width-1200,height-900,imgsize-111854,overlay-etmarkets/articleshow.jpg",
-            "domain": "economictimes.indiatimes.com",
-            "language": "English",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.greenocktelegraph.co.uk/news/national/26764762.million-homeowners-face-gbp200-jump-monthly-mortgage-payments-next-year/",
-            "url_mobile": "",
-            "title": "A million homeowners face \u00a3200 jump in monthly mortgage payments next year",
-            "seendate": "20261126T221500Z",
-            "socialimage": "https://www.greenocktelegraph.co.uk/resources/images/21671199.jpg?type=og-image",
-            "domain": "greenocktelegraph.co.uk",
+            "title": "Nationwide confirms \u00a3440m Fairer Share payment for 4 million customers",
+            "seendate": "20261128T071500Z",
+            "socialimage": "https://i2-prod.nottinghampost.com/news/uk-world-news/article11259292.ece/ALTERNATES/s1200/0_nationwide.jpg",
+            "domain": "leicestermercury.co.uk",
             "language": "English",
             "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.asianimage.co.uk/news/national/26764762.million-homeowners-face-gbp200-jump-monthly-mortgage-payments-next-year/",
+            "url": "https://www.aol.co.uk/articles/mortgage-warning-one-million-homeowners-140800000.html",
             "url_mobile": "",
-            "title": "A million homeowners face \u00a3200 jump in monthly mortgage payments next year",
-            "seendate": "20261126T221500Z",
-            "socialimage": "https://www.asianimage.co.uk/resources/images/21671199.jpg?type=og-image",
-            "domain": "asianimage.co.uk",
+            "title": "Mortgage warning as one million homeowners face \u00a3200 monthly bill increase",
+            "seendate": "20261129T144500Z",
+            "socialimage": "https://hermes.media.transform.aol.com/a30187aa76e4731e51116c0df9115bac323af403/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/29/484cddae-bf6d-3b83-a45f-3fcad5931c25/cc28d5e3-ed43-4eaa-8849-65499706018c.jpg",
+            "domain": "aol.co.uk",
             "language": "English",
             "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.heraldseries.co.uk/news/national/26764762.million-homeowners-face-gbp200-jump-monthly-mortgage-payments-next-year/",
+            "url": "https://www.cityam.com/high-mortgage-rates-to-push-house-prices-to-25-year-low/",
             "url_mobile": "",
-            "title": "A million homeowners face \u00a3200 jump in monthly mortgage payments next year",
-            "seendate": "20261127T004500Z",
-            "socialimage": "https://www.heraldseries.co.uk/resources/images/21671199.jpg?type=og-image",
-            "domain": "heraldseries.co.uk",
+            "title": "High mortgage rates to push house prices to 25 - year low",
+            "seendate": "20261130T041500Z",
+            "socialimage": "https://www.cityam.com/wp-content/uploads/2021/11/The-Steady-Increase-In-House-Prices-Slows-Down-In-December-95444488-scaled-1-e1680259813926.jpg",
+            "domain": "cityam.com",
             "language": "English",
             "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.kidderminstershuttle.co.uk/news/national/26764762.million-homeowners-face-gbp200-jump-monthly-mortgage-payments-next-year/",
+            "url": "https://www.currencynews.co.uk/forecast/20261128-47867_pound-to-euro-forecast-gbp-recovers-but-bny-warns-of-reversal-risk.html",
             "url_mobile": "",
-            "title": "A million homeowners face \u00a3200 jump in monthly mortgage payments next year",
-            "seendate": "20261127T004500Z",
-            "socialimage": "https://www.kidderminstershuttle.co.uk/resources/images/21671199.jpg?type=og-image",
-            "domain": "kidderminstershuttle.co.uk",
+            "title": "Pound - to - Euro Forecast : GBP Recovers but BNY Warns of Reversal Risk",
+            "seendate": "20261128T173000Z",
+            "socialimage": "",
+            "domain": "currencynews.co.uk",
             "language": "English",
             "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.brentwoodlive.co.uk/news/national/26764762.million-homeowners-face-gbp200-jump-monthly-mortgage-payments-next-year/",
+            "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
             "url_mobile": "",
-            "title": "A million homeowners face \u00a3200 jump in monthly mortgage payments next year",
-            "seendate": "20261127T004500Z",
-            "socialimage": "https://www.brentwoodlive.co.uk/resources/images/21671199.jpg?type=og-image",
-            "domain": "brentwoodlive.co.uk",
+            "title": "  Big bang  reform of united kingdom electricity prices needed to revive industry , firms say | Manufacturing sector",
+            "seendate": "20261129T144500Z",
+            "socialimage": "https://i.guim.co.uk/img/media/2392e781bcf08b221e2140bf7642849901a7a97f/582_27_2418_1934/master/2418.jpg?&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4aa2b3254fab6b73e8ac7bc4ddce2916",
+            "domain": "theguardian.com",
             "language": "English",
             "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.hamhigh.co.uk/news/national/26764762.million-homeowners-face-gbp200-jump-monthly-mortgage-payments-next-year/",
+            "url": "https://www.aol.co.uk/articles/big-bang-reform-uk-electricity-140012000.html",
             "url_mobile": "",
-            "title": "A million homeowners face \u00a3200 jump in monthly mortgage payments next year",
-            "seendate": "20261127T014500Z",
-            "socialimage": "https://www.hamhigh.co.uk/resources/images/21671199.jpg?type=og-image",
-            "domain": "hamhigh.co.uk",
+            "title": "  Big bang  reform of united kingdom electricity prices needed to revive industry , firms say",
+            "seendate": "20261129T143000Z",
+            "socialimage": "https://hermes.media.static.aol.com/media/2026/11/29/f27b3e2c-8595-3cd2-891b-9cbb0ad96456/2d3b8fe1-a430-4e4c-a9be-75fd94a72624.jpg",
+            "domain": "aol.co.uk",
             "language": "English",
             "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.basingstokegazette.co.uk/news/national/26764762.million-homeowners-face-gbp200-jump-monthly-mortgage-payments-next-year/",
+            "url": "https://www.worcesternews.co.uk/news/national/26773809.uk-mortgage-approvals-grow-home-buyers-take-plunge-amid-rising-costs/",
             "url_mobile": "",
-            "title": "A million homeowners face \u00a3200 jump in monthly mortgage payments next year",
-            "seendate": "20261127T003000Z",
-            "socialimage": "https://www.basingstokegazette.co.uk/resources/images/21671199.jpg?type=og-image",
-            "domain": "basingstokegazette.co.uk",
+            "title": "UK mortgage approvals grow as home buyers  take the plunge  amid rising costs",
+            "seendate": "20261130T113000Z",
+            "socialimage": "https://www.worcesternews.co.uk/resources/images/21779022.jpg?type=og-image",
+            "domain": "worcesternews.co.uk",
             "language": "English",
             "sourcecountry": "United Kingdom"
           }
@@ -1458,7 +1511,7 @@
       }
     },
     "96h|\"European Central Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-11-28T00:16:14.957296+00:00",
+      "fetched_at_utc": "2026-12-01T07:16:08.504440+00:00",
       "payload": {
         "articles": [
           {
@@ -1472,114 +1525,114 @@
             "sourcecountry": "Greece"
           },
           {
-            "url": "https://www.newsit.gr/oikonomia/finance/i-ekt-synedriazei-me-to-vlemma-stis-ayksiseis-epitokion-eksetazetai-i-anatheorisi-ton-provlepseon-gia-to-2027/4831456/",
-            "url_mobile": "https://www.newsit.gr/oikonomia/finance/i-ekt-synedriazei-me-to-vlemma-stis-ayksiseis-epitokion-eksetazetai-i-anatheorisi-ton-provlepseon-gia-to-2027/4831456/amp/",
-            "title": "\u0397 \u0395\u039a\u03a4 \u03c3\u03c5\u03bd\u03b5\u03b4\u03c1\u03b9\u03ac\u03b6\u03b5\u03b9 \u03bc\u03b5 \u03c4\u03bf \u03b2\u03bb\u03ad\u03bc\u03bc\u03b1 \u03c3\u03c4\u03b9\u03c2 \u03b1\u03c5\u03be\u03ae\u03c3\u03b5\u03b9\u03c2 \u03b5\u03c0\u03b9\u03c4\u03bf\u03ba\u03af\u03c9\u03bd - \u0395\u03be\u03b5\u03c4\u03ac\u03b6\u03b5\u03c4\u03b1\u03b9 \u03b7 \u03b1\u03bd\u03b1\u03b8\u03b5\u03ce\u03c1\u03b7\u03c3\u03b7 \u03c4\u03c9\u03bd \u03c0\u03c1\u03bf\u03b2\u03bb\u03ad\u03c8\u03b5\u03c9\u03bd \u03b3\u03b9\u03b1 \u03c4\u03bf 2027",
-            "seendate": "20261125T141500Z",
-            "socialimage": "https://www.newsit.gr/wp-content/uploads/2026/11/ecb-frankfurt-reuters-scaled-1-1-2-1200x630.jpg",
-            "domain": "newsit.gr",
+            "url": "https://www.prvnizpravy.cz/zpravy/byznys/ecb-meni-polovinu-vedeni-statni-dluhy-komplikuji-boj-s-inflaci/",
+            "url_mobile": "",
+            "title": "Prvn\u00ed zpr\u00e1vy - Dom\u00e1c\u00ed - ECB m\u011bn\u00ed polovinu veden\u00ed . St\u00e1tn\u00ed dluhy komplikuj\u00ed boj s inflac\u00ed",
+            "seendate": "20261128T083000Z",
+            "socialimage": "https://www.prvnizpravy.cz/repository/zpravy/6e90a2de-ea70-11f1-a124-525400759392.jpg",
+            "domain": "prvnizpravy.cz",
+            "language": "Czech",
+            "sourcecountry": "Czech Republic"
+          },
+          {
+            "url": "https://www.kathimerini.gr/economy/international/564619042/frenarei-o-plithorismos-se-gallia-kai-ispania/",
+            "url_mobile": "",
+            "title": "\u03a6\u03c1\u03b5\u03bd\u03ac\u03c1\u03b5\u03b9 \u03bf \u03c0\u03bb\u03b7\u03b8\u03c9\u03c1\u03b9\u03c3\u03bc\u03cc\u03c2 \u03c3\u03b5 \u0393\u03b1\u03bb\u03bb\u03af\u03b1 \u03ba\u03b1\u03b9 \u0399\u03c3\u03c0\u03b1\u03bd\u03af\u03b1",
+            "seendate": "20261128T063000Z",
+            "socialimage": "https://www.kathimerini.gr/wp-content/uploads/2026/11/swm-shutterstock_2534900201-scaled-1-1-1200x630.jpg",
+            "domain": "kathimerini.gr",
             "language": "Greek",
             "sourcecountry": "Greece"
           },
           {
-            "url": "https://hnonline.sk/komentare/komentare/96315464-ceny-ropy-klesli-sadzby-ecb-vsak-este-pojdu-nahor",
+            "url": "https://www.rte.ie/news/business/2026/1126/1600792-pablo-hernandez-de-cos-backgrounder/",
             "url_mobile": "",
-            "title": "Ceny ropy klesli , sadzby ECB v\u0161ak e\u0161te p\u00f4jdu nahor",
-            "seendate": "20261127T004500Z",
-            "socialimage": "https://static.hnonline.sk/images/slike/2026/11/26/2269959.jpg",
-            "domain": "hnonline.sk",
-            "language": "Slovak",
-            "sourcecountry": "Slovak Republic"
+            "title": "ECB turns to crisis veteran De Cos as new strains loom",
+            "seendate": "20261128T014500Z",
+            "socialimage": "https://www.rte.ie/images/00254073-1600.jpg",
+            "domain": "rte.ie",
+            "language": "English",
+            "sourcecountry": "Ireland"
           },
           {
-            "url": "https://naslovi.net/2026-11-26/euronews/stizu-lose-vesti-za-gradjane-sa-kreditima-u-evrima-zvanicnici-evropske-centralne-banke-najavili-novi-potez-u-decembru/42655629",
-            "url_mobile": "",
-            "title": "Sti\u017eu lo\u0161e vesti za gra\u0111ane sa kreditima u evrima : Zvani\u010dnici Evropske centralne banke najavili novi potez u decembru",
-            "seendate": "20261126T061500Z",
-            "socialimage": "https://www.euronews.rs/data/images/2026-11-03/458052_jutro-cl-f-s1c3-20261103-072245-p-frame-60781_gd.jpeg",
-            "domain": "naslovi.net",
-            "language": "Serbian",
-            "sourcecountry": "Serbia"
-          },
-          {
-            "url": "https://www.vetogate.com/5777652",
-            "url_mobile": "",
-            "title": "\u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0630\u0647\u0628 \u0627\u0644\u064a\u0648\u0645 \u0641\u064a \u0645\u0635\u0631 \u060c \u0627\u0646\u062e\u0641\u0627\u0636 \u0639\u064a\u0627\u0631\u064a 21 \u064824 \u0648\u0627\u0644\u062c\u0646\u064a\u0647 \u0627\u0644\u0623\u0635\u0641\u0631 \u064a\u062a\u0647\u0627\u0648\u0649",
-            "seendate": "20261125T051500Z",
-            "socialimage": "",
-            "domain": "vetogate.com",
-            "language": "Arabic",
-            "sourcecountry": "Egypt"
-          },
-          {
-            "url": "https://www.clickondetroit.com/business/2026/11/26/leaders-choose-spains-former-central-bank-head-as-next-european-central-bank-president/",
-            "url_mobile": "",
-            "title": "Leaders choose Spain former central bank head as next European Central Bank president",
-            "seendate": "20261126T194500Z",
-            "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/SJSZ2K5XKVGK5N5TAIHZSYIINQ.jpg?api_key=clickondetroit_06f87fefb2123598",
-            "domain": "clickondetroit.com",
+            "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+            "url_mobile": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.amp.html",
+            "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+            "seendate": "20261201T033000Z",
+            "socialimage": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_udaivnrymt.jpg",
+            "domain": "oilprice.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "https://www.shorouknews.com/news/view.aspx?cdate=27112026&id=333820bc-d6f0-4ae9-a58e-557a20436c13",
+            "url": "https://www.moravskoslezskenovinky.cz/zpravy/byznys/ecb-meni-polovinu-vedeni-statni-dluhy-komplikuji-boj-s-inflaci/",
             "url_mobile": "",
-            "title": "\u0627\u0631\u062a\u0641\u0627\u0639 \u062a\u0643\u0627\u0644\u064a\u0641 \u0627\u0644\u0645\u0639\u064a\u0634\u0629 \u0641\u064a \u0628\u0631\u064a\u0637\u0627\u0646\u064a\u0627 \u064a\u0636\u063a\u0637 \u0639\u0644\u0649 \u0627\u0644\u062c\u0646\u064a\u0647 \u0627\u0644\u0625\u0633\u062a\u0631\u0644\u064a\u0646\u064a \u0623\u0645\u0627\u0645 \u0627\u0644\u064a\u0648\u0631\u0648",
-            "seendate": "20261127T063000Z",
-            "socialimage": "https://www.shorouknews.com/uploadedimages/Sections/Egypt/original/5454645654645654.JPG",
-            "domain": "shorouknews.com",
-            "language": "Arabic",
-            "sourcecountry": "Egypt"
+            "title": "Moravskoslezsk\u00e9 novinky - Dom\u00e1c\u00ed - ECB m\u011bn\u00ed polovinu veden\u00ed . St\u00e1tn\u00ed dluhy komplikuj\u00ed boj s inflac\u00ed",
+            "seendate": "20261128T071500Z",
+            "socialimage": "https://www.moravskoslezskenovinky.cz/repository/zpravy/6e90a2de-ea70-11f1-a124-525400759392.jpg",
+            "domain": "moravskoslezskenovinky.cz",
+            "language": "Czech",
+            "sourcecountry": "Czech Republic"
           },
           {
-            "url": "http://www.thegazette.com/news/world/leaders-choose-spains-former-central-bank-head-as-next-european-central-bank-president/article_f89b53fe-f343-510e-9932-c7d4389e101e.html",
+            "url": "https://www.pardubickenovinky.cz/zpravy/byznys/ecb-meni-polovinu-vedeni-statni-dluhy-komplikuji-boj-s-inflaci/",
             "url_mobile": "",
-            "title": "Leaders choose Spain former central bank head as next European Central Bank president",
-            "seendate": "20261126T194500Z",
-            "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/2/9d/29d6f745-5166-5780-bf1b-4f808bbdc2b2/6b085975e7933.image.jpg?crop=5500%2C2888%2C0%2C389",
-            "domain": "thegazette.com",
+            "title": "Pardubick\u00e9 novinky - Dom\u00e1c\u00ed - ECB m\u011bn\u00ed polovinu veden\u00ed . St\u00e1tn\u00ed dluhy komplikuj\u00ed boj s inflac\u00ed",
+            "seendate": "20261128T071500Z",
+            "socialimage": "https://www.pardubickenovinky.cz/repository/zpravy/6e90a2de-ea70-11f1-a124-525400759392.jpg",
+            "domain": "pardubickenovinky.cz",
+            "language": "Czech",
+            "sourcecountry": "Czech Republic"
+          },
+          {
+            "url": "https://www.dailysabah.com/business/economy/global-central-banks-pushed-back-into-rate-hikes-amid-energy-crisis",
+            "url_mobile": "https://www.dailysabah.com/business/economy/global-central-banks-pushed-back-into-rate-hikes-amid-energy-crisis/amp",
+            "title": "Global central banks pushed back into rate hikes amid energy crisis",
+            "seendate": "20261129T131500Z",
+            "socialimage": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/11/29/thumbs/1200x675/472422.jpg",
+            "domain": "dailysabah.com",
+            "language": "English",
+            "sourcecountry": "Turkey"
+          },
+          {
+            "url": "https://www.valuewalk.com/ecb-survey-inflation-expectations-3-5-percent/",
+            "url_mobile": "",
+            "title": "ECB survey : euro area one - year inflation expectations rise to 3 . 5 % in October",
+            "seendate": "20261129T091500Z",
+            "socialimage": "https://www.valuewalk.com/wp-content/uploads/2026/11/senseserp-1795939664.jpg",
+            "domain": "valuewalk.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "https://www.edaily.co.kr/News/Read?newsId=01184086645649984&mediaCodeNo=257",
-            "url_mobile": "https://m.edaily.co.kr/News/Read?newsId=01184086645649984 eNo=257",
-            "title": "ECB \ucc28\uae30 \ucd1d\uc7ac\uc5d0  \ube44\ub458\uae30\ud30c  \uc2a4\ud398\uc778 \ub370\ucf54\uc2a4",
-            "seendate": "20261126T221500Z",
-            "socialimage": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/11/PS26112700071.jpg",
-            "domain": "edaily.co.kr",
-            "language": "Korean",
-            "sourcecountry": "South Korea"
+            "url": "https://www.beritasatu.com/ekonomi/3045101/window-dressing-berpeluang-dorong-ihsg-ke-level-5500",
+            "url_mobile": "",
+            "title": "Window Dressing Berpeluang Dorong IHSG ke Level 5 . 500",
+            "seendate": "20261201T043000Z",
+            "socialimage": "https://img2.beritasatu.com/cache/beritasatu/960x620-w/2026/11/1794833723-4997x3334.webp",
+            "domain": "beritasatu.com",
+            "language": "Indonesian",
+            "sourcecountry": "Indonesia"
           },
           {
-            "url": "https://www.freemalaysiatoday.com/category/business/2026/11/25/dollar-takes-breather-ahead-of-us-data-on-fed-path",
+            "url": "https://www.tanea.gr/2026/11/28/economy/diethni/ta-kratika-omologa-epistrefoun-to-fthinotero-petrelaio-kai-oi-fovoi-gia-tin-texniti-noimosyni-allazoun-tis-agores/",
             "url_mobile": "",
-            "title": "Dollar takes breather ahead of US data on Fed path",
-            "seendate": "20261125T031500Z",
-            "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2022/11/US-dollar-frepik.jpg",
-            "domain": "freemalaysiatoday.com",
-            "language": "English",
-            "sourcecountry": "Malaysia"
+            "title": "\u03a4\u03b1 \u03ba\u03c1\u03b1\u03c4\u03b9\u03ba\u03ac \u03bf\u03bc\u03cc\u03bb\u03bf\u03b3\u03b1 \u03b5\u03c0\u03b9\u03c3\u03c4\u03c1\u03ad\u03c6\u03bf\u03c5\u03bd : \u03a4\u03bf \u03c6\u03b8\u03b7\u03bd\u03cc\u03c4\u03b5\u03c1\u03bf \u03c0\u03b5\u03c4\u03c1\u03ad\u03bb\u03b1\u03b9\u03bf \u03ba\u03b1\u03b9 \u03bf\u03b9 \u03c6\u03cc\u03b2\u03bf\u03b9 \u03b3\u03b9\u03b1 \u03c4\u03b7\u03bd \u03c4\u03b5\u03c7\u03bd\u03b7\u03c4\u03ae \u03bd\u03bf\u03b7\u03bc\u03bf\u03c3\u03cd\u03bd\u03b7 \u03b1\u03bb\u03bb\u03ac\u03b6\u03bf\u03c5\u03bd \u03c4\u03b9\u03c2 \u03b1\u03b3\u03bf\u03c1\u03ad\u03c2",
+            "seendate": "20261128T194500Z",
+            "socialimage": "https://www.tanea.gr/app/uploads/2026/11/omologa-1-768x403.jpg",
+            "domain": "tanea.gr",
+            "language": "Greek",
+            "sourcecountry": "Greece"
           },
           {
-            "url": "https://www.aol.com/articles/dollar-takes-breather-ahead-us-011916000.html",
-            "url_mobile": "",
-            "title": "Dollar takes breather ahead of US data on Fed path ; Aussie jumps on CPI",
-            "seendate": "20261125T023000Z",
-            "socialimage": "https://hermes.media.transform.aol.com/71cf55439ce4fd64c2c105d347f1275550ecd07b/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/25/c1efe2c4-6655-3122-b401-6e9547718951/1b4ba2d8-0cbb-417e-86ad-6272312cf190.jpg",
-            "domain": "aol.com",
+            "url": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/charting-global-economy-india-manufacturing-leads-as-private-sector-growth-holds-steady/articleshow/136258914.cms",
+            "url_mobile": "https://m.economictimes.com/small-biz/trade/exports/insights/charting-global-economy-india-manufacturing-leads-as-private-sector-growth-holds-steady/amp_articleshow/136258914.cms",
+            "title": "Charting global economy : India manufacturing leads as private sector growth holds steady",
+            "seendate": "20261129T041500Z",
+            "socialimage": "https://img.etimg.com/thumb/msid-136258929,width-1200,height-900,imgsize-117788,overlay-etrise/articleshow.jpg",
+            "domain": "economictimes.indiatimes.com",
             "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "https://www.hellenicshippingnews.com/ecb-expected-to-hike-rates-by-25bps-next-month/",
-            "url_mobile": "",
-            "title": "ECB Expected to Hike Rates by 25bps Next Month | Hellenic Shipping News Worldwide",
-            "seendate": "20261126T194500Z",
-            "socialimage": "",
-            "domain": "hellenicshippingnews.com",
-            "language": "English",
-            "sourcecountry": "China"
+            "sourcecountry": "India"
           }
         ]
       }
@@ -1602,7 +1655,7 @@
       }
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:snb.ch": {
-      "fetched_at_utc": "2026-11-28T00:22:34.788509+00:00",
+      "fetched_at_utc": "2026-12-01T07:29:43.734043+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:financialmarkets.bnm.gov.my": {
