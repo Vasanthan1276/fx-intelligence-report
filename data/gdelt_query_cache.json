@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-01T07:29:43.734062+00:00",
+  "updated_at_utc": "2026-12-02T14:18:31.657228+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
       "fetched_at_utc": "2026-11-28T00:11:22.092013+00:00",
@@ -256,138 +256,138 @@
       }
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:federalreserve.gov": {
-      "fetched_at_utc": "2026-11-26T00:38:36.733246+00:00",
+      "fetched_at_utc": "2026-12-02T14:04:25.209226+00:00",
       "payload": {}
     },
     "96h|\"Japanese yen\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-11-28T00:13:42.182449+00:00",
+      "fetched_at_utc": "2026-12-02T14:05:37.365004+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollars-riyal-dirham-euro-24-november-2026/",
+            "url": "https://www.arthosuchak.com/archives/984542/%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%B0-%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A6%AE%E0%A7%87/",
             "url_mobile": "",
-            "title": "Currency exchange rates in Pakistan today : Dollars , Riyal , Dirham & Euro 24 November 2026",
-            "seendate": "20261124T071500Z",
-            "socialimage": "https://pakobserver.net/wp-content/uploads/2026/10/currency-exchange-rates-in-pakistan-today-27-october-2026-pakobserver-784222.jpg",
+            "title": "\u09a1\u09b2\u09be\u09b0\u09c7\u09b0 \u09a6\u09b0 \u0985\u09aa\u09b0\u09bf\u09ac\u09b0\u09cd\u09a4\u09bf\u09a4 , \u0995\u09ae\u09c7\u099b\u09c7 \u0987\u0989\u09b0\u09cb - \u09aa\u09be\u0989\u09a8\u09cd\u09a1\u09c7\u09b0 \u09a6\u09be\u09ae",
+            "seendate": "20261129T071500Z",
+            "socialimage": "https://www.arthosuchak.com/wp-content/uploads/2024/02/dollarS.jpg",
+            "domain": "arthosuchak.com",
+            "language": "Bengali",
+            "sourcecountry": "Bangladesh"
+          },
+          {
+            "url": "https://dailytimes.com.pk/1589977/rupee-gains-ground-against-dollar-21/",
+            "url_mobile": "",
+            "title": "Rupee gains ground against dollar",
+            "seendate": "20261202T024500Z",
+            "socialimage": "https://dailytimes.com.pk/assets/uploads/2026/12/dolllerrr.jpg",
+            "domain": "dailytimes.com.pk",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollars-riyal-dirham-euro-2-december-2026/",
+            "url_mobile": "",
+            "title": "Currency exchange rates in Pakistan today : Dollars , Riyal , Dirham & Euro 2 December 2026",
+            "seendate": "20261202T043000Z",
+            "socialimage": "https://pakobserver.net/wp-content/uploads/2023/12/today-s-currency-exchange-rates-in-pakistan-dollar-euro-pound-riyal-rates-on-may-25-2023-1684987420-6451.jpg",
             "domain": "pakobserver.net",
             "language": "English",
             "sourcecountry": "Pakistan"
           },
           {
-            "url": "https://www.freemalaysiatoday.com/category/business/2026/11/27/ringgit-opens-flat-against-us-dollar-22",
+            "url": "https://english.news.cn/20261130/02cb5e2919f54756bc60e472766469fd/c.html",
             "url_mobile": "",
-            "title": "Ringgit opens flat against US dollar",
-            "seendate": "20261127T014500Z",
-            "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/03/e4a6c1dd-us-vs-ringgit_flat-d2-2024.webp",
+            "title": "Market exchange rates in China -- Nov . 30 - Xinhua",
+            "seendate": "20261130T033000Z",
+            "socialimage": "",
+            "domain": "english.news.cn",
+            "language": "English",
+            "sourcecountry": ""
+          },
+          {
+            "url": "https://www.tarunmitra.in/business/rupee-weakened-to-9283-due-to-rise-in-dollar-and/article-174726",
+            "url_mobile": "",
+            "title": "\u0921\u0949\u0932\u0930 \u0914\u0930 \u0915\u091a\u094d\u091a\u0947 \u0924\u0947\u0932 \u0915\u0940 \u0924\u0947\u091c\u0940 \u0938\u0947 \u0930\u0941\u092a\u092f\u093e \u0915\u092e\u091c\u094b\u0930 , 92 . 83 \u0915\u0947 \u0938\u094d\u0924\u0930 \u092a\u0930 \u092a\u0939\u0941\u0902\u091a\u093e",
+            "seendate": "20261202T063000Z",
+            "socialimage": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/8f60f841156b5eabbb70ca699d0d26a0_1000644695.jpg",
+            "domain": "tarunmitra.in",
+            "language": "Hindi",
+            "sourcecountry": "India"
+          },
+          {
+            "url": "https://www.poslovni.hr/financije/dolar-prema-kosarici-valuta-ojacao-peti-tjedan-zaredom-4566414",
+            "url_mobile": "",
+            "title": "Dolar prema ko\u0161arici valuta oja\u010dao peti tjedan zaredom",
+            "seendate": "20261129T124500Z",
+            "socialimage": "https://www.poslovni.hr/wp-content/uploads/2026/11/2026-11-27T083611Z_1329322018_RC28BKA2KV6J_RTRMADP_3_INDIA-DEBT-DOLLAR-BONDS-1600x1000.jpg",
+            "domain": "poslovni.hr",
+            "language": "Croatian",
+            "sourcecountry": "Croatia"
+          },
+          {
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/01/ringgit-opens-flat-amid-hawkish-fed-expectations",
+            "url_mobile": "",
+            "title": "Ringgit opens flat amid hawkish Fed expectations",
+            "seendate": "20261201T023000Z",
+            "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2024/07/75259d30-ringgit-flat-new-090724-1.webp",
             "domain": "freemalaysiatoday.com",
             "language": "English",
             "sourcecountry": "Malaysia"
           },
           {
-            "url": "https://www.naftemporiki.gr/finance/markets/2193791/taseis-anakampsis-gia-to-eyro-2/",
+            "url": "https://www.thestar.com.my/business/business-news/2026/11/30/ringgit-opens-higher-vs-major-currencies-flat-against-us",
             "url_mobile": "",
-            "title": "\u03a4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03bd\u03ac\u03ba\u03b1\u03bc\u03c8\u03b7\u03c2 \u03b3\u03b9\u03b1 \u03c4\u03bf \u03b5\u03c5\u03c1\u03ce",
-            "seendate": "20261125T054500Z",
-            "socialimage": "https://www.naftemporiki.gr/wp-content/uploads/2026/01/dolario_ametablito.jpg",
-            "domain": "naftemporiki.gr",
-            "language": "Greek",
-            "sourcecountry": "Greece"
-          },
-          {
-            "url": "https://www.guampdn.com/news/hard-month-for-guam-tourism-data-shows-rocky-start-to-fy-2027/article_f62ce9cc-01c2-417b-a90d-3c3116d02cbb.html",
-            "url_mobile": "",
-            "title": "  Hard month for Guam tourism : Data shows rocky start to FY 2027",
-            "seendate": "20261124T021500Z",
-            "socialimage": "https://bloximages.newyork1.vip.townnews.com/guampdn.com/content/tncms/assets/v3/editorial/1/53/1535f39d-e311-4bf1-a340-03db31dfc967/6afff7431812a.image.jpg?crop=1845%2C969%2C0%2C77",
-            "domain": "guampdn.com",
-            "language": "English",
-            "sourcecountry": "Guam"
-          },
-          {
-            "url": "https://en.dailypakistan.com.pk/24-Nov-2026/currency-rates-today-in-pakistan-us-dollar-pound-euro-riyal-latest-updates-24-nov-2026",
-            "url_mobile": "",
-            "title": "Currency Rates Today in Pakistan : US Dollar , Pound Euro , Riyal Latest Updates",
-            "seendate": "20261124T063000Z",
-            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/09/currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-21-september-2024-news-251016.jpg",
-            "domain": "en.dailypakistan.com.pk",
-            "language": "English",
-            "sourcecountry": "Pakistan"
-          },
-          {
-            "url": "https://en.dailypakistan.com.pk/27-Nov-2026/currency-rates-today-in-pakistan-us-dollar-pound-euro-riyal-latest-updates-27-nov-2026",
-            "url_mobile": "",
-            "title": "Currency Rates Today in Pakistan : US Dollar , Pound Euro , Riyal Latest Updates",
-            "seendate": "20261127T053000Z",
-            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/09/currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-21-september-2024-news-251016.jpg",
-            "domain": "en.dailypakistan.com.pk",
-            "language": "English",
-            "sourcecountry": "Pakistan"
-          },
-          {
-            "url": "http://www.akilanews.com/main-news-detail/rupee-strengthens-further-amid-stock-market-rally-record",
-            "url_mobile": "",
-            "title": "\u0ab6\u0ac7\u0ab0\u0aac\u0a9c\u0abe\u0ab0\u0aa8\u0ac0 \u0aa4\u0ac7\u0a9c\u0ac0 \u0ab5\u0a9a\u0acd\u0a9a\u0ac7 \u0ab0\u0ac2\u0aaa\u0abf\u0aaf\u0acb \u0ab5\u0aa7\u0ac1 \u0aae\u0a9c\u0aac\u0ac2\u0aa4 \u0aac\u0aa8\u0acd\u0aaf\u0acb . \u0aa8\u0ab5\u0ac7\u0aae\u0acd\u0aac\u0ab0\u0aae\u0abe\u0a82 \u0a85\u0aa4\u0acd\u0aaf\u0abe\u0ab0 ... ",
-            "seendate": "20261125T064500Z",
-            "socialimage": "https://api.akilanews.com/main_news/30125_1795585282088xcjf.jpg",
-            "domain": "akilanews.com",
-            "language": "Gujarati",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.news4jax.com/business/2026/11/27/asian-shares-mostly-rise-ahead-of-wall-streets-reopening-after-the-thanksgiving-holiday/",
-            "url_mobile": "",
-            "title": "Asian shares mostly rise ahead of Wall Street reopening after the Thanksgiving holiday",
-            "seendate": "20261127T043000Z",
-            "socialimage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/XSQ44OQCBZDIZBFDZDV7YOGFAQ.jpg?api_key=news4jax_3f10b25586458189",
-            "domain": "news4jax.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "http://www.thegazette.com/news/world/asian-shares-mostly-rise-ahead-of-wall-streets-reopening-after-the-thanksgiving-holiday/article_0cbd95b8-cf2d-55b0-b12d-fc302297bd09.html",
-            "url_mobile": "",
-            "title": "Asian shares mostly rise ahead of Wall Street reopening after the Thanksgiving holiday",
-            "seendate": "20261127T053000Z",
-            "socialimage": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/8/24/824f693d-8e73-58bd-9be3-3c33a5f31d63/6b07c54057145.image.jpg?crop=7054%2C3703%2C0%2C499",
-            "domain": "thegazette.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "https://www.thestar.com.my/business/business-news/2026/11/24/ringgit-opens-flat-against-us-mostly-higher-against-peers",
-            "url_mobile": "",
-            "title": "Ringgit opens flat against US$ , mostly higher against peers",
-            "seendate": "20261124T013000Z",
-            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/11/24/4228487.jpeg",
+            "title": "Ringgit opens higher vs major currencies , flat against US$",
+            "seendate": "20261130T014500Z",
+            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/11/30/4237875.jpeg",
             "domain": "thestar.com.my",
             "language": "English",
             "sourcecountry": "Malaysia"
           },
           {
-            "url": "https://www.freemalaysiatoday.com/category/business/2026/11/24/ringgit-opens-flat-against-us-dollar-mostly-higher-against-peers",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/02/ringgit-opens-higher-against-major-currencies-lower-vs-greenback",
             "url_mobile": "",
-            "title": "Ringgit opens flat against US dollar , mostly higher against peers",
-            "seendate": "20261124T021500Z",
-            "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2023/03/92272a6e-us-vs-ringgit_flat-d3.jpg",
-            "domain": "freemalaysiatoday.com",
+            "title": "Ringgit opens higher against major currencies , lower vs greenback",
+            "seendate": "20261202T023000Z",
+            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/12/02/4241678.jpeg",
+            "domain": "thestar.com.my",
             "language": "English",
             "sourcecountry": "Malaysia"
           },
           {
-            "url": "https://www.freemalaysiatoday.com/category/business/2026/11/26/ringgit-opens-higher-on-ai-related-market-caution",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/01/ringgit-ends-lower-against-us-dollar-ahead-of-key-us-economic-data",
             "url_mobile": "",
-            "title": "Ringgit opens higher on AI - related market caution",
-            "seendate": "20261126T011500Z",
-            "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/fa5b8d8f-ringgit.webp",
-            "domain": "freemalaysiatoday.com",
+            "title": "Ringgit ends lower against US dollar ahead of key US economic data",
+            "seendate": "20261201T113000Z",
+            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/12/01/4240990.jpg",
+            "domain": "thestar.com.my",
             "language": "English",
             "sourcecountry": "Malaysia"
+          },
+          {
+            "url": "https://www.finanse.egospodarka.pl/art/s/kurs%C3%B3w-walut.html",
+            "url_mobile": "",
+            "title": "kurs\u00f3w walut - informacje w zawarto\u015bci serwisu eGospodarka . pl",
+            "seendate": "20261128T211500Z",
+            "socialimage": "",
+            "domain": "finanse.egospodarka.pl",
+            "language": "Polish",
+            "sourcecountry": "Poland"
+          },
+          {
+            "url": "https://www.prnewswire.com/news-releases/from-cross-border-payments-to-us-and-hong-kong-stock-trading-biyapay-builds-a-one-stop-asset-allocation-platform-302953844.html",
+            "url_mobile": "",
+            "title": "From Cross - Border Payments to U . S . and Hong Kong Stock Trading , BiyaPay Builds a One - Stop Asset Allocation Platform",
+            "seendate": "20261201T113000Z",
+            "socialimage": "",
+            "domain": "prnewswire.com",
+            "language": "English",
+            "sourcecountry": "United States"
           }
         ]
       }
     },
     "96h|\"Bank of Japan\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-01T07:14:47.112869+00:00",
+      "fetched_at_utc": "2026-12-02T14:05:54.556413+00:00",
       "payload": {
         "articles": [
           {
@@ -658,207 +658,257 @@
       }
     },
     "7d|(\"UK inflation\" OR \"UK wages\" OR \"UK GDP\")": {
-      "fetched_at_utc": "2026-11-27T00:52:56.535155+00:00",
+      "fetched_at_utc": "2026-12-02T14:11:21.616312+00:00",
       "payload": {}
     },
     "96h|\"Australian dollar\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-11-28T00:18:39.133223+00:00",
+      "fetched_at_utc": "2026-12-02T14:11:37.468927+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollars-riyal-dirham-euro-24-november-2026/",
+            "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollars-riyal-dirham-euro-2-december-2026/",
             "url_mobile": "",
-            "title": "Currency exchange rates in Pakistan today : Dollars , Riyal , Dirham & Euro 24 November 2026",
-            "seendate": "20261124T071500Z",
-            "socialimage": "https://pakobserver.net/wp-content/uploads/2026/10/currency-exchange-rates-in-pakistan-today-27-october-2026-pakobserver-784222.jpg",
+            "title": "Currency exchange rates in Pakistan today : Dollars , Riyal , Dirham & Euro 2 December 2026",
+            "seendate": "20261202T043000Z",
+            "socialimage": "https://pakobserver.net/wp-content/uploads/2023/12/today-s-currency-exchange-rates-in-pakistan-dollar-euro-pound-riyal-rates-on-may-25-2023-1684987420-6451.jpg",
             "domain": "pakobserver.net",
             "language": "English",
             "sourcecountry": "Pakistan"
           },
           {
-            "url": "https://english.pravda.ru/news/world/174398-nz-dollar-20-year-low-interest-rate-differential/",
+            "url": "https://english.news.cn/20261130/02cb5e2919f54756bc60e472766469fd/c.html",
             "url_mobile": "",
-            "title": "New Zealand dollar nears 20 - year low as interest rate differentials create two - speed economy",
-            "seendate": "20261126T013000Z",
-            "socialimage": "https://english.pravda.ru/image/preview/article/3/9/8/174398_amp.jpeg",
-            "domain": "english.pravda.ru",
+            "title": "Market exchange rates in China -- Nov . 30 - Xinhua",
+            "seendate": "20261130T033000Z",
+            "socialimage": "",
+            "domain": "english.news.cn",
             "language": "English",
+            "sourcecountry": ""
+          },
+          {
+            "url": "https://www.dailyforex.com/forex-technical-analysis/2026/11/30th-to-4th-december-weekly-pairs-in-focus/252280",
+            "url_mobile": "",
+            "title": "Dollar Holds Firm : Can the Stock Market Rebound Last ? ",
+            "seendate": "20261129T161500Z",
+            "socialimage": "",
+            "domain": "dailyforex.com",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
+          },
+          {
+            "url": "https://1prime.ru/20261130/rupii-875679596.html",
+            "url_mobile": "",
+            "title": "\u041d\u0435\u043f\u0430\u043b\u044c\u0441\u043a\u0430\u044f \u0438 \u0438\u043d\u0434\u0438\u0439\u0441\u043a\u0430\u044f \u0440\u0443\u043f\u0438\u0438 \u0441\u0438\u043b\u044c\u043d\u0435\u0435 \u0432\u0441\u0435\u0445 \u043f\u043e\u0434\u043e\u0440\u043e\u0436\u0430\u043b\u0438 \u043a \u0434\u043e\u043b\u043b\u0430\u0440\u0443 \u0432 \u043d\u043e\u044f\u0431\u0440\u0435",
+            "seendate": "20261130T214500Z",
+            "socialimage": "https://img.cdn1prime.ru/images/sharing/article/rus/875679596.jpg",
+            "domain": "1prime.ru",
+            "language": "Russian",
             "sourcecountry": "Russia"
           },
           {
-            "url": "https://home.nzcity.co.nz/news/article.aspx?id=458712&fm=psp,tsf",
+            "url": "https://econotimes.com/Brazil-s-Real-Jumps-5-63-Against-the-Dollar-1782452",
             "url_mobile": "",
-            "title": "Kiwis are travelling closer to home - while the New Zealand dollar stays weak - 25 - Nov - 2026",
-            "seendate": "20261125T034500Z",
-            "socialimage": "",
-            "domain": "home.nzcity.co.nz",
+            "title": "Brazil Real Jumps 5 . 63 % Against the Dollar",
+            "seendate": "20261202T063000Z",
+            "socialimage": "https://f1.econotimes.com/article-media/articles/738700142ebade4773bc16ce1db64e6fd330304b14c6c6139478cb05902caac5.webp",
+            "domain": "econotimes.com",
             "language": "English",
-            "sourcecountry": "New Zealand"
+            "sourcecountry": "United States"
           },
           {
-            "url": "https://home.nzcity.co.nz/news/article.aspx?id=458712&fm=psp,tst",
+            "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724",
             "url_mobile": "",
-            "title": "Kiwis are travelling closer to home - while the New Zealand dollar stays weak - 25 - Nov - 2026",
-            "seendate": "20261125T034500Z",
-            "socialimage": "",
-            "domain": "home.nzcity.co.nz",
-            "language": "English",
-            "sourcecountry": "New Zealand"
-          },
-          {
-            "url": "https://en.dailypakistan.com.pk/24-Nov-2026/currency-rates-today-in-pakistan-us-dollar-pound-euro-riyal-latest-updates-24-nov-2026",
-            "url_mobile": "",
-            "title": "Currency Rates Today in Pakistan : US Dollar , Pound Euro , Riyal Latest Updates",
-            "seendate": "20261124T063000Z",
-            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/09/currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-21-september-2024-news-251016.jpg",
-            "domain": "en.dailypakistan.com.pk",
-            "language": "English",
-            "sourcecountry": "Pakistan"
-          },
-          {
-            "url": "https://en.dailypakistan.com.pk/27-Nov-2026/currency-rates-today-in-pakistan-us-dollar-pound-euro-riyal-latest-updates-27-nov-2026",
-            "url_mobile": "",
-            "title": "Currency Rates Today in Pakistan : US Dollar , Pound Euro , Riyal Latest Updates",
-            "seendate": "20261127T053000Z",
-            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/09/currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-21-september-2024-news-251016.jpg",
-            "domain": "en.dailypakistan.com.pk",
-            "language": "English",
-            "sourcecountry": "Pakistan"
-          },
-          {
-            "url": "https://www.abc.net.au/news/2026-11-25/australian-superannuation-caught-in-finance-market-storm/107422362",
-            "url_mobile": "",
-            "title": "Australian superannuation in eye of once - in - a - generation global financial markets storm",
-            "seendate": "20261124T233000Z",
-            "socialimage": "https://live-production.wcms.abc-cdn.net.au/32b1ba50d157df0c5c25a38d4cc7fa54?impolicy=wcms_watermark_news&cropH=2700&cropW=4800&xPos=0&yPos=282&imformat=generic",
+            "title": "Economic growth slows to 1 . 9 per cent in third quarter",
+            "seendate": "20261202T023000Z",
+            "socialimage": "https://live-production.wcms.abc-cdn.net.au/28247dbb0896c7500d403df8aa3fa14d?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=245&imformat=generic",
             "domain": "abc.net.au",
             "language": "English",
             "sourcecountry": "Australia"
           },
           {
-            "url": "https://www.aol.com/articles/dollar-climbs-renewed-ai-euphoria-011359000.html",
+            "url": "https://es.dailyforex.com/forex-technical-analysis/2026/11/30-a-4-diciembre-pares-en-foco-semanal-dolar-mantiene-fortaleza/252283",
             "url_mobile": "",
-            "title": "Dollar climbs as renewed AI euphoria fuels Fed hike bets",
-            "seendate": "20261124T023000Z",
-            "socialimage": "https://hermes.media.transform.aol.com/49a673ab90dd4c8c2957b4ee4e07989cedfd1db1/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/24/545b8d17-3934-3ae0-8b62-457f6e194103/b71f9137-0e00-4641-81ae-41f4e70f9fb4.jpg",
-            "domain": "aol.com",
-            "language": "English",
-            "sourcecountry": "United States"
+            "title": "Pares en Foco : D\u00f3lar Resiste y Wall Street Recupera Terreno",
+            "seendate": "20261129T121500Z",
+            "socialimage": "",
+            "domain": "es.dailyforex.com",
+            "language": "Spanish",
+            "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.manilatimes.net/2026/11/25/tmt-newswire/globenewswire/zspace-to-join-vection-technologies-to-expand-arvr-learning/2477679",
-            "url_mobile": "https://www.manilatimes.net/2026/11/25/tmt-newswire/globenewswire/zspace-to-join-vection-technologies-to-expand-arvr-learning/2477679/amp",
-            "title": "zSpace to Join Vection Technologies to Expand AR / VR Learning",
-            "seendate": "20261125T014500Z",
-            "socialimage": "https://manilatimes.net/manilatimes/uploads/images/2026/11/25/1324152.png",
-            "domain": "manilatimes.net",
+            "url": "https://www.theland.com.au/story/9401491/weak-australian-dollar-and-black-sea-issues-buoy-grain-prices/",
+            "url_mobile": "",
+            "title": "Weak Australian dollar and Black Sea issues buoy grain prices | The Land",
+            "seendate": "20261201T213000Z",
+            "socialimage": "https://www.theland.com.au/images/transform/v1/crop/frm/5Q2j7ezUfQBfUJsaqK3gfB/71093dd8-8dec-4438-a598-1979a41b7655.JPG/r0_425_6000_3575_w1200_h630_fmax.jpg",
+            "domain": "theland.com.au",
             "language": "English",
-            "sourcecountry": "Philippines"
+            "sourcecountry": "Australia"
           },
           {
-            "url": "http://www.myanmarnews.net/news/279467907/wall-street-surges-friday-as-u-s-markets-close-at-1pm",
+            "url": "http://www.bruneinews.net/news/279478004/u-s-stocks-kick-off-december-with-solid-gains-nasdaq-jumps-321-points",
             "url_mobile": "",
-            "title": "Wall Street surges Friday as U . S . markets close at 1pm",
-            "seendate": "20261127T223000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/f28809a/2600ff51-9367-4f09-90ab-1935784bdae3/4/Wall-St-high-600x315.jpeg",
-            "domain": "myanmarnews.net",
+            "title": "U . S . stocks kick off December with solid gains , Nasdaq jumps 321 points",
+            "seendate": "20261202T003000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/107447b/39a2efc2-24ec-4e8e-aab1-5011e22abfd7/2/Wall-Street-gen-600x315.jpeg",
+            "domain": "bruneinews.net",
             "language": "English",
-            "sourcecountry": "Myanmar"
+            "sourcecountry": "Malaysia"
           },
           {
-            "url": "http://www.sandiegosun.com/news/279467907/nasdaq-climbs-544-points-friday-as-markets-finish-early-for-thanksgiving-holiday",
+            "url": "http://www.shanghainews.net/news/279478004/u-s-stocks-kick-off-december-with-solid-gains-nasdaq-jumps-321-points",
             "url_mobile": "",
-            "title": "Nasdaq climbs 544 points Friday as markets finish early for Thanksgiving holiday",
-            "seendate": "20261127T223000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/f28809a/2600ff51-9367-4f09-90ab-1935784bdae3/4/Wall-St-high-600x315.jpeg",
-            "domain": "sandiegosun.com",
+            "title": "U . S . stocks kick off December with solid gains , Nasdaq jumps 321 points",
+            "seendate": "20261202T003000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/107447b/39a2efc2-24ec-4e8e-aab1-5011e22abfd7/2/Wall-Street-gen-600x315.jpeg",
+            "domain": "shanghainews.net",
             "language": "English",
-            "sourcecountry": "United States"
+            "sourcecountry": "China"
           },
           {
-            "url": "http://www.srilankasource.com/news/279467907/nasdaq-climbs-544-points-friday-as-markets-finish-early-for-thanksgiving-holiday",
+            "url": "http://www.bangladeshsun.com/news/279478004/chip-stocks-shine-tuesday-10-year-treasuries-move-above-5",
             "url_mobile": "",
-            "title": "Nasdaq climbs 544 points Friday as markets finish early for Thanksgiving holiday",
-            "seendate": "20261127T203000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/f28809a/2600ff51-9367-4f09-90ab-1935784bdae3/4/Wall-St-high-600x315.jpeg",
-            "domain": "srilankasource.com",
+            "title": "Chip stocks shine Tuesday , 10 - year Treasuries move above 5 % ",
+            "seendate": "20261202T003000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/107447b/39a2efc2-24ec-4e8e-aab1-5011e22abfd7/2/Wall-Street-gen-600x315.jpeg",
+            "domain": "bangladeshsun.com",
             "language": "English",
-            "sourcecountry": "Sri Lanka"
+            "sourcecountry": "Bangladesh"
+          },
+          {
+            "url": "http://www.newzealandstar.com/news/279478004/chip-stocks-shine-tuesday-10-year-treasuries-move-above-5",
+            "url_mobile": "",
+            "title": "Chip stocks shine Tuesday , 10 - year Treasuries move above 5 % ",
+            "seendate": "20261202T003000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/107447b/39a2efc2-24ec-4e8e-aab1-5011e22abfd7/2/Wall-Street-gen-600x315.jpeg",
+            "domain": "newzealandstar.com",
+            "language": "English",
+            "sourcecountry": "New Zealand"
           }
         ]
       }
     },
     "7d|(\"Australia inflation\" OR \"Australia jobs\" OR \"Australia GDP\")": {
-      "fetched_at_utc": "2026-11-24T03:11:48.307934+00:00",
+      "fetched_at_utc": "2026-12-02T14:13:09.610968+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.bandt.com.au/netflix-productions-contributed-2-5bn-to-aussie-gdp-in-past-decade/",
+            "url": "https://www.di.se/nyheter/australiens-bnp-stiger-mindre-an-vantat/",
             "url_mobile": "",
-            "title": "Netflix Productions  Contributed $2 . 5BN To Aussie GDP  In Past Decade",
-            "seendate": "20261120T033000Z",
-            "socialimage": "https://www.bandt.com.au/information/uploads/2026/11/Amanda-Duthie-Netflix-Director-of-Content-ANZ.jpg",
-            "domain": "bandt.com.au",
+            "title": "Australiens BNP stiger mindre \u00e4n v\u00e4ntat",
+            "seendate": "20261202T053000Z",
+            "socialimage": "",
+            "domain": "di.se",
+            "language": "Swedish",
+            "sourcecountry": "Sweden"
+          },
+          {
+            "url": "https://www.sbs.com.au/language/filipino/en/podcast-episode/mga-balita-ngayong-ika-26-ng-nobyembre-2026/iy673mfgl",
+            "url_mobile": "",
+            "title": "SBS News in Filipino Thursday , 26 November 2026",
+            "seendate": "20261126T033000Z",
+            "socialimage": "https://sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/e8/ee/b07199e84250a754de6dfce7e75f/top-view-of-a-jar-with-coins-and-australian-dollar-2023-11-27-05-33-23-utc.jpeg",
+            "domain": "sbs.com.au",
             "language": "English",
             "sourcecountry": "Australia"
           },
           {
-            "url": "https://www.realestate.com.au/news/australian-borrowers-face-threat-of-further-rate-hikes-before-relief-in-late-2027/",
+            "url": "https://www.examiner.com.au/story/9400159/no-christmas-cheer-for-sellers-in-dire-housing-market/",
             "url_mobile": "",
-            "title": "Australian borrowers face threat of further rate hikes before relief in late 2027",
-            "seendate": "20261123T023000Z",
-            "socialimage": "https://www.realestate.com.au/news/wp-content/uploads/2026/11/capi_a527d1cdcdaf95268468fa9a9a64b2e8_b5cb47063477a997f3f2f42b05a61029.jpeg",
-            "domain": "realestate.com.au",
+            "title": "No Christmas cheer for sellers in dire housing market",
+            "seendate": "20261129T071500Z",
+            "socialimage": "https://www.examiner.com.au/images/transform/v1/crop/frm/silverstone-feed-data/679fbefe-6a45-4ce7-b253-32b1184f62cf.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+            "domain": "examiner.com.au",
             "language": "English",
             "sourcecountry": "Australia"
           },
           {
-            "url": "https://www.theage.com.au/politics/victoria/the-smiling-assassin-how-warren-pickering-wants-to-soften-one-nation-and-smash-their-rivals-20261120-p617ds.html",
+            "url": "http://gold.cnfol.com/jinshizhibo/20261127/32433646.shtml",
             "url_mobile": "",
-            "title": "Warren Pickering : How Victorian One Nation leader wants to soften party and smash rivals",
-            "seendate": "20261119T193000Z",
-            "socialimage": "https://static.ffx.io/images/$zoom_0.35651596175199696%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_47%2C$y_152/t_crop_custom/q_86%2Cf_auto/2e1f3bcbc123f92a4e9316d1df049fe017c10149",
-            "domain": "theage.com.au",
+            "title": "\u611f\u6069\u8282\u5047\u671f\u6697\u85cf\u98ce\u9669 \uff01 \u9ec4\u91d1\u5251\u63073305\u7f8e\u5143 \uff1f \u4e03\u5927\u4ea4\u6613\u54c1\u79cd\u6700\u65b0\u6280\u672f\u524d\u666f\u5206\u6790 _ \u91d1\u5e02\u76f4\u64ad _ \u9ec4\u91d1\u7f51 _ \u4e2d\u91d1\u5728\u7ebf",
+            "seendate": "20261127T014500Z",
+            "socialimage": "http://images.cnfol.com/wx.jpg",
+            "domain": "gold.cnfol.com",
+            "language": "Chinese",
+            "sourcecountry": "China"
+          },
+          {
+            "url": "https://www.boursorama.com/bourse/actualites/une-histoire-d-ia-et-de-resilience-economique-af58c3479274d9db6dd5a86ec07138fb",
+            "url_mobile": "https://www.boursorama.com/bourse/actualites-amp/une-histoire-d-ia-et-de-resilience-economique-af58c3479274d9db6dd5a86ec07138fb",
+            "title": "Une histoire dIA et de r\u00e9silience \u00e9conomique - 01 / 12 / 2026 \u00e0 23 : 00",
+            "seendate": "20261201T223000Z",
+            "socialimage": "",
+            "domain": "boursorama.com",
+            "language": "French",
+            "sourcecountry": "France"
+          },
+          {
+            "url": "https://www.easternriverinachronicle.com.au/story/9400608/households-eased-spending-ahead-of-black-friday-sales/",
+            "url_mobile": "",
+            "title": "Households eased spending ahead of Black Friday sales",
+            "seendate": "20261130T033000Z",
+            "socialimage": "https://www.easternriverinachronicle.com.au/images/transform/v1/crop/frm/silverstone-feed-data/699d9a4a-52c0-4923-8bf6-abb0b17839d2.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+            "domain": "easternriverinachronicle.com.au",
             "language": "English",
             "sourcecountry": "Australia"
           },
           {
-            "url": "https://www.brisbanetimes.com.au/politics/victoria/the-smiling-assassin-how-warren-pickering-wants-to-soften-one-nation-and-smash-their-rivals-20261120-p617ds.html",
+            "url": "https://www.greatlakesadvocate.com.au/story/9400608/households-eased-spending-ahead-of-black-friday-sales/",
             "url_mobile": "",
-            "title": "Warren Pickering : How Victorian One Nation leader wants to soften party and smash rivals",
-            "seendate": "20261119T193000Z",
-            "socialimage": "https://static.ffx.io/images/$zoom_0.35651596175199696%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_47%2C$y_152/t_crop_custom/q_86%2Cf_auto/2e1f3bcbc123f92a4e9316d1df049fe017c10149",
-            "domain": "brisbanetimes.com.au",
+            "title": "Households eased spending ahead of Black Friday sales",
+            "seendate": "20261130T043000Z",
+            "socialimage": "https://www.greatlakesadvocate.com.au/images/transform/v1/crop/frm/silverstone-feed-data/699d9a4a-52c0-4923-8bf6-abb0b17839d2.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+            "domain": "greatlakesadvocate.com.au",
             "language": "English",
             "sourcecountry": "Australia"
           },
           {
-            "url": "https://www.portstephensexaminer.com.au/story/9395913/really-bad-signs-ahead-of-inflation-data-release/",
+            "url": "https://www.bunburymail.com.au/story/9400608/households-eased-spending-ahead-of-black-friday-sales/",
             "url_mobile": "",
-            "title": "  Really bad sign ahead of inflation data release",
-            "seendate": "20261122T053000Z",
-            "socialimage": "https://www.portstephensexaminer.com.au/images/transform/v1/crop/frm/silverstone-feed-data/c844bd2d-940d-4a31-a070-df1a01bc8bda.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-            "domain": "portstephensexaminer.com.au",
+            "title": "Households eased spending ahead of Black Friday sales",
+            "seendate": "20261130T031500Z",
+            "socialimage": "https://www.bunburymail.com.au/images/transform/v1/crop/frm/silverstone-feed-data/699d9a4a-52c0-4923-8bf6-abb0b17839d2.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+            "domain": "bunburymail.com.au",
             "language": "English",
             "sourcecountry": "Australia"
           },
           {
-            "url": "https://www.muswellbrookchronicle.com.au/story/9395812/aussie-entertainment-is-booming-but-whos-benefiting/",
+            "url": "https://www.theleader.com.au/story/9400608/households-eased-spending-ahead-of-black-friday-sales/",
             "url_mobile": "",
-            "title": "Aussie entertainment is booming but who benefiting ? ",
-            "seendate": "20261122T003000Z",
-            "socialimage": "https://www.muswellbrookchronicle.com.au/images/transform/v1/crop/frm/silverstone-feed-data/d1b29f05-2bfd-45f8-bb4e-c4db50c32b40.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-            "domain": "muswellbrookchronicle.com.au",
+            "title": "Households eased spending ahead of Black Friday sales",
+            "seendate": "20261130T031500Z",
+            "socialimage": "https://www.theleader.com.au/images/transform/v1/crop/frm/silverstone-feed-data/699d9a4a-52c0-4923-8bf6-abb0b17839d2.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+            "domain": "theleader.com.au",
             "language": "English",
             "sourcecountry": "Australia"
           },
           {
-            "url": "https://www.maitlandmercury.com.au/story/9395812/aussie-entertainment-is-booming-but-whos-benefiting/",
+            "url": "https://www.hepburnadvocate.com.au/story/9400608/households-eased-spending-ahead-of-black-friday-sales/",
             "url_mobile": "",
-            "title": "Aussie entertainment is booming but who benefiting ? ",
-            "seendate": "20261122T003000Z",
-            "socialimage": "https://www.maitlandmercury.com.au/images/transform/v1/crop/frm/silverstone-feed-data/d1b29f05-2bfd-45f8-bb4e-c4db50c32b40.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-            "domain": "maitlandmercury.com.au",
+            "title": "Households eased spending ahead of Black Friday sales",
+            "seendate": "20261130T031500Z",
+            "socialimage": "https://www.hepburnadvocate.com.au/images/transform/v1/crop/frm/silverstone-feed-data/699d9a4a-52c0-4923-8bf6-abb0b17839d2.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+            "domain": "hepburnadvocate.com.au",
+            "language": "English",
+            "sourcecountry": "Australia"
+          },
+          {
+            "url": "https://www.lithgowmercury.com.au/story/9400608/households-eased-spending-ahead-of-black-friday-sales/",
+            "url_mobile": "",
+            "title": "Households eased spending ahead of Black Friday sales",
+            "seendate": "20261130T033000Z",
+            "socialimage": "https://www.lithgowmercury.com.au/images/transform/v1/crop/frm/silverstone-feed-data/699d9a4a-52c0-4923-8bf6-abb0b17839d2.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+            "domain": "lithgowmercury.com.au",
+            "language": "English",
+            "sourcecountry": "Australia"
+          },
+          {
+            "url": "https://www.sconeadvocate.com.au/story/9400608/households-eased-spending-ahead-of-black-friday-sales/",
+            "url_mobile": "",
+            "title": "Households eased spending ahead of Black Friday sales",
+            "seendate": "20261130T033000Z",
+            "socialimage": "https://www.sconeadvocate.com.au/images/transform/v1/crop/frm/silverstone-feed-data/699d9a4a-52c0-4923-8bf6-abb0b17839d2.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+            "domain": "sconeadvocate.com.au",
             "language": "English",
             "sourcecountry": "Australia"
           }
@@ -866,79 +916,52 @@
       }
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:rba.gov.au": {
-      "fetched_at_utc": "2026-11-28T00:19:17.567347+00:00",
+      "fetched_at_utc": "2026-12-02T14:13:25.995881+00:00",
       "payload": {}
     },
     "96h|\"Malaysian ringgit\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-11-28T00:19:51.919659+00:00",
+      "fetched_at_utc": "2026-12-02T14:13:46.002877+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollars-riyal-dirham-euro-24-november-2026/",
+            "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollars-riyal-dirham-euro-2-december-2026/",
             "url_mobile": "",
-            "title": "Currency exchange rates in Pakistan today : Dollars , Riyal , Dirham & Euro 24 November 2026",
-            "seendate": "20261124T071500Z",
-            "socialimage": "https://pakobserver.net/wp-content/uploads/2026/10/currency-exchange-rates-in-pakistan-today-27-october-2026-pakobserver-784222.jpg",
+            "title": "Currency exchange rates in Pakistan today : Dollars , Riyal , Dirham & Euro 2 December 2026",
+            "seendate": "20261202T043000Z",
+            "socialimage": "https://pakobserver.net/wp-content/uploads/2023/12/today-s-currency-exchange-rates-in-pakistan-dollar-euro-pound-riyal-rates-on-may-25-2023-1684987420-6451.jpg",
             "domain": "pakobserver.net",
             "language": "English",
             "sourcecountry": "Pakistan"
           },
           {
-            "url": "https://en.dailypakistan.com.pk/24-Nov-2026/currency-rates-today-in-pakistan-us-dollar-pound-euro-riyal-latest-updates-24-nov-2026",
+            "url": "https://english.news.cn/20261130/02cb5e2919f54756bc60e472766469fd/c.html",
             "url_mobile": "",
-            "title": "Currency Rates Today in Pakistan : US Dollar , Pound Euro , Riyal Latest Updates",
-            "seendate": "20261124T063000Z",
-            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/09/currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-21-september-2024-news-251016.jpg",
-            "domain": "en.dailypakistan.com.pk",
+            "title": "Market exchange rates in China -- Nov . 30 - Xinhua",
+            "seendate": "20261130T033000Z",
+            "socialimage": "",
+            "domain": "english.news.cn",
             "language": "English",
-            "sourcecountry": "Pakistan"
-          },
-          {
-            "url": "https://en.dailypakistan.com.pk/27-Nov-2026/currency-rates-today-in-pakistan-us-dollar-pound-euro-riyal-latest-updates-27-nov-2026",
-            "url_mobile": "",
-            "title": "Currency Rates Today in Pakistan : US Dollar , Pound Euro , Riyal Latest Updates",
-            "seendate": "20261127T053000Z",
-            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/09/currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-21-september-2024-news-251016.jpg",
-            "domain": "en.dailypakistan.com.pk",
-            "language": "English",
-            "sourcecountry": "Pakistan"
-          },
-          {
-            "url": "https://hindi.moneycontrol.com/news/markets/stock-market-today-top-10-news-market-outlook-for-november-26-trends-in-the-gift-nifty-2474858.html",
-            "url_mobile": "https://hindi.moneycontrol.com/news/markets/stock-market-today-top-10-news-market-outlook-for-november-26-trends-in-the-gift-nifty-2474858.html/amp",
-            "title": "Stock Market Today : \u092c\u093e\u091c\u093e\u0930 \u092a\u0930 \u0906\u091c \u0907\u0928 \u0916\u092c\u0930\u094b\u0902 \u0915\u093e \u0926\u093f\u0916\u0947\u0917\u093e \u0905\u0938\u0930 , \u0915\u094b\u0908 \u091f\u094d\u0930\u0947\u0921 \u0932\u0947\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0907\u0928 \u092a\u0930 \u0921\u093e\u0932 \u0932\u0947\u0902 \u090f\u0915 \u0928\u091c\u0930",
-            "seendate": "20261126T033000Z",
-            "socialimage": "https://images.moneycontrol.com/static-hindinews/2026/11/market-news-1600-900.jpg",
-            "domain": "hindi.moneycontrol.com",
-            "language": "Hindi",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://hindi.moneycontrol.com/news/markets/stock-market-today-top-10-news-market-outlook-for-november-25-trends-in-the-gift-nifty-2-2474109.html",
-            "url_mobile": "https://hindi.moneycontrol.com/news/markets/stock-market-today-top-10-news-market-outlook-for-november-25-trends-in-the-gift-nifty-2-2474109.html/amp",
-            "title": "Stock Market Today : \u092c\u093e\u091c\u093e\u0930 \u092a\u0930 \u0906\u091c \u0907\u0928 \u0916\u092c\u0930\u094b\u0902 \u0915\u093e \u0926\u093f\u0916\u0947\u0917\u093e \u0905\u0938\u0930 , \u0915\u094b\u0908 \u091f\u094d\u0930\u0947\u0921 \u0932\u0947\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0907\u0928 \u092a\u0930 \u0921\u093e\u0932 \u0932\u0947\u0902 \u090f\u0915 \u0928\u091c\u0930",
-            "seendate": "20261125T033000Z",
-            "socialimage": "https://images.moneycontrol.com/static-hindinews/2026/11/first-trick-wednes-day-1600-900.jpg",
-            "domain": "hindi.moneycontrol.com",
-            "language": "Hindi",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.moneycontrol.com/news/business/stocks/first-tick-top-global-cues-to-watch-in-today-s-trade-42-14087152.html",
-            "url_mobile": "https://www.moneycontrol.com/news/business/stocks/first-tick-top-global-cues-to-watch-in-today-s-trade-42-14087152.html/amp",
-            "title": "First Tick : Top global cues to watch in today trade",
-            "seendate": "20261125T033000Z",
-            "socialimage": "https://images.moneycontrol.com/static-mcnews/2026/11/20261107032336_stocks2.jpg",
-            "domain": "moneycontrol.com",
-            "language": "English",
-            "sourcecountry": "India"
+            "sourcecountry": ""
           }
         ]
       }
     },
     "96h|\"Bank Negara Malaysia\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-11-28T00:20:25.456997+00:00",
-      "payload": {}
+      "fetched_at_utc": "2026-12-02T14:14:19.469004+00:00",
+      "payload": {
+        "articles": [
+          {
+            "url": "https://www.thestar.com.my/business/business-news/2026/11/30/banking-on-lower-risk-assets",
+            "url_mobile": "",
+            "title": "Banking on lower - risk assets",
+            "seendate": "20261129T173000Z",
+            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/11/28/4235655.jpg",
+            "domain": "thestar.com.my",
+            "language": "English",
+            "sourcecountry": "Malaysia"
+          }
+        ]
+      }
     },
     "96h|\"Swiss franc\" (forex OR currency OR \"exchange rate\")": {
       "fetched_at_utc": "2026-11-28T00:21:12.537470+00:00",
@@ -1085,13 +1108,56 @@
       }
     },
     "7d|(\"Switzerland inflation\" OR \"Swiss growth\" OR \"Switzerland GDP\")": {
-      "fetched_at_utc": "2026-11-28T00:22:20.439305+00:00",
-      "payload": {}
-    },
-    "96h|\"Bank of England\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-01T07:17:49.491533+00:00",
+      "fetched_at_utc": "2026-12-02T14:18:31.657211+00:00",
       "payload": {
         "articles": [
+          {
+            "url": "https://investinglive.com/news/swiss-economy-comes-back-down-to-earth-in-q3-as-gdp-misses-estimates/",
+            "url_mobile": "",
+            "title": "Swiss economy comes back down to earth in Q3 as GDP misses estimates",
+            "seendate": "20261130T113000Z",
+            "socialimage": "https://investinglive.com/cms/media/Processed/Categories/featured/Switzerland%20Flag%20Data-featured-1796025606.jpg?&format=webp",
+            "domain": "investinglive.com",
+            "language": "English",
+            "sourcecountry": ""
+          },
+          {
+            "url": "https://es.dailyforex.com/forex-technical-analysis/2026/11/30-a-4-diciembre-pares-en-foco-semanal-dolar-mantiene-fortaleza/252283",
+            "url_mobile": "",
+            "title": "Pares en Foco : D\u00f3lar Resiste y Wall Street Recupera Terreno",
+            "seendate": "20261129T121500Z",
+            "socialimage": "",
+            "domain": "es.dailyforex.com",
+            "language": "Spanish",
+            "sourcecountry": "United Kingdom"
+          }
+        ]
+      }
+    },
+    "96h|\"Bank of England\" (rates OR inflation OR policy OR economy)": {
+      "fetched_at_utc": "2026-12-02T14:10:16.322077+00:00",
+      "payload": {
+        "articles": [
+          {
+            "url": "https://www.eadt.co.uk/news/national/26777514.uk-manufacturing-growth-reaches-six-month-high-despite-stubborn-inflation/",
+            "url_mobile": "",
+            "title": "UK manufacturing growth reaches six - month high despite  stubborn  inflation",
+            "seendate": "20261201T113000Z",
+            "socialimage": "https://www.eadt.co.uk/resources/images/21784597.jpg?type=og-image",
+            "domain": "eadt.co.uk",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
+          },
+          {
+            "url": "https://www.thenorthernecho.co.uk/news/national/26777514.uk-manufacturing-growth-reaches-six-month-high-despite-stubborn-inflation/",
+            "url_mobile": "",
+            "title": "UK manufacturing growth reaches six - month high despite  stubborn  inflation",
+            "seendate": "20261201T113000Z",
+            "socialimage": "https://www.thenorthernecho.co.uk/resources/images/21784597.jpg?type=og-image",
+            "domain": "thenorthernecho.co.uk",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
+          },
           {
             "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
             "url_mobile": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.amp.html",
@@ -1111,6 +1177,16 @@
             "domain": "echo-news.co.uk",
             "language": "English",
             "sourcecountry": "United Kingdom"
+          },
+          {
+            "url": "https://www.lemauricien.com/actualites/tour-dhorizon-inflation-et-compensation-salariale/724314/",
+            "url_mobile": "",
+            "title": "Tour dhorizon\u00a0 : Inflation et compensation salariale",
+            "seendate": "20261128T144500Z",
+            "socialimage": "https://lmwebstatic.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2026/11/tour-d-horizon-ia-a-maurice-un-debat-salutaire.png",
+            "domain": "lemauricien.com",
+            "language": "French",
+            "sourcecountry": "Mauritius"
           },
           {
             "url": "https://www.express.co.uk/finance/personalfinance/2269545/mortgage-warning-one-million-homeowners",
@@ -1133,26 +1209,6 @@
             "sourcecountry": "Turkey"
           },
           {
-            "url": "https://www.lemauricien.com/actualites/tour-dhorizon-inflation-et-compensation-salariale/724314/",
-            "url_mobile": "",
-            "title": "Tour dhorizon\u00a0 : Inflation et compensation salariale",
-            "seendate": "20261128T144500Z",
-            "socialimage": "https://lmwebstatic.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2026/11/tour-d-horizon-ia-a-maurice-un-debat-salutaire.png",
-            "domain": "lemauricien.com",
-            "language": "French",
-            "sourcecountry": "Mauritius"
-          },
-          {
-            "url": "https://www.leicestermercury.co.uk/news/uk-world-news/nationwide-confirms-440m-fairer-share-11259293",
-            "url_mobile": "",
-            "title": "Nationwide confirms \u00a3440m Fairer Share payment for 4 million customers",
-            "seendate": "20261128T071500Z",
-            "socialimage": "https://i2-prod.nottinghampost.com/news/uk-world-news/article11259292.ece/ALTERNATES/s1200/0_nationwide.jpg",
-            "domain": "leicestermercury.co.uk",
-            "language": "English",
-            "sourcecountry": "United Kingdom"
-          },
-          {
             "url": "https://www.aol.co.uk/articles/mortgage-warning-one-million-homeowners-140800000.html",
             "url_mobile": "",
             "title": "Mortgage warning as one million homeowners face \u00a3200 monthly bill increase",
@@ -1163,12 +1219,22 @@
             "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.cityam.com/high-mortgage-rates-to-push-house-prices-to-25-year-low/",
+            "url": "https://www.lynnnews.co.uk/national/uk-manufacturing-growth-reaches-six-month-high-despite-stubborn-inflation-174982/",
             "url_mobile": "",
-            "title": "High mortgage rates to push house prices to 25 - year low",
-            "seendate": "20261130T041500Z",
-            "socialimage": "https://www.cityam.com/wp-content/uploads/2021/11/The-Steady-Increase-In-House-Prices-Slows-Down-In-December-95444488-scaled-1-e1680259813926.jpg",
-            "domain": "cityam.com",
+            "title": "UK manufacturing growth reaches six - month high despite  stubborn  inflation",
+            "seendate": "20261201T113000Z",
+            "socialimage": "https://www.lynnnews.co.uk/_media/img/0LUQ701V574D27573PPF.jpg",
+            "domain": "lynnnews.co.uk",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
+          },
+          {
+            "url": "https://www.stratford-herald.com/national/uk-manufacturing-growth-reaches-six-month-high-despite-stubborn-inflation-174982/",
+            "url_mobile": "",
+            "title": "UK manufacturing growth reaches six - month high despite  stubborn  inflation",
+            "seendate": "20261201T113000Z",
+            "socialimage": "https://www.stratford-herald.com/_media/img/0LUQ701V574D27573PPF.jpg",
+            "domain": "stratford-herald.com",
             "language": "English",
             "sourcecountry": "United Kingdom"
           },
@@ -1183,32 +1249,12 @@
             "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+            "url": "https://www.cityam.com/high-mortgage-rates-to-push-house-prices-to-25-year-low/",
             "url_mobile": "",
-            "title": "  Big bang  reform of united kingdom electricity prices needed to revive industry , firms say | Manufacturing sector",
-            "seendate": "20261129T144500Z",
-            "socialimage": "https://i.guim.co.uk/img/media/2392e781bcf08b221e2140bf7642849901a7a97f/582_27_2418_1934/master/2418.jpg?&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4aa2b3254fab6b73e8ac7bc4ddce2916",
-            "domain": "theguardian.com",
-            "language": "English",
-            "sourcecountry": "United Kingdom"
-          },
-          {
-            "url": "https://www.aol.co.uk/articles/big-bang-reform-uk-electricity-140012000.html",
-            "url_mobile": "",
-            "title": "  Big bang  reform of united kingdom electricity prices needed to revive industry , firms say",
-            "seendate": "20261129T143000Z",
-            "socialimage": "https://hermes.media.static.aol.com/media/2026/11/29/f27b3e2c-8595-3cd2-891b-9cbb0ad96456/2d3b8fe1-a430-4e4c-a9be-75fd94a72624.jpg",
-            "domain": "aol.co.uk",
-            "language": "English",
-            "sourcecountry": "United Kingdom"
-          },
-          {
-            "url": "https://www.worcesternews.co.uk/news/national/26773809.uk-mortgage-approvals-grow-home-buyers-take-plunge-amid-rising-costs/",
-            "url_mobile": "",
-            "title": "UK mortgage approvals grow as home buyers  take the plunge  amid rising costs",
-            "seendate": "20261130T113000Z",
-            "socialimage": "https://www.worcesternews.co.uk/resources/images/21779022.jpg?type=og-image",
-            "domain": "worcesternews.co.uk",
+            "title": "High mortgage rates to push house prices to 25 - year low",
+            "seendate": "20261130T041500Z",
+            "socialimage": "https://www.cityam.com/wp-content/uploads/2021/11/The-Steady-Increase-In-House-Prices-Slows-Down-In-December-95444488-scaled-1-e1680259813926.jpg",
+            "domain": "cityam.com",
             "language": "English",
             "sourcecountry": "United Kingdom"
           }
@@ -1384,128 +1430,128 @@
       "payload": {}
     },
     "96h|\"Federal Reserve\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-11-27T00:44:50.651341+00:00",
+      "fetched_at_utc": "2026-12-02T14:03:42.897349+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.koreatimes.com/article/11633000",
-            "url_mobile": "https://m.koreatimes.com/article/11633000",
-            "title": "\ubb3c\uac00 \ub6f0\ub294\ub370 \ud2b8\ub7fc\ud504 \uad00\uc138  \ubd80\ucc44\uc9c8 \u2026 \ucd5c\uc545 \uc2dc\uae30 \uacbd\uc81c\uc801 \uc790\ud574  ",
-            "seendate": "20261126T223000Z",
-            "socialimage": "https://wimg.koreatimes.com/news/cms/2026/11/26/news-a.v1.20261126.7234355e26904e379ef6801e4fc30d93_T1.jpg",
-            "domain": "koreatimes.com",
-            "language": "Korean",
-            "sourcecountry": "South Korea"
-          },
-          {
-            "url": "https://biz.heraldcorp.com/article/10947063",
+            "url": "https://www.fnnews.com/news/202612010015590104",
             "url_mobile": "",
-            "title": "\ub274\uc695 \uc5f0\uc740 \ucd1d\uc7ac  \ubb3c\uac00 \uc5ec\uc804\ud788 \ub108\ubb34 \ub192\uc544 \u2026 \uc5f0\uc18d \uae08\ub9ac\uc778\uc0c1\ub3c4 \ubc30\uc81c \uc548\ud574  ",
-            "seendate": "20261124T011500Z",
-            "socialimage": "https://wimg.heraldcorp.com/news/cms/2026/11/24/rcv.YNA.20261124.PRU20261124062101009_P1.jpg",
-            "domain": "biz.heraldcorp.com",
-            "language": "Korean",
-            "sourcecountry": "South Korea"
-          },
-          {
-            "url": "https://www.fnnews.com/news/202611270647438079",
-            "url_mobile": "",
-            "title": "\ubb3c\uac00 \ub6f0\ub294\ub370 \ud2b8\ub7fc\ud504 \uad00\uc138  \ubd80\ucc44\uc9c8 \u2026 \ucd5c\uc545 \uc2dc\uae30 \uacbd\uc81c\uc801 \uc790\ud574  ",
-            "seendate": "20261126T223000Z",
-            "socialimage": "https://image.fnnews.com/resource/media/image/2026/11/26/202611261417275995_e.jpg",
+            "title": "  \uae08\ub9ac \uc62c\ub824 \uae08\ub9ac \ub0ae\ucd98\ub2e4 ?\u2026 \uc5f0\uc900\uc774 \uaebc\ub0b8 \uc704\ud5d8\ud55c \uc2b9\ubd80\uc218",
+            "seendate": "20261201T013000Z",
+            "socialimage": "https://image.fnnews.com/resource/media/image/2026/12/01/202612010015271151_e.jpg",
             "domain": "fnnews.com",
             "language": "Korean",
             "sourcecountry": "South Korea"
           },
           {
-            "url": "https://www.wmur.com/article/inflation-returns-to-years-highest-level-ahead-of-black-friday-president-proposes-new-tariffs/74535311",
+            "url": "https://www.ft.lk/columns/Inflation-growth-and-Central-Bank-independence/4-800873",
             "url_mobile": "",
-            "title": "Inflation returns to year highest level ahead of Black Friday ; president proposes new tariffs",
-            "seendate": "20261126T011500Z",
-            "socialimage": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/shopping-carts-gettyimages-941400052-1659378212.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop",
-            "domain": "wmur.com",
+            "title": "Inflation , growth and Central Bank independence",
+            "seendate": "20261202T040000Z",
+            "socialimage": "https://bmkltsly13vb.compat.objectstorage.ap-mumbai-1.oraclecloud.com/cdn.ft.lk/assets/uploads/image_d10526fdde.jpg",
+            "domain": "ft.lk",
+            "language": "English",
+            "sourcecountry": "Sri Lanka"
+          },
+          {
+            "url": "https://www.fox6now.com/news/midwest-economy-stagnant-ahead-possible-december-fed-rate-hike",
+            "url_mobile": "https://www.fox6now.com/news/midwest-economy-stagnant-ahead-possible-december-fed-rate-hike.amp",
+            "title": "Midwest economy stagnant ahead of possible December Fed rate hike",
+            "seendate": "20261129T041500Z",
+            "socialimage": "https://images.foxtv.com/static.fox32chicago.com/www.fox32chicago.com/content/uploads/2026/11/1280/720/gettyimages-2166242998-scaled.jpg?ve=1&tl=1",
+            "domain": "fox6now.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "https://www.wtae.com/article/inflation-returns-to-years-highest-level-ahead-of-black-friday-president-proposes-new-tariffs/74535311",
+            "url": "https://www.fool.com/investing/2026/11/29/federal-reserve-guarantee-hike-rates-december-good-news-for-investors/",
             "url_mobile": "",
-            "title": "Inflation returns to year highest level ahead of Black Friday ; president proposes new tariffs",
-            "seendate": "20261126T023000Z",
-            "socialimage": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/shopping-carts-gettyimages-941400052-1659378212.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop",
-            "domain": "wtae.com",
+            "title": "The Fed Is All but Guaranteed to Hike Rates in December . Here the Good News for Investors . ",
+            "seendate": "20261129T211500Z",
+            "socialimage": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/df3b90f643ff2e13f64fd83961a4d1730da85a37-2120x1414.jpg",
+            "domain": "fool.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "https://www.wbaltv.com/article/inflation-returns-to-years-highest-level-ahead-of-black-friday-president-proposes-new-tariffs/74535311",
+            "url": "https://www.manilatimes.net/2026/11/30/business/after-ending-week-up-psei-faces-inflation-us-jobs-data/2479697",
+            "url_mobile": "https://www.manilatimes.net/2026/11/30/business/after-ending-week-up-psei-faces-inflation-us-jobs-data/2479697/amp",
+            "title": "After ending week up , PSEi faces inflation , US jobs data",
+            "seendate": "20261130T023000Z",
+            "socialimage": "https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg",
+            "domain": "manilatimes.net",
+            "language": "English",
+            "sourcecountry": "Philippines"
+          },
+          {
+            "url": "https://www.thehindubusinessline.com/money-and-banking/businessline-poll-rbi-seen-raising-repo-rate-by-25-bps-on-dec-4-as-inflation-breaches-comfort-zone/article71754303.ece",
+            "url_mobile": "https://www.thehindubusinessline.com/money-and-banking/businessline-poll-rbi-seen-raising-repo-rate-by-25-bps-on-dec-4-as-inflation-breaches-comfort-zone/article71754303.ece/amp/",
+            "title": "businessline poll : RBI seen raising repo rate by 25 bps on Dec 4 as inflation breaches comfort zone",
+            "seendate": "20261129T163000Z",
+            "socialimage": "https://bl-i.thgim.com/public/incoming/jm2sas/article71757343.ece/alternates/LANDSCAPE_1200/2026-11-27T093609Z_221605581_RC2V80A69HA9_RTRMADP_3_INDIA-DEBT-BORROWINGS.JPG",
+            "domain": "thehindubusinessline.com",
+            "language": "English",
+            "sourcecountry": "India"
+          },
+          {
+            "url": "https://dunyanews.tv/en/Business/985621-dollar-hovers-near-20month-high-on-ai-rally-hawkish-fed-bets",
+            "url_mobile": "https://dunyanews.tv/amp/english/985621.php",
+            "title": "Dollar hovers near 20 - month high on AI rally , hawkish Fed bets",
+            "seendate": "20261130T044500Z",
+            "socialimage": "https://img.dunyanews.tv/news/2026/November/11-30-26/news_big_images/985621_88455403.jpg",
+            "domain": "dunyanews.tv",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "http://www.zerohedge.com/markets/lacalle-december-hike-would-be-stubbornness-disguised-credibility",
             "url_mobile": "",
-            "title": "Inflation returns to year highest level ahead of Black Friday ; president proposes new tariffs",
-            "seendate": "20261126T031500Z",
-            "socialimage": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/shopping-carts-gettyimages-941400052-1659378212.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop",
-            "domain": "wbaltv.com",
+            "title": "Lacalle : A December Hike Would Be  Stubbornness Disguised As Credibility  ",
+            "seendate": "20261128T173000Z",
+            "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-11/6059-1-id6088487-Kevin-Warsh-GettyImages-2295045438-1080x720.jpg?itok=7V3eJoGL",
+            "domain": "zerohedge.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "https://www.wesh.com/article/inflation-returns-to-years-highest-level-ahead-of-black-friday-president-proposes-new-tariffs/74535311",
+            "url": "https://www.zerohedge.com/markets/lacalle-december-hike-would-be-stubbornness-disguised-credibility",
             "url_mobile": "",
-            "title": "Inflation returns to year highest level ahead of Black Friday ; president proposes new tariffs",
-            "seendate": "20261126T024500Z",
-            "socialimage": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/shopping-carts-gettyimages-941400052-1659378212.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop",
-            "domain": "wesh.com",
+            "title": "Lacalle : A December Hike Would Be  Stubbornness Disguised As Credibility  ",
+            "seendate": "20261128T181500Z",
+            "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-11/6059-1-id6088487-Kevin-Warsh-GettyImages-2295045438-1080x720.jpg?itok=7V3eJoGL",
+            "domain": "zerohedge.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "https://www.kcra.com/article/inflation-returns-to-years-highest-level-ahead-of-black-friday-president-proposes-new-tariffs/74535311",
+            "url": "https://www.fnnews.com/news/202612010938075304",
             "url_mobile": "",
-            "title": "Inflation returns to year highest level ahead of Black Friday ; president proposes new tariffs",
-            "seendate": "20261126T031500Z",
-            "socialimage": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/shopping-carts-gettyimages-941400052-1659378212.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop",
-            "domain": "kcra.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "https://www.wgal.com/article/inflation-returns-to-years-highest-level-ahead-of-black-friday-president-proposes-new-tariffs/74535311",
-            "url_mobile": "",
-            "title": "Inflation returns to year highest level ahead of Black Friday ; president proposes new tariffs",
-            "seendate": "20261126T023000Z",
-            "socialimage": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/shopping-carts-gettyimages-941400052-1659378212.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop",
-            "domain": "wgal.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "https://english.aawsat.com/business/5344936-gold-edges-lower-markets-await-us-inflation-data",
-            "url_mobile": "",
-            "title": "Gold Edges Lower as Markets Await US Inflation Data",
-            "seendate": "20261124T071500Z",
-            "socialimage": "https://english.aawsat.com/s3/files/styles/1200x600/public/2026-11/1889875.jpeg.webp",
-            "domain": "english.aawsat.com",
-            "language": "English",
-            "sourcecountry": "Syria"
-          },
-          {
-            "url": "https://www.etoday.co.kr/news/view/2653300",
-            "url_mobile": "https://m.etoday.co.kr/news/view/2653300",
-            "title": "\u7f8e\uc5f0\uc900  \ubb3c\uac00 \uc555\ub825 \uc9c0\uc18d\u318d\uc784\uae08 \uc0c1\uc2b9\uc138 \ud655\ub300  \u22ef12\uc6d4 \uae08\ub9ac\uc778\uc0c1 \ud798 \uc2e4\ub824",
-            "seendate": "20261126T021500Z",
-            "socialimage": "https://img.etoday.co.kr/pto_db/2026/11/20261118153943_2419714_1200_800.jpg",
-            "domain": "etoday.co.kr",
+            "title": "\ube14\ub8f8\ubc84\uadf8  \ud55c\uc740 , AI \uac70\ud488\uc5d0\ub3c4 \ubb3c\uac00 \uc6b0\uc120  \ub300\ub2f4\ud55c \ubca0\ud305  ",
+            "seendate": "20261201T013000Z",
+            "socialimage": "https://image.fnnews.com/resource/media/image/2026/12/01/202612010938048348_e.jpg",
+            "domain": "fnnews.com",
             "language": "Korean",
             "sourcecountry": "South Korea"
           },
           {
-            "url": "https://www.etnews.com/20261126000055",
-            "url_mobile": "https://m.etnews.com/20261126000055",
-            "title": "\ud55c\uc740 \uae08\ud1b5\uc704 , \uc624\ub298 \uae30\uc900\uae08\ub9ac \uacb0\uc815 \u2026 \uc778\uc0c1 \uc7ac\uac1c \u00b7 \uc131\uc7a5\ub960 \uc0c1\ud5a5 \uc8fc\ubaa9",
-            "seendate": "20261126T041500Z",
-            "socialimage": "https://img.etnews.com/news/article/2026/10/22/news-p.v1.20261022.1b9f95c3f5cf45afa3e83334e0583d7d_P1.jpg",
-            "domain": "etnews.com",
-            "language": "Korean",
-            "sourcecountry": "South Korea"
+            "url": "http://www.enterstageright.com/archive/articles/1126/fedinterestrates.html",
+            "url_mobile": "",
+            "title": "ESR | Hedge fund billionaire Bill Ackman said the quiet part out loud",
+            "seendate": "20261130T051500Z",
+            "socialimage": "",
+            "domain": "enterstageright.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://arynews.tv/gold-and-silver-prices-decline-in-pakistan",
+            "url_mobile": "",
+            "title": "Gold and silver prices decline in Pakistan",
+            "seendate": "20261201T113000Z",
+            "socialimage": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Gold-2.jpg",
+            "domain": "arynews.tv",
+            "language": "English",
+            "sourcecountry": "Pakistan"
           }
         ]
       }
@@ -1659,7 +1705,7 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:financialmarkets.bnm.gov.my": {
-      "fetched_at_utc": "2026-11-28T00:20:54.795611+00:00",
+      "fetched_at_utc": "2026-12-02T14:15:54.887193+00:00",
       "payload": {}
     },
     "7d|(\"Japan inflation\" OR \"Japan wages\" OR \"Japan GDP\")": {
