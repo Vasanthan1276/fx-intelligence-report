@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-02T14:32:44.178965+00:00",
-  "snapshot_at_utc": "2026-12-02T14:19:30.236531+00:00",
+  "generated_at_utc": "2026-12-03T18:44:25.351683+00:00",
+  "snapshot_at_utc": "2026-12-03T18:44:23.749509+00:00",
   "note": "Diagnostic counts only. Original performance files and frozen model are unchanged. Horizon samples overlap and are not independent; no spread, fees or execution timing are modelled.",
   "baseline": {
-    "logged_days": 97,
-    "unique_market_dates": 97,
+    "logged_days": 98,
+    "unique_market_dates": 98,
     "rows_without_observed_timestamp": 84,
     "horizons": {
       "1": {
-        "matured": 658,
+        "matured": 665,
         "pending": 7,
         "missing_entry": 14,
         "missing_market_date": 0,
@@ -17,8 +17,8 @@
         "duplicate": 0
       },
       "5": {
-        "matured": 630,
-        "pending": 35,
+        "matured": 644,
+        "pending": 28,
         "missing_entry": 14,
         "missing_market_date": 0,
         "excluded_evidence": 0,
@@ -26,8 +26,8 @@
         "duplicate": 0
       },
       "10": {
-        "matured": 595,
-        "pending": 70,
+        "matured": 609,
+        "pending": 63,
         "missing_entry": 14,
         "missing_market_date": 0,
         "excluded_evidence": 0,
@@ -35,8 +35,8 @@
         "duplicate": 0
       },
       "20": {
-        "matured": 525,
-        "pending": 140,
+        "matured": 539,
+        "pending": 133,
         "missing_entry": 14,
         "missing_market_date": 0,
         "excluded_evidence": 0,
@@ -46,16 +46,16 @@
     }
   },
   "shadow": {
-    "logged_days": 83,
-    "unique_market_dates": 83,
+    "logged_days": 84,
+    "unique_market_dates": 84,
     "rows_without_observed_timestamp": 70,
     "horizons": {
       "1": {
-        "matured": 23,
-        "pending": 1,
+        "matured": 24,
+        "pending": 0,
         "missing_entry": 0,
         "missing_market_date": 0,
-        "excluded_evidence": 545,
+        "excluded_evidence": 552,
         "excluded_neutral": 12,
         "duplicate": 0
       },
@@ -64,7 +64,7 @@
         "pending": 1,
         "missing_entry": 0,
         "missing_market_date": 0,
-        "excluded_evidence": 545,
+        "excluded_evidence": 552,
         "excluded_neutral": 12,
         "duplicate": 0
       },
@@ -73,7 +73,7 @@
         "pending": 2,
         "missing_entry": 0,
         "missing_market_date": 0,
-        "excluded_evidence": 545,
+        "excluded_evidence": 552,
         "excluded_neutral": 12,
         "duplicate": 0
       }
