@@ -7322,6 +7322,94 @@
         "MYR": 0.310356,
         "CHF": 1.524654
       }
+    },
+    {
+      "run_date_sgt": "2026-12-05",
+      "observed_at_utc": "2026-12-04T23:43:36.844765+00:00",
+      "market_date": "2026-12-04",
+      "app_release": "3.3-phase3a3-direction-semantics",
+      "shadow_mode": true,
+      "news_scores": {
+        "USD": 2.5,
+        "JPY": 2.5,
+        "EUR": 2.5,
+        "GBP": 2.5,
+        "AUD": 2.7,
+        "MYR": 2.5,
+        "CHF": 2.5
+      },
+      "news_labels": {
+        "USD": "Relevant coverage / insufficient directional evidence",
+        "JPY": "Relevant coverage / insufficient directional evidence",
+        "EUR": "Relevant coverage / insufficient directional evidence",
+        "GBP": "Relevant coverage / insufficient directional evidence",
+        "AUD": "Mixed / neutral",
+        "MYR": "Unavailable",
+        "CHF": "Relevant coverage / insufficient directional evidence"
+      },
+      "news_confidence_pct": {
+        "USD": 38,
+        "JPY": 42,
+        "EUR": 41,
+        "GBP": 42,
+        "AUD": 52,
+        "MYR": 0,
+        "CHF": 31
+      },
+      "news_coverage_quality": {
+        "USD": "Thin",
+        "JPY": "Thin",
+        "EUR": "Thin",
+        "GBP": "Thin",
+        "AUD": "Adequate",
+        "MYR": "Unavailable",
+        "CHF": "Thin"
+      },
+      "news_evidence_eligible": {
+        "USD": false,
+        "JPY": false,
+        "EUR": false,
+        "GBP": false,
+        "AUD": true,
+        "MYR": false,
+        "CHF": false
+      },
+      "official_article_count": {
+        "USD": 0,
+        "JPY": 4,
+        "EUR": 1,
+        "GBP": 1,
+        "AUD": 0,
+        "MYR": 0,
+        "CHF": 0
+      },
+      "directional_article_count": {
+        "USD": 0,
+        "JPY": 0,
+        "EUR": 0,
+        "GBP": 0,
+        "AUD": 2,
+        "MYR": 0,
+        "CHF": 0
+      },
+      "article_count": {
+        "USD": 2,
+        "JPY": 5,
+        "EUR": 1,
+        "GBP": 4,
+        "AUD": 4,
+        "MYR": 0,
+        "CHF": 1
+      },
+      "rates_sgd": {
+        "USD": 1.296361,
+        "JPY": 0.804944,
+        "EUR": 1.4002,
+        "GBP": 1.678635,
+        "AUD": 0.851496,
+        "MYR": 0.309539,
+        "CHF": 1.518161
+      }
     }
   ]
 }

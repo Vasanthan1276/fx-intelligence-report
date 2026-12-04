@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-03T18:44:23.748864+00:00",
-  "run_date_sgt": "2026-12-04",
-  "market_date": "2026-12-03",
+  "generated_at_utc": "2026-12-04T23:43:35.740541+00:00",
+  "run_date_sgt": "2026-12-05",
+  "market_date": "2026-12-04",
   "phase": "Phase 3A.3 \u2014 direction semantics & source-quality shadow mode",
-  "source": "Pair-aware relevance-filtered GDELT + official central-bank communications (0/7 usable; 5 thin; 64 API calls; 0 cache hits; 52 rate-limit retries)",
+  "source": "Pair-aware relevance-filtered GDELT + official central-bank communications (1/7 usable; 5 thin; 52 API calls; 0 cache hits; 36 rate-limit retries)",
   "lookback": "96h",
   "fallback_lookback": "7d",
   "official_lookback_days": 10,
@@ -16,10 +16,10 @@
       "evidence_eligible": false,
       "score": 2.5,
       "label": "Relevant coverage / insufficient directional evidence",
-      "confidence_pct": 36,
+      "confidence_pct": 38,
       "article_count": 2,
       "retrieved_article_count": 12,
-      "rejected_article_count": 10,
+      "rejected_article_count": 4,
       "directional_article_count": 0,
       "official_directional_count": 0,
       "media_directional_count": 0,
@@ -32,50 +32,50 @@
       "horizon": "Short term (1\u201310 trading days)",
       "articles": [
         {
-          "title": "US jobs data , OPEC+ and BoJ outlook to take centre stage next week ahead of Fed meeting",
-          "url": "https://www.moneycontrol.com/news/opinion/us-jobs-data-opec-and-boj-outlook-to-take-centre-stage-next-week-ahead-of-fed-meeting-14091240.html",
-          "domain": "moneycontrol.com",
-          "seen_utc": "2026-11-29T13:45:00+00:00",
+          "title": "Trump urges lower interest rates ahead of Fed meeting , says Federal Reserve Chair Warsh praised US economy during call",
+          "url": "http://www.arabherald.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+          "domain": "arabherald.com",
+          "seen_utc": "2026-12-04T02:30:00+00:00",
           "direction": "neutral",
           "headline_score": 2.5,
-          "weight": 0.589,
+          "weight": 0.816,
           "signal_terms": [],
           "source_type": "media",
-          "source_name": "moneycontrol.com",
+          "source_name": "arabherald.com",
           "official": false,
-          "query_tag": "plan-3:7d",
+          "query_tag": "plan-2:96h",
           "relevance_score": 92,
           "relevance_reasons": [
             "target central bank"
           ]
         },
         {
-          "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
-          "url": "https://www.livemint.com/market/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data-11795998364902.html",
-          "domain": "livemint.com",
-          "seen_utc": "2026-11-30T01:15:00+00:00",
+          "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+          "url": "https://www.clickondetroit.com/news/politics/2026/12/03/trump-says-federal-reserve-chair-warsh-reached-out-to-praise-economic-growth/",
+          "domain": "clickondetroit.com",
+          "seen_utc": "2026-12-04T02:30:00+00:00",
           "direction": "neutral",
           "headline_score": 2.5,
-          "weight": 0.574,
+          "weight": 0.816,
           "signal_terms": [],
           "source_type": "media",
-          "source_name": "livemint.com",
+          "source_name": "clickondetroit.com",
           "official": false,
-          "query_tag": "plan-3:7d",
-          "relevance_score": 78,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 92,
           "relevance_reasons": [
-            "target-country macro"
+            "target central bank"
           ]
         }
       ],
       "official_feed_errors": [],
       "query_errors": [
         "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22US+dollar%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&maxrecord",
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Federal+Reserve%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=ArtList&maxr"
+        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22US+inflation%22+OR+%22US+jobs%22+OR+%22US+GDP%22%29&mode=ArtList&maxrecords=12&"
       ],
       "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
       "next_policy_event": "2026-12-09",
-      "days_to_policy_event": 6,
+      "days_to_policy_event": 5,
       "event_risk_label": "High",
       "event_calendar_source": "Federal Reserve FOMC calendar"
     },
@@ -86,20 +86,38 @@
       "score": 2.5,
       "label": "Relevant coverage / insufficient directional evidence",
       "confidence_pct": 42,
-      "article_count": 6,
-      "retrieved_article_count": 24,
+      "article_count": 5,
+      "retrieved_article_count": 23,
       "rejected_article_count": 18,
       "directional_article_count": 0,
       "official_directional_count": 0,
       "media_directional_count": 0,
-      "official_article_count": 3,
-      "media_article_count": 3,
-      "source_diversity": 4,
+      "official_article_count": 4,
+      "media_article_count": 1,
+      "source_diversity": 2,
       "agreement_pct": null,
-      "query_attempts": 3,
+      "query_attempts": 2,
       "query_successes": 2,
       "horizon": "Short term (1\u201310 trading days)",
       "articles": [
+        {
+          "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+          "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+          "domain": "boj.or.jp",
+          "seen_utc": "2026-12-04T07:00:00+00:00",
+          "direction": "neutral",
+          "headline_score": 2.5,
+          "weight": 1.441,
+          "signal_terms": [],
+          "source_type": "official",
+          "source_name": "Bank of Japan updates",
+          "official": true,
+          "query_tag": "official-feed",
+          "relevance_score": 96,
+          "relevance_reasons": [
+            "official policy/macro/FX content"
+          ]
+        },
         {
           "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
           "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
@@ -155,36 +173,18 @@
           ]
         },
         {
-          "title": "BOJ Says Japan Core Inflation Could Exceed 3 % Toward March 2027",
-          "url": "https://econotimes.com/BOJ-Says-Japan-Core-Inflation-Could-Exceed-3-Toward-March-2027-1781581",
-          "domain": "econotimes.com",
-          "seen_utc": "2026-11-30T02:30:00+00:00",
-          "direction": "neutral",
-          "headline_score": 2.5,
-          "weight": 0.589,
-          "signal_terms": [],
-          "source_type": "media",
-          "source_name": "econotimes.com",
-          "official": false,
-          "query_tag": "plan-3:7d",
-          "relevance_score": 92,
-          "relevance_reasons": [
-            "target central bank"
-          ]
-        },
-        {
           "title": "Japan inflation mindset - The HinduBusinessLine",
           "url": "https://www.thehindubusinessline.com/opinion/japans-inflation-mindset/article71770145.ece",
           "domain": "thehindubusinessline.com",
           "seen_utc": "2026-12-03T02:30:00+00:00",
           "direction": "neutral",
           "headline_score": 2.5,
-          "weight": 0.884,
+          "weight": 0.689,
           "signal_terms": [],
           "source_type": "media",
           "source_name": "thehindubusinessline.com",
           "official": false,
-          "query_tag": "plan-3:7d",
+          "query_tag": "plan-2:96h",
           "relevance_score": 78,
           "relevance_reasons": [
             "target-country macro"
@@ -192,13 +192,11 @@
         }
       ],
       "official_feed_errors": [],
-      "query_errors": [
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Bank+of+Japan%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=ArtList&maxrec"
-      ],
+      "query_errors": [],
       "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
       "next_policy_event": "2026-12-18",
-      "days_to_policy_event": 15,
-      "event_risk_label": "Moderate",
+      "days_to_policy_event": 14,
+      "event_risk_label": "Elevated",
       "event_calendar_source": "Bank of Japan MPM schedule"
     },
     "EUR": {
@@ -209,8 +207,8 @@
       "label": "Relevant coverage / insufficient directional evidence",
       "confidence_pct": 41,
       "article_count": 1,
-      "retrieved_article_count": 1,
-      "rejected_article_count": 0,
+      "retrieved_article_count": 13,
+      "rejected_article_count": 12,
       "directional_article_count": 0,
       "official_directional_count": 0,
       "media_directional_count": 0,
@@ -219,7 +217,7 @@
       "source_diversity": 1,
       "agreement_pct": null,
       "query_attempts": 3,
-      "query_successes": 0,
+      "query_successes": 1,
       "horizon": "Short term (1\u201310 trading days)",
       "articles": [
         {
@@ -244,13 +242,12 @@
       ],
       "official_feed_errors": [],
       "query_errors": [
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22euro%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&maxrecords=12&",
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22European+Central+Bank%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=ArtLis",
+        "Expecting value: line 1 column 1 (char 0)",
         "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22euro+area+inflation%22+OR+%22euro+area+growth%22+OR+%22eurozone+GDP%22%29&mode="
       ],
       "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
       "next_policy_event": "2026-12-17",
-      "days_to_policy_event": 14,
+      "days_to_policy_event": 13,
       "event_risk_label": "Elevated",
       "event_calendar_source": "ECB Governing Council calendar"
     },
@@ -258,20 +255,20 @@
       "status": "Thin",
       "coverage_quality": "Thin",
       "evidence_eligible": false,
-      "score": 3.75,
+      "score": 2.5,
       "label": "Relevant coverage / insufficient directional evidence",
       "confidence_pct": 42,
-      "article_count": 2,
+      "article_count": 4,
       "retrieved_article_count": 25,
-      "rejected_article_count": 23,
-      "directional_article_count": 1,
+      "rejected_article_count": 14,
+      "directional_article_count": 0,
       "official_directional_count": 0,
-      "media_directional_count": 1,
+      "media_directional_count": 0,
       "official_article_count": 1,
-      "media_article_count": 1,
-      "source_diversity": 2,
-      "agreement_pct": 100,
-      "query_attempts": 3,
+      "media_article_count": 3,
+      "source_diversity": 4,
+      "agreement_pct": null,
+      "query_attempts": 2,
       "query_successes": 2,
       "horizon": "Short term (1\u201310 trading days)",
       "articles": [
@@ -294,84 +291,174 @@
           ]
         },
         {
-          "title": "GBP / USD Forex Signal 30 / 11 : Sterling Tests 1 . 3073 Support",
-          "url": "https://www.dailyforex.com/forex-technical-analysis/2026/11/gbpusd-signal-30-november-2026/252312",
-          "domain": "dailyforex.com",
-          "seen_utc": "2026-11-30T11:30:00+00:00",
-          "direction": "strengthening",
-          "headline_score": 3.75,
-          "weight": 0.583,
-          "signal_terms": [
-            "+sterling support"
-          ],
+          "title": "OECD Raises united kingdom Growth Outlook While Inflation May Reach 4 . 5 %",
+          "url": "https://econotimes.com/OECD-Raises-UK-Growth-Outlook-While-Inflation-May-Reach-4-5-1783284",
+          "domain": "econotimes.com",
+          "seen_utc": "2026-12-04T11:00:00+00:00",
+          "direction": "neutral",
+          "headline_score": 2.5,
+          "weight": 0.884,
+          "signal_terms": [],
           "source_type": "media",
-          "source_name": "dailyforex.com",
+          "source_name": "econotimes.com",
           "official": false,
-          "query_tag": "plan-1:96h",
-          "relevance_score": 86,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 78,
           "relevance_reasons": [
-            "target currency/economy named"
+            "target-country macro"
+          ]
+        },
+        {
+          "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve \u2013 OECD",
+          "url": "https://www.salisburyjournal.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+          "domain": "salisburyjournal.co.uk",
+          "seen_utc": "2026-12-04T11:00:00+00:00",
+          "direction": "neutral",
+          "headline_score": 2.5,
+          "weight": 0.884,
+          "signal_terms": [],
+          "source_type": "media",
+          "source_name": "salisburyjournal.co.uk",
+          "official": false,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 78,
+          "relevance_reasons": [
+            "target-country macro"
+          ]
+        },
+        {
+          "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve \u2013 OECD | Harwich and Manningtree Standard",
+          "url": "https://www.harwichandmanningtreestandard.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
+          "domain": "harwichandmanningtreestandard.co.uk",
+          "seen_utc": "2026-12-04T11:00:00+00:00",
+          "direction": "neutral",
+          "headline_score": 2.5,
+          "weight": 0.884,
+          "signal_terms": [],
+          "source_type": "media",
+          "source_name": "harwichandmanningtreestandard.co.uk",
+          "official": false,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 78,
+          "relevance_reasons": [
+            "target-country macro"
           ]
         }
       ],
       "official_feed_errors": [],
-      "query_errors": [
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22UK+inflation%22+OR+%22UK+wages%22+OR+%22UK+GDP%22%29&mode=ArtList&maxrecords=12"
-      ],
+      "query_errors": [],
       "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
       "next_policy_event": "2026-12-17",
-      "days_to_policy_event": 14,
+      "days_to_policy_event": 13,
       "event_risk_label": "Elevated",
       "event_calendar_source": "Bank of England MPC calendar"
     },
     "AUD": {
-      "status": "Thin",
-      "coverage_quality": "Thin",
-      "evidence_eligible": false,
-      "score": 2.5,
-      "label": "Relevant coverage / insufficient directional evidence",
-      "confidence_pct": 33,
-      "article_count": 1,
-      "retrieved_article_count": 24,
-      "rejected_article_count": 23,
-      "directional_article_count": 0,
+      "status": "Available",
+      "coverage_quality": "Adequate",
+      "evidence_eligible": true,
+      "score": 2.7,
+      "label": "Mixed / neutral",
+      "confidence_pct": 52,
+      "article_count": 4,
+      "retrieved_article_count": 7,
+      "rejected_article_count": 3,
+      "directional_article_count": 2,
       "official_directional_count": 0,
-      "media_directional_count": 0,
+      "media_directional_count": 2,
       "official_article_count": 0,
-      "media_article_count": 1,
-      "source_diversity": 1,
-      "agreement_pct": null,
-      "query_attempts": 4,
-      "query_successes": 2,
+      "media_article_count": 4,
+      "source_diversity": 4,
+      "agreement_pct": 50,
+      "query_attempts": 3,
+      "query_successes": 1,
       "horizon": "Short term (1\u201310 trading days)",
       "articles": [
         {
-          "title": "Weak Australian dollar and Black Sea issues buoy grain prices | The Land",
-          "url": "https://www.theland.com.au/story/9401491/weak-australian-dollar-and-black-sea-issues-buoy-grain-prices/",
-          "domain": "theland.com.au",
-          "seen_utc": "2026-12-01T21:30:00+00:00",
+          "title": "Slowing Growth Makes Another RBA Rate Hike Less Likely",
+          "url": "https://www.miragenews.com/slowing-growth-makes-another-rba-rate-hike-less-1786993/",
+          "domain": "miragenews.com",
+          "seen_utc": "2026-12-02T05:30:00+00:00",
+          "direction": "strengthening",
+          "headline_score": 3.62,
+          "weight": 0.707,
+          "signal_terms": [
+            "+rate hike"
+          ],
+          "source_type": "media",
+          "source_name": "miragenews.com",
+          "official": false,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 92,
+          "relevance_reasons": [
+            "target central bank"
+          ]
+        },
+        {
+          "title": "Australia GDP Expands 0 . 3 % in September Quarter , Annual Growth Slows to 1 . 9 %",
+          "url": "https://econotimes.com/Australia-GDP-Expands-0-3-in-September-Quarter-Annual-Growth-Slows-to-1-9-1782393",
+          "domain": "econotimes.com",
+          "seen_utc": "2026-12-02T02:15:00+00:00",
+          "direction": "weakening",
+          "headline_score": 1.75,
+          "weight": 0.689,
+          "signal_terms": [
+            "-growth slows"
+          ],
+          "source_type": "media",
+          "source_name": "econotimes.com",
+          "official": false,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 78,
+          "relevance_reasons": [
+            "target-country macro"
+          ]
+        },
+        {
+          "title": "Will the RBA raise rates again ?",
+          "url": "https://www.brokernews.com.au/news/breaking-news/will-the-rba-raise-rates-again-290434.aspx",
+          "domain": "brokernews.com.au",
+          "seen_utc": "2026-12-04T03:30:00+00:00",
           "direction": "neutral",
           "headline_score": 2.5,
-          "weight": 0.7,
+          "weight": 0.816,
           "signal_terms": [],
           "source_type": "media",
-          "source_name": "theland.com.au",
+          "source_name": "brokernews.com.au",
           "official": false,
-          "query_tag": "plan-1:96h",
-          "relevance_score": 86,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 92,
           "relevance_reasons": [
-            "target currency/economy named"
+            "target central bank"
+          ]
+        },
+        {
+          "title": "Australian housing market suffers its worst downturn in four decades - Economy",
+          "url": "http://www.thejakartapost.com/business/2026/12/01/australian-housing-market-suffers-its-worst-downturn-in-four-decades",
+          "domain": "thejakartapost.com",
+          "seen_utc": "2026-12-01T04:30:00+00:00",
+          "direction": "neutral",
+          "headline_score": 2.5,
+          "weight": 0.574,
+          "signal_terms": [],
+          "source_type": "media",
+          "source_name": "thejakartapost.com",
+          "official": false,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 78,
+          "relevance_reasons": [
+            "target-country macro"
           ]
         }
       ],
       "official_feed_errors": [],
       "query_errors": [
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Reserve+Bank+of+Australia%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=Ar",
+        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Australian+dollar%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&m",
         "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28inflation+OR+%22monetary+policy%22+OR+%22interest+rate%22+OR+economy%29+domainis%3"
       ],
       "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
       "next_policy_event": "2026-12-08",
-      "days_to_policy_event": 5,
+      "days_to_policy_event": 4,
       "event_risk_label": "High",
       "event_calendar_source": "Reserve Bank of Australia board schedule"
     },
@@ -393,12 +480,11 @@
       "source_diversity": 0,
       "agreement_pct": null,
       "query_attempts": 4,
-      "query_successes": 2,
+      "query_successes": 3,
       "horizon": "Short term (1\u201310 trading days)",
       "articles": [],
       "official_feed_errors": [],
       "query_errors": [
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Malaysia+inflation%22+OR+%22Malaysia+growth%22+OR+%22Malaysia+GDP%22%29&mode=Ar",
         "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28inflation+OR+%22monetary+policy%22+OR+%22interest+rate%22+OR+economy%29+domainis%3"
       ],
       "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
@@ -408,35 +494,53 @@
       "event_calendar_source": "Bank Negara Malaysia MPC schedule"
     },
     "CHF": {
-      "status": "Unavailable",
-      "coverage_quality": "Unavailable",
+      "status": "Thin",
+      "coverage_quality": "Thin",
       "evidence_eligible": false,
       "score": 2.5,
-      "label": "Unavailable",
-      "confidence_pct": 0,
-      "article_count": 0,
-      "retrieved_article_count": 1,
+      "label": "Relevant coverage / insufficient directional evidence",
+      "confidence_pct": 31,
+      "article_count": 1,
+      "retrieved_article_count": 2,
       "rejected_article_count": 1,
       "directional_article_count": 0,
       "official_directional_count": 0,
       "media_directional_count": 0,
       "official_article_count": 0,
-      "media_article_count": 0,
-      "source_diversity": 0,
+      "media_article_count": 1,
+      "source_diversity": 1,
       "agreement_pct": null,
       "query_attempts": 4,
-      "query_successes": 1,
+      "query_successes": 2,
       "horizon": "Short term (1\u201310 trading days)",
-      "articles": [],
+      "articles": [
+        {
+          "title": "Swiss economy comes back down to earth in Q3 as GDP misses estimates",
+          "url": "https://investinglive.com/news/swiss-economy-comes-back-down-to-earth-in-q3-as-gdp-misses-estimates/",
+          "domain": "investinglive.com",
+          "seen_utc": "2026-11-30T11:30:00+00:00",
+          "direction": "neutral",
+          "headline_score": 2.5,
+          "weight": 0.574,
+          "signal_terms": [],
+          "source_type": "media",
+          "source_name": "investinglive.com",
+          "official": false,
+          "query_tag": "plan-3:7d",
+          "relevance_score": 78,
+          "relevance_reasons": [
+            "target-country macro"
+          ]
+        }
+      ],
       "official_feed_errors": [],
       "query_errors": [
         "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Swiss+franc%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&maxreco",
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Switzerland+inflation%22+OR+%22Swiss+growth%22+OR+%22Switzerland+GDP%22%29&mode",
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28inflation+OR+%22monetary+policy%22+OR+%22interest+rate%22+OR+economy%29+domainis%3"
+        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Swiss+National+Bank%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=ArtList&"
       ],
       "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
       "next_policy_event": "2026-12-10",
-      "days_to_policy_event": 7,
+      "days_to_policy_event": 6,
       "event_risk_label": "High",
       "event_calendar_source": "Swiss National Bank monetary policy assessment schedule"
     }
