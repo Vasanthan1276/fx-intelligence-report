@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "state": "no_new_market_data",
+  "state": "updated",
   "run_context": "github_actions",
-  "using_cached_snapshot": true,
-  "last_attempt_at_utc": "2026-12-05T00:00:15.646078+00:00",
-  "completed_at_utc": "2026-12-05T00:00:18.950009+00:00",
-  "last_successful_check_at_utc": "2026-12-05T00:00:18.950022+00:00",
-  "last_model_update_at_utc": "2026-12-04T23:43:35.741297+00:00",
-  "market_date": "2026-12-04",
-  "run_url": "https://github.com/Vasanthan1276/fx-intelligence-report/actions/runs/47451047042",
+  "using_cached_snapshot": false,
+  "last_attempt_at_utc": "2026-12-08T05:18:17.159208+00:00",
+  "completed_at_utc": "2026-12-08T05:40:05.740440+00:00",
+  "last_successful_check_at_utc": "2026-12-08T05:40:05.740455+00:00",
+  "last_model_update_at_utc": "2026-12-08T05:40:04.887735+00:00",
+  "market_date": "2026-12-07",
+  "run_url": "https://github.com/Vasanthan1276/fx-intelligence-report/actions/runs/47993180183",
   "fx_fetch": {
-    "checked_at_utc": "2026-12-05T00:00:16.803787+00:00",
+    "checked_at_utc": "2026-12-08T05:18:17.667798+00:00",
     "sources": [
       {
         "name": "ECB Data Portal API",
@@ -22,7 +22,7 @@
             "status": "received"
           }
         ],
-        "latest_observation": "2026-12-04"
+        "latest_observation": "2026-12-07"
       }
     ],
     "selected_source": "ECB Data Portal API"

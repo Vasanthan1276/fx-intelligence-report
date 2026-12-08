@@ -229,7 +229,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
 .job-failed{color:var(--red);font-weight:700}
 #chart-error{padding:15px;color:var(--amber)}
 </style>
-<script>window.fxReviewConfig = {"marketDate": "2026-12-04", "snapshotAt": "2026-12-04T23:43:35.741297+00:00", "status": {"schema_version": 1, "state": "no_new_market_data", "run_context": "github_actions", "using_cached_snapshot": true, "last_attempt_at_utc": "2026-12-05T00:00:15.646078+00:00", "completed_at_utc": "2026-12-05T00:00:18.950009+00:00", "last_successful_check_at_utc": "2026-12-05T00:00:18.950022+00:00", "last_model_update_at_utc": "2026-12-04T23:43:35.741297+00:00", "market_date": "2026-12-04", "run_url": "https://github.com/Vasanthan1276/fx-intelligence-report/actions/runs/47451047042", "fx_fetch": {"checked_at_utc": "2026-12-05T00:00:16.803787+00:00", "sources": [{"name": "ECB Data Portal API", "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY+GBP+AUD+MYR+CHF+SGD.EUR.SP00.A", "status": "available", "attempts": [{"attempt": 1, "status": "received"}], "latest_observation": "2026-12-04"}], "selected_source": "ECB Data Portal API"}, "previous_failure": null}};</script>
+<script>window.fxReviewConfig = {"marketDate": "2026-12-07", "snapshotAt": "2026-12-08T05:40:04.887735+00:00", "status": {"schema_version": 1, "state": "updated", "run_context": "github_actions", "using_cached_snapshot": false, "last_attempt_at_utc": "2026-12-08T05:18:17.159208+00:00", "completed_at_utc": "2026-12-08T05:40:05.740440+00:00", "last_successful_check_at_utc": "2026-12-08T05:40:05.740455+00:00", "last_model_update_at_utc": "2026-12-08T05:40:04.887735+00:00", "market_date": "2026-12-07", "run_url": "https://github.com/Vasanthan1276/fx-intelligence-report/actions/runs/47993180183", "fx_fetch": {"checked_at_utc": "2026-12-08T05:18:17.667798+00:00", "sources": [{"name": "ECB Data Portal API", "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY+GBP+AUD+MYR+CHF+SGD.EUR.SP00.A", "status": "available", "attempts": [{"attempt": 1, "status": "received"}], "latest_observation": "2026-12-07"}], "selected_source": "ECB Data Portal API"}, "previous_failure": null}};</script>
 <script src="dashboard-health.js" defer></script>
 </head>
 <body>
@@ -237,8 +237,8 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
   <nav class="legacy-navigation" aria-label="Dashboard layouts"><strong>Old dashboard</strong><a href="./">Updated dashboard</a><a href="./#source-health">Source health &amp; validation</a></nav>
   <aside class="legacy-notice" aria-label="Snapshot health">
     <p>Original layout, updated from the same data as the new dashboard. Phase 2C baseline unchanged; Phase 3A.3 news remains shadow-only with 0% recommendation weight. Scores and confidence labels are not probabilities of success.</p>
-    <p>Model snapshot: <strong id="snapshot-time">2026-12-04T23:43:35.741297+00:00 UTC</strong> · ECB daily reference rates, not live quotes.</p>
-    <div id="freshness-banner" class="freshness-banner warning" role="status">Snapshot observation: 2026-12-04. Freshness needs JavaScript to evaluate against today's date. Check source health before using these recorded recommendations.</div>
+    <p>Model snapshot: <strong id="snapshot-time">2026-12-08T05:40:04.887735+00:00 UTC</strong> · ECB daily reference rates, not live quotes.</p>
+    <div id="freshness-banner" class="freshness-banner warning" role="status">Snapshot observation: 2026-12-07. Freshness needs JavaScript to evaluate against today's date. Check source health before using these recorded recommendations.</div>
     <p id="workflow-check">Current job status not checked yet. <a href="https://github.com/Vasanthan1276/fx-intelligence-report/actions/workflows/update-fx.yml">View Actions</a></p>
   </aside>
   <header class="topbar">
@@ -248,18 +248,18 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
       <p class="subtitle">The Phase 2C baseline remains frozen. Phase 3A.3 keeps the separate news/event shadow layer pair-aware and relevance-filtered, with stricter official-source admission, English-language interpretation and minimum directional evidence.</p>
     </div>
     <div class="status-panel">
-      <div><span>Market data</span><strong>2026-12-04</strong></div>
+      <div><span>Market data</span><strong>2026-12-07</strong></div>
       <div><span>Model</span><strong>2.2-phase2c-baseline</strong></div>
       <div><span>Monitoring release</span><strong>3.3-phase3a3-direction-semantics</strong></div>
       <div><span>Baseline status</span><strong>Core scoring frozen</strong></div>
-      <div><span>Score-change comparison</span><strong>2026-12-03</strong></div>
+      <div><span>Score-change comparison</span><strong>2026-12-04</strong></div>
       <div><span>FX source</span><strong>ECB Data Portal API</strong></div>
       <div><span>Policy source</span><strong>BIS central bank policy rates (7/7 available)</strong></div>
       <div><span>Macro source</span><strong>IMF World Economic Outlook via DataMapper</strong></div>
       <div><span>Forward layer</span><strong>BIS + IMF + FX trend model</strong></div>
       <div><span>Event calendars</span><strong>Official 2026 central-bank schedules</strong></div>
-      <div><span>News/event shadow</span><strong>Pair-aware relevance-filtered GDELT + official central-bank communications (1/7 usable; 5 thin; 52 API calls; 0 cache hits; 36 rate-limit retries)</strong></div>
-      <div><span>Shadow run (SGT)</span><strong>2026-12-05</strong></div>
+      <div><span>News/event shadow</span><strong>Pair-aware relevance-filtered GDELT + official central-bank communications (0/7 usable; 2 thin; 65 API calls; 0 cache hits; 52 rate-limit retries)</strong></div>
+      <div><span>Shadow run (SGT)</span><strong>2026-12-08</strong></div>
       <div><span>Cross-check</span><strong>Yahoo Finance market snapshot (validation only)</strong></div>
     </div>
   </header>
@@ -267,35 +267,35 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
   <section class="hero">
     <div class="hero-card">
       <h3>Best current opportunity</h3>
-      <div class="hero-opportunity"><span>AUD</span> · Patient Accumulate</div>
-      <div class="hero-score"><strong>3.84/5</strong><span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.14</span><span>Opportunity · A$1 = S$0.8515</span></div>
+      <div class="hero-opportunity"><span>AUD</span> · Accumulate</div>
+      <div class="hero-score"><strong>3.74/5</strong><span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.10</span><span>Opportunity · A$1 = S$0.8525</span></div>
       <div class="hero-split">
-        <div>Market <strong>4.17/5</strong></div>
+        <div>Market <strong>4.02/5</strong></div>
         <div>Macro backdrop <strong>3.08/5</strong></div>
-        <div>Forward outlook <strong>1.63/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.21</span></strong></div>
-        <div>Buy urgency <strong>2.44/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.09</span> · Low</strong></div>
-        <div>Model/data quality <strong>76%</strong></div>
-        <div>Signal agreement <strong>47%</strong></div>
-        <div>News/event shadow <strong>2.70/5 · Mixed / neutral</strong></div>
+        <div>Forward outlook <strong>1.84/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.21</span></strong></div>
+        <div>Buy urgency <strong>2.56/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.12</span> · Low</strong></div>
+        <div>Model/data quality <strong>79%</strong></div>
+        <div>Signal agreement <strong>56%</strong></div>
+        <div>News/event shadow <strong>2.50/5 · Unavailable</strong></div>
       </div>
-      <div class="daily-change-row"><span>Change vs 2026-12-03</span><strong>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.14</span> Forward <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.21</span> Urgency <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.09</span></strong></div>
-      <p class="hero-copy">Historically attractive: current cost is in the cheapest 17% of the 5-year range.</p>
+      <div class="daily-change-row"><span>Change vs 2026-12-04</span><strong>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.10</span> Forward <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.21</span> Urgency <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.12</span></strong></div>
+      <p class="hero-copy">Historically attractive: current cost is in the cheapest 18% of the 5-year range.</p>
       <p class="hero-macro">Macro view: Reserve Bank of Australia policy rate is 4.60% and up 50 bp over 6 months.</p>
       <p class="hero-macro">Forward view: Recent policy trend: Hawkish — based on actual 6- and 12-month policy-rate changes. Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</p>
       <p class="hero-macro">Timing view: Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</p>
-      <p class="hero-macro">Phase 3A.3 shadow: 2.70/5 · Mixed / neutral · 52% headline confidence. This does not affect the action.</p>
+      <p class="hero-macro">Phase 3A.3 shadow: 2.50/5 · Unavailable · 0% headline confidence. This does not affect the action.</p>
     </div>
     <div class="hero-side">
       <h3>Suggested action</h3>
-      <div class="big-action">Small staged purchases; no need to rush</div>
+      <div class="big-action">Start or continue gradual buying</div>
       <p><strong>Historical valuation:</strong> Strong Historical Value<br>
       <strong>Attractive-value threshold:</strong> S$0.8779<br>
       <strong>Strong-value threshold:</strong> S$0.8560<br>
-      <strong>Forward outlook:</strong> 1.63/5 · Supports waiting<br>
-      <strong>Buy urgency:</strong> 2.44/5 · Low<br>
-      <strong>Model/data quality:</strong> 76% · 47% signal agreement<br>
-      <strong>Next policy event:</strong> 2026-12-08 · 4 days · High risk</p>
-      <p>10% of your planned discretionary conversion is the model's current suggested first tranche. Phase 3A.3 keeps the Phase 2C scoring logic frozen. News/event intelligence is displayed and logged separately in shadow mode; it cannot change this action or tranche during the validation period.</p>
+      <strong>Forward outlook:</strong> 1.84/5 · Supports waiting<br>
+      <strong>Buy urgency:</strong> 2.56/5 · Low<br>
+      <strong>Model/data quality:</strong> 79% · 56% signal agreement<br>
+      <strong>Next policy event:</strong> 2026-12-08 · today · Very high risk</p>
+      <p>15% of your planned discretionary conversion is the model's current suggested first tranche. Phase 3A.3 keeps the Phase 2C scoring logic frozen. News/event intelligence is displayed and logged separately in shadow mode; it cannot change this action or tranche during the validation period.</p>
     </div>
   </section>
 
@@ -303,70 +303,70 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
     <div><h2>Currency opportunity ranking</h2><p>Highest Opportunity Score first. Forward Outlook and Buy Urgency are shown separately so valuation is not confused with timing pressure.</p></div>
   </div>
   <section class="cards">
-        <article class="currency-card" data-code="AUD" data-score="3.84">
+        <article class="currency-card" data-code="AUD" data-score="3.74">
           <div class="card-topline">
             <div>
               <div class="rank">#1 opportunity</div>
               <h2>AUD <span>Australian Dollar</span></h2>
             </div>
             <div class="score-ring score-good">
-              <strong>3.84</strong><small>/ 5 opportunity</small>
+              <strong>3.74</strong><small>/ 5 opportunity</small>
             </div>
           </div>
 
           <div class="score-split">
-            <div><span>Market & valuation</span><strong class="score-strong">4.17/5</strong></div>
+            <div><span>Market & valuation</span><strong class="score-strong">4.02/5</strong></div>
             <div><span>Macro backdrop</span><strong class="score-good">3.08/5</strong></div>
-            <div><span>Forward outlook</span><strong class="score-weak">1.63/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.21</span></strong></div>
+            <div><span>Forward outlook</span><strong class="score-weak">1.84/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.21</span></strong></div>
           </div>
 
-          <div class="daily-change-row"><span>Change vs 2026-12-03</span><strong>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.14</span> Forward <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.21</span> Urgency <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.09</span></strong></div>
+          <div class="daily-change-row"><span>Change vs 2026-12-04</span><strong>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.10</span> Forward <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.21</span> Urgency <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.12</span></strong></div>
 
           <div class="urgency-box urgency-normal">
             <div class="urgency-head">
-              <div><span>Buy urgency</span><strong>2.44/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.09</span> · Low</strong></div>
-              <div class="urgency-pill">High event risk</div>
+              <div><span>Buy urgency</span><strong>2.56/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.12</span> · Low</strong></div>
+              <div class="urgency-pill">Very high event risk</div>
             </div>
             <div class="urgency-grid">
               <div><span>Forward policy bias</span><strong>Balanced / uncertain</strong></div>
-              <div><span>Forward FX momentum</span><strong>Strong weakening</strong></div>
-              <div><span>Next policy event</span><strong>2026-12-08 · 4 days</strong></div>
-              <div><span>Valuation rarity</span><strong>4.13/5</strong></div>
+              <div><span>Forward FX momentum</span><strong>Weakening</strong></div>
+              <div><span>Next policy event</span><strong>2026-12-08 · today</strong></div>
+              <div><span>Valuation rarity</span><strong>4.09/5</strong></div>
             </div>
           </div>
 
           
       <div class="shadow-box shadow-neutral">
         <div class="shadow-head">
-          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.70/5 · Mixed / neutral</strong></div>
+          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.50/5 · Unavailable</strong></div>
           <div class="shadow-pill">SHADOW ONLY</div>
         </div>
         <div class="coverage-row">
-          <span>Coverage quality</span><strong class="coverage-badge coverage-adequate">Adequate</strong>
-          <small>1/3 media queries successful</small>
+          <span>Coverage quality</span><strong class="coverage-badge coverage-unavailable">Unavailable</strong>
+          <small>1/4 media queries successful</small>
         </div>
         <div class="shadow-grid">
-          <div><span>Headline confidence</span><strong>52%</strong></div>
-          <div><span>Directional relevant items</span><strong>2/4</strong></div>
+          <div><span>Headline confidence</span><strong>0%</strong></div>
+          <div><span>Directional relevant items</span><strong>0/0</strong></div>
           <div><span>Official relevant items</span><strong>0</strong></div>
-          <div><span>Media relevant items</span><strong>4</strong></div>
+          <div><span>Media relevant items</span><strong>0</strong></div>
         </div>
-        <div class="shadow-secondary">Relevance filter: <strong>4</strong> kept of <strong>7</strong> retrieved · rejected: <strong>3</strong> · Evidence gate: <strong>PASSED</strong></div>
-        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>2</strong> · Source diversity: <strong>4</strong> · Agreement: <strong>50%</strong></div>
-        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-08 · 4 days · High risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate passed; directional calls are eligible for shadow validation. This layer does <strong>not</strong> alter the recommendation.</div>
-        <ul class="shadow-headlines"><li><a href="https://www.miragenews.com/slowing-growth-makes-another-rba-rate-hike-less-1786993/" target="_blank" rel="noopener noreferrer">Slowing Growth Makes Another RBA Rate Hike Less Likely</a><span><b>Media</b> · miragenews.com · strengthening · relevance 92/100 · target central bank</span></li><li><a href="https://econotimes.com/Australia-GDP-Expands-0-3-in-September-Quarter-Annual-Growth-Slows-to-1-9-1782393" target="_blank" rel="noopener noreferrer">Australia GDP Expands 0 . 3 % in September Quarter , Annual Growth Slows to 1 . 9 %</a><span><b>Media</b> · econotimes.com · weakening · relevance 78/100 · target-country macro</span></li><li><a href="https://www.brokernews.com.au/news/breaking-news/will-the-rba-raise-rates-again-290434.aspx" target="_blank" rel="noopener noreferrer">Will the RBA raise rates again ?</a><span><b>Media</b> · brokernews.com.au · neutral · relevance 92/100 · target central bank</span></li><li><a href="http://www.thejakartapost.com/business/2026/12/01/australian-housing-market-suffers-its-worst-downturn-in-four-decades" target="_blank" rel="noopener noreferrer">Australian housing market suffers its worst downturn in four decades - Economy</a><span><b>Media</b> · thejakartapost.com · neutral · relevance 78/100 · target-country macro</span></li></ul>
+        <div class="shadow-secondary">Relevance filter: <strong>0</strong> kept of <strong>7</strong> retrieved · rejected: <strong>7</strong> · Evidence gate: <strong>NOT MET</strong></div>
+        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>0</strong> · Agreement: <strong>—</strong></div>
+        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-08 · 0 days · Very high risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
+        <ul class="shadow-headlines"><li class="shadow-empty">No usable recent items returned for this run.</li></ul>
       </div>
     
 
-          <div class="recommendation rec-accumulate">Patient Accumulate</div>
-          <div class="rate-primary">A$1 = S$0.8515</div>
-          <div class="rate-secondary">S$1 buys 1.174 AUD</div>
+          <div class="recommendation rec-accumulate">Accumulate</div>
+          <div class="rate-primary">A$1 = S$0.8525</div>
+          <div class="rate-secondary">S$1 buys 1.173 AUD</div>
 
           <div class="mini-grid">
-            <div><span>1 month</span><strong>-5.02%</strong></div>
-            <div><span>5Y cost percentile</span><strong>17.5%</strong></div>
-            <div><span>Model/data quality</span><strong>76% · Medium</strong></div>
-            <div><span>Signal agreement</span><strong>47%</strong></div>
+            <div><span>1 month</span><strong>-3.19%</strong></div>
+            <div><span>5Y cost percentile</span><strong>18.2%</strong></div>
+            <div><span>Model/data quality</span><strong>79% · Medium</strong></div>
+            <div><span>Signal agreement</span><strong>56%</strong></div>
           </div>
 
           <div class="macro-box">
@@ -383,12 +383,12 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
 
           <div class="forward-box">
             <div class="forward-head">
-              <div><span>Phase 2C forward outlook</span><strong>1.63/5 · Supports waiting</strong></div>
+              <div><span>Phase 2C forward outlook</span><strong>1.84/5 · Supports waiting</strong></div>
               <div class="forward-note">Model-implied, not futures-implied</div>
             </div>
             <div class="forward-grid">
               <div><span>Policy bias</span><strong>2.91/5</strong><small>Balanced / uncertain</small></div>
-              <div><span>FX momentum</span><strong>0.58/5</strong><small>Strong weakening</small></div>
+              <div><span>FX momentum</span><strong>0.97/5</strong><small>Weakening</small></div>
               <div><span>Data quality</span><strong>89%</strong><small>High</small></div>
             </div>
           </div>
@@ -399,90 +399,90 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
               <div><span>Attractive historical value</span><strong>≤ S$0.8779</strong></div>
               <div><span>Strong historical value</span><strong>≤ S$0.8560</strong></div>
               <div><span>Exceptional historical value</span><strong>≤ S$0.8423</strong></div>
-              <div><span>5Y fair value</span><strong>S$0.8914</strong></div>
+              <div><span>5Y fair value</span><strong>S$0.8913</strong></div>
             </div>
             <div class="zone-gap">In attractive historical-value range</div>
           </div>
 
           <div class="action-box">
-            <div><span>Model action</span><strong>Small staged purchases; no need to rush</strong></div>
-            <div class="allocation">Suggested tranche: 10%</div>
+            <div><span>Model action</span><strong>Start or continue gradual buying</strong></div>
+            <div class="allocation">Suggested tranche: 15%</div>
           </div>
 
           <div class="driver-columns">
-            <div><h4>Market signals</h4><ul><li>Historically attractive: current cost is in the cheapest 17% of the 5-year range.</li><li>Buyer-friendly momentum: SGD cost fell 5.0% over roughly one month.</li><li>Current cost is below its 200-day average, supporting longer-term value.</li></ul></div>
+            <div><h4>Market signals</h4><ul><li>Historically attractive: current cost is in the cheapest 18% of the 5-year range.</li><li>Buyer-friendly momentum: SGD cost fell 3.2% over roughly one month.</li><li>Current cost is below its 200-day average, supporting longer-term value.</li></ul></div>
             <div><h4>Macro signals</h4><ul><li>Reserve Bank of Australia policy rate is 4.60% and up 50 bp over 6 months.</li><li>IMF real-GDP growth outlook is 2026: 1.9%; 2027: 1.6%, 1.4 pp below Singapore next year.</li><li>IMF inflation outlook is 2026: 3.9%; 2027: 3.1%, 0.9 pp above Singapore next year.</li></ul></div>
-            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Hawkish — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Recent price structure still favours the SGD buyer, reducing the need to chase the rate.</li><li>Over one month the currency became 5.02% cheaper in SGD terms.</li></ul></div>
-            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</li><li>Forward FX momentum is strong weakening based on 7D/30D/90D price structure.</li><li>Next Reserve Bank of Australia board schedule event is in 4 days (2026-12-08); event risk is high.</li></ul></div>
+            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Hawkish — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Recent price structure still favours the SGD buyer, reducing the need to chase the rate.</li><li>Over one month the currency became 3.19% cheaper in SGD terms.</li></ul></div>
+            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</li><li>Forward FX momentum is weakening based on 7D/30D/90D price structure.</li><li>Next Reserve Bank of Australia board schedule event is in 0 days (2026-12-08); event risk is very high.</li></ul></div>
           </div>
           <button class="chart-button" onclick="showCurrency('AUD')">View 5-year chart</button>
         </article>
         
 
-        <article class="currency-card" data-code="EUR" data-score="3.75">
+        <article class="currency-card" data-code="EUR" data-score="3.6">
           <div class="card-topline">
             <div>
               <div class="rank">#2 opportunity</div>
               <h2>EUR <span>Euro</span></h2>
             </div>
             <div class="score-ring score-good">
-              <strong>3.75</strong><small>/ 5 opportunity</small>
+              <strong>3.60</strong><small>/ 5 opportunity</small>
             </div>
           </div>
 
           <div class="score-split">
-            <div><span>Market & valuation</span><strong class="score-strong">4.49/5</strong></div>
+            <div><span>Market & valuation</span><strong class="score-strong">4.28/5</strong></div>
             <div><span>Macro backdrop</span><strong class="score-weak">2.02/5</strong></div>
-            <div><span>Forward outlook</span><strong class="score-weak">1.84/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.01</span></strong></div>
+            <div><span>Forward outlook</span><strong class="score-weak">2.10/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.26</span></strong></div>
           </div>
 
-          <div class="daily-change-row"><span>Change vs 2026-12-03</span><strong>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.01</span> Forward <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.01</span> Urgency <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.01</span></strong></div>
+          <div class="daily-change-row"><span>Change vs 2026-12-04</span><strong>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.15</span> Forward <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.26</span> Urgency <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.12</span></strong></div>
 
           <div class="urgency-box urgency-normal">
             <div class="urgency-head">
-              <div><span>Buy urgency</span><strong>2.69/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.01</span> · Low</strong></div>
+              <div><span>Buy urgency</span><strong>2.81/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.12</span> · Moderate</strong></div>
               <div class="urgency-pill">Elevated event risk</div>
             </div>
             <div class="urgency-grid">
               <div><span>Forward policy bias</span><strong>Balanced / uncertain</strong></div>
               <div><span>Forward FX momentum</span><strong>Weakening</strong></div>
-              <div><span>Next policy event</span><strong>2026-12-17 · 13 days</strong></div>
-              <div><span>Valuation rarity</span><strong>4.84/5</strong></div>
+              <div><span>Next policy event</span><strong>2026-12-17 · 9 days</strong></div>
+              <div><span>Valuation rarity</span><strong>4.70/5</strong></div>
             </div>
           </div>
 
           
       <div class="shadow-box shadow-neutral">
         <div class="shadow-head">
-          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.50/5 · Relevant coverage / insufficient directional evidence</strong></div>
+          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.50/5 · Unavailable</strong></div>
           <div class="shadow-pill">SHADOW ONLY</div>
         </div>
         <div class="coverage-row">
-          <span>Coverage quality</span><strong class="coverage-badge coverage-thin">Thin</strong>
-          <small>1/3 media queries successful</small>
+          <span>Coverage quality</span><strong class="coverage-badge coverage-unavailable">Unavailable</strong>
+          <small>1/4 media queries successful</small>
         </div>
         <div class="shadow-grid">
-          <div><span>Headline confidence</span><strong>41%</strong></div>
-          <div><span>Directional relevant items</span><strong>0/1</strong></div>
-          <div><span>Official relevant items</span><strong>1</strong></div>
+          <div><span>Headline confidence</span><strong>0%</strong></div>
+          <div><span>Directional relevant items</span><strong>0/0</strong></div>
+          <div><span>Official relevant items</span><strong>0</strong></div>
           <div><span>Media relevant items</span><strong>0</strong></div>
         </div>
-        <div class="shadow-secondary">Relevance filter: <strong>1</strong> kept of <strong>13</strong> retrieved · rejected: <strong>12</strong> · Evidence gate: <strong>NOT MET</strong></div>
-        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>1</strong> · Agreement: <strong>—</strong></div>
-        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-17 · 13 days · Elevated risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
-        <ul class="shadow-headlines"><li><a href="https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html" target="_blank" rel="noopener noreferrer">Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)</a><span><b>Official</b> · ECB press releases and speeches · neutral · relevance 100/100 · official policy/macro/FX content, target central bank</span></li></ul>
+        <div class="shadow-secondary">Relevance filter: <strong>0</strong> kept of <strong>0</strong> retrieved · rejected: <strong>0</strong> · Evidence gate: <strong>NOT MET</strong></div>
+        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>0</strong> · Agreement: <strong>—</strong></div>
+        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-17 · 9 days · Elevated risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
+        <ul class="shadow-headlines"><li class="shadow-empty">No usable recent items returned for this run.</li></ul>
       </div>
     
 
           <div class="recommendation rec-accumulate">Accumulate</div>
-          <div class="rate-primary">€1 = S$1.4002</div>
-          <div class="rate-secondary">S$1 buys 0.714 EUR</div>
+          <div class="rate-primary">€1 = S$1.4051</div>
+          <div class="rate-secondary">S$1 buys 0.712 EUR</div>
 
           <div class="mini-grid">
-            <div><span>1 month</span><strong>-2.75%</strong></div>
-            <div><span>5Y cost percentile</span><strong>3.3%</strong></div>
-            <div><span>Model/data quality</span><strong>76% · Medium</strong></div>
-            <div><span>Signal agreement</span><strong>48%</strong></div>
+            <div><span>1 month</span><strong>-1.80%</strong></div>
+            <div><span>5Y cost percentile</span><strong>6.0%</strong></div>
+            <div><span>Model/data quality</span><strong>79% · Medium</strong></div>
+            <div><span>Signal agreement</span><strong>56%</strong></div>
           </div>
 
           <div class="macro-box">
@@ -499,12 +499,12 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
 
           <div class="forward-box">
             <div class="forward-head">
-              <div><span>Phase 2C forward outlook</span><strong>1.84/5 · Supports waiting</strong></div>
+              <div><span>Phase 2C forward outlook</span><strong>2.10/5 · Mixed / neutral</strong></div>
               <div class="forward-note">Model-implied, not futures-implied</div>
             </div>
             <div class="forward-grid">
               <div><span>Policy bias</span><strong>2.93/5</strong><small>Balanced / uncertain</small></div>
-              <div><span>FX momentum</span><strong>0.95/5</strong><small>Weakening</small></div>
+              <div><span>FX momentum</span><strong>1.43/5</strong><small>Weakening</small></div>
               <div><span>Data quality</span><strong>89%</strong><small>High</small></div>
             </div>
           </div>
@@ -512,9 +512,9 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           <div class="zone-box">
             <div class="zone-head"><span>Historical valuation</span><strong>Exceptional Historical Value</strong></div>
             <div class="zone-grid">
-              <div><span>Attractive historical value</span><strong>≤ S$1.4492</strong></div>
-              <div><span>Strong historical value</span><strong>≤ S$1.4288</strong></div>
-              <div><span>Exceptional historical value</span><strong>≤ S$1.4129</strong></div>
+              <div><span>Attractive historical value</span><strong>≤ S$1.4491</strong></div>
+              <div><span>Strong historical value</span><strong>≤ S$1.4287</strong></div>
+              <div><span>Exceptional historical value</span><strong>≤ S$1.4128</strong></div>
               <div><span>5Y fair value</span><strong>S$1.4593</strong></div>
             </div>
             <div class="zone-gap">In attractive historical-value range</div>
@@ -526,195 +526,79 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           </div>
 
           <div class="driver-columns">
-            <div><h4>Market signals</h4><ul><li>Historically attractive: current cost is in the cheapest 3% of the 5-year range.</li><li>Buyer-friendly momentum: SGD cost fell 2.8% over roughly one month.</li><li>Current cost is below its 200-day average, supporting longer-term value.</li></ul></div>
+            <div><h4>Market signals</h4><ul><li>Historically attractive: current cost is in the cheapest 6% of the 5-year range.</li><li>One-month price movement is relatively stable.</li><li>Current cost is below its 200-day average, supporting longer-term value.</li></ul></div>
             <div><h4>Macro signals</h4><ul><li>European Central Bank policy rate is 2.50% and up 50 bp over 6 months.</li><li>IMF real-GDP growth outlook is 2026: 1.3%; 2027: 1.4%, 1.6 pp below Singapore next year.</li><li>IMF inflation outlook is 2026: 3.7%; 2027: 3.2%, 1.0 pp above Singapore next year.</li></ul></div>
-            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Hawkish — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Recent price structure still favours the SGD buyer, reducing the need to chase the rate.</li><li>Over one month the currency became 2.75% cheaper in SGD terms.</li></ul></div>
-            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</li><li>Forward FX momentum is weakening based on 7D/30D/90D price structure.</li><li>Next ECB Governing Council calendar event is in 13 days (2026-12-17); event risk is elevated.</li></ul></div>
+            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Hawkish — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Recent price structure still favours the SGD buyer, reducing the need to chase the rate.</li><li>Over one month the currency became 1.80% cheaper in SGD terms.</li></ul></div>
+            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</li><li>Forward FX momentum is weakening based on 7D/30D/90D price structure.</li><li>Next ECB Governing Council calendar event is in 9 days (2026-12-17); event risk is elevated.</li></ul></div>
           </div>
           <button class="chart-button" onclick="showCurrency('EUR')">View 5-year chart</button>
         </article>
         
 
-        <article class="currency-card" data-code="JPY" data-score="3.52">
+        <article class="currency-card" data-code="GBP" data-score="3.44">
           <div class="card-topline">
             <div>
               <div class="rank">#3 opportunity</div>
-              <h2>JPY <span>Japanese Yen</span></h2>
-            </div>
-            <div class="score-ring score-good">
-              <strong>3.52</strong><small>/ 5 opportunity</small>
-            </div>
-          </div>
-
-          <div class="score-split">
-            <div><span>Market & valuation</span><strong class="score-good">3.69/5</strong></div>
-            <div><span>Macro backdrop</span><strong class="score-good">3.12/5</strong></div>
-            <div><span>Forward outlook</span><strong class="score-neutral">2.63/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.04</span></strong></div>
-          </div>
-
-          <div class="daily-change-row"><span>Change vs 2026-12-03</span><strong>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.11</span> Forward <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.04</span> Urgency <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.02</span></strong></div>
-
-          <div class="urgency-box urgency-elevated">
-            <div class="urgency-head">
-              <div><span>Buy urgency</span><strong>3.15/5 <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.02</span> · Moderate</strong></div>
-              <div class="urgency-pill">Elevated event risk</div>
-            </div>
-            <div class="urgency-grid">
-              <div><span>Forward policy bias</span><strong>Tightening bias</strong></div>
-              <div><span>Forward FX momentum</span><strong>Mixed / range-bound</strong></div>
-              <div><span>Next policy event</span><strong>2026-12-18 · 14 days</strong></div>
-              <div><span>Valuation rarity</span><strong>4.62/5</strong></div>
-            </div>
-          </div>
-
-          
-      <div class="shadow-box shadow-neutral">
-        <div class="shadow-head">
-          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.50/5 · Relevant coverage / insufficient directional evidence</strong></div>
-          <div class="shadow-pill">SHADOW ONLY</div>
-        </div>
-        <div class="coverage-row">
-          <span>Coverage quality</span><strong class="coverage-badge coverage-thin">Thin</strong>
-          <small>2/2 media queries successful</small>
-        </div>
-        <div class="shadow-grid">
-          <div><span>Headline confidence</span><strong>42%</strong></div>
-          <div><span>Directional relevant items</span><strong>0/5</strong></div>
-          <div><span>Official relevant items</span><strong>4</strong></div>
-          <div><span>Media relevant items</span><strong>1</strong></div>
-        </div>
-        <div class="shadow-secondary">Relevance filter: <strong>5</strong> kept of <strong>23</strong> retrieved · rejected: <strong>18</strong> · Evidence gate: <strong>NOT MET</strong></div>
-        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>2</strong> · Agreement: <strong>—</strong></div>
-        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-18 · 14 days · Elevated risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
-        <ul class="shadow-headlines"><li><a href="http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm" target="_blank" rel="noopener noreferrer">(Research Paper) Households&#x27; Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience</a><span><b>Official</b> · Bank of Japan updates · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf" target="_blank" rel="noopener noreferrer">Average Contract Interest Rates on Loans and Discounts (Oct.)</a><span><b>Official</b> · Bank of Japan updates · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="http://www.boj.or.jp/en/about/press/koen_2026/ko261126a.htm" target="_blank" rel="noopener noreferrer">Speech by Board Member TAMURA in Yamanashi (Economic Activity, Prices, and Monetary Policy in Japan)</a><span><b>Official</b> · Bank of Japan updates · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf" target="_blank" rel="noopener noreferrer">Average Contract Interest Rates on Loans and Discounts (Sept.)</a><span><b>Official</b> · Bank of Japan updates · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="https://www.thehindubusinessline.com/opinion/japans-inflation-mindset/article71770145.ece" target="_blank" rel="noopener noreferrer">Japan inflation mindset - The HinduBusinessLine</a><span><b>Media</b> · thehindubusinessline.com · neutral · relevance 78/100 · target-country macro</span></li></ul>
-      </div>
-    
-
-          <div class="recommendation rec-accumulate">Accumulate</div>
-          <div class="rate-primary">¥100 = S$0.8049</div>
-          <div class="rate-secondary">S$1 buys 124.232 JPY</div>
-
-          <div class="mini-grid">
-            <div><span>1 month</span><strong>-0.32%</strong></div>
-            <div><span>5Y cost percentile</span><strong>7.6%</strong></div>
-            <div><span>Model/data quality</span><strong>86% · High</strong></div>
-            <div><span>Signal agreement</span><strong>76%</strong></div>
-          </div>
-
-          <div class="macro-box">
-            <div class="macro-head">
-              <div><span>Macro backdrop</span><strong>100% coverage</strong></div>
-              <div class="macro-weight">30% of opportunity score</div>
-            </div>
-            <div class="macro-grid">
-              <div><span>Policy rate</span><strong>1.25%</strong><small>6M +50 bp</small></div>
-              <div><span>Real GDP growth</span><strong>2026: 0.7% · 2027: 0.7%</strong><small>IMF WEO</small></div>
-              <div><span>Inflation</span><strong>2026: 2.0% · 2027: 2.6%</strong><small>IMF WEO</small></div>
-            </div>
-          </div>
-
-          <div class="forward-box">
-            <div class="forward-head">
-              <div><span>Phase 2C forward outlook</span><strong>2.63/5 · Mixed / neutral</strong></div>
-              <div class="forward-note">Model-implied, not futures-implied</div>
-            </div>
-            <div class="forward-grid">
-              <div><span>Policy bias</span><strong>3.28/5</strong><small>Tightening bias</small></div>
-              <div><span>FX momentum</span><strong>2.10/5</strong><small>Mixed / range-bound</small></div>
-              <div><span>Data quality</span><strong>89%</strong><small>High</small></div>
-            </div>
-          </div>
-
-          <div class="zone-box">
-            <div class="zone-head"><span>Historical valuation</span><strong>Exceptional Historical Value</strong></div>
-            <div class="zone-grid">
-              <div><span>Attractive historical value</span><strong>≤ S$0.8718 per ¥100</strong></div>
-              <div><span>Strong historical value</span><strong>≤ S$0.8311 per ¥100</strong></div>
-              <div><span>Exceptional historical value</span><strong>≤ S$0.8083 per ¥100</strong></div>
-              <div><span>5Y fair value</span><strong>S$0.8964 per ¥100</strong></div>
-            </div>
-            <div class="zone-gap">In attractive historical-value range</div>
-          </div>
-
-          <div class="action-box">
-            <div><span>Model action</span><strong>Start or continue gradual buying</strong></div>
-            <div class="allocation">Suggested tranche: 15%</div>
-          </div>
-
-          <div class="driver-columns">
-            <div><h4>Market signals</h4><ul><li>Historically attractive: current cost is in the cheapest 8% of the 5-year range.</li><li>One-month price movement is relatively stable.</li><li>Current cost is below its 200-day average, supporting longer-term value.</li></ul></div>
-            <div><h4>Macro signals</h4><ul><li>Bank of Japan policy rate is 1.25% and up 50 bp over 6 months.</li><li>IMF real-GDP growth outlook is 2026: 0.7%; 2027: 0.7%, 2.3 pp below Singapore next year.</li><li>IMF inflation outlook is 2026: 2.0%; 2027: 2.6%, 0.4 pp above Singapore next year.</li></ul></div>
-            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Hawkish — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Tightening bias — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Forward FX momentum is mixed and does not show a decisive reversal yet.</li><li>Over one month the currency became 0.32% cheaper in SGD terms.</li></ul></div>
-            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is tightening bias (model-implied, not futures-implied).</li><li>Forward FX momentum is mixed / range-bound based on 7D/30D/90D price structure.</li><li>Next Bank of Japan MPM schedule event is in 14 days (2026-12-18); event risk is elevated.</li></ul></div>
-          </div>
-          <button class="chart-button" onclick="showCurrency('JPY')">View 5-year chart</button>
-        </article>
-        
-
-        <article class="currency-card" data-code="GBP" data-score="3.5">
-          <div class="card-topline">
-            <div>
-              <div class="rank">#4 opportunity</div>
               <h2>GBP <span>British Pound</span></h2>
             </div>
             <div class="score-ring score-good">
-              <strong>3.50</strong><small>/ 5 opportunity</small>
+              <strong>3.44</strong><small>/ 5 opportunity</small>
             </div>
           </div>
 
           <div class="score-split">
-            <div><span>Market & valuation</span><strong class="score-strong">4.19/5</strong></div>
+            <div><span>Market & valuation</span><strong class="score-strong">4.11/5</strong></div>
             <div><span>Macro backdrop</span><strong class="score-weak">1.89/5</strong></div>
-            <div><span>Forward outlook</span><strong class="score-weak">1.80/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.05</span></strong></div>
+            <div><span>Forward outlook</span><strong class="score-weak">1.94/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.14</span></strong></div>
           </div>
 
-          <div class="daily-change-row"><span>Change vs 2026-12-03</span><strong>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.02</span> Forward <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.05</span> Urgency <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.02</span></strong></div>
+          <div class="daily-change-row"><span>Change vs 2026-12-04</span><strong>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.06</span> Forward <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.14</span> Urgency <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.07</span></strong></div>
 
           <div class="urgency-box urgency-normal">
             <div class="urgency-head">
-              <div><span>Buy urgency</span><strong>2.39/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.02</span> · Low</strong></div>
+              <div><span>Buy urgency</span><strong>2.46/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.07</span> · Low</strong></div>
               <div class="urgency-pill">Elevated event risk</div>
             </div>
             <div class="urgency-grid">
               <div><span>Forward policy bias</span><strong>Balanced / uncertain</strong></div>
               <div><span>Forward FX momentum</span><strong>Weakening</strong></div>
-              <div><span>Next policy event</span><strong>2026-12-17 · 13 days</strong></div>
-              <div><span>Valuation rarity</span><strong>3.88/5</strong></div>
+              <div><span>Next policy event</span><strong>2026-12-17 · 9 days</strong></div>
+              <div><span>Valuation rarity</span><strong>3.84/5</strong></div>
             </div>
           </div>
 
           
       <div class="shadow-box shadow-neutral">
         <div class="shadow-head">
-          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.50/5 · Relevant coverage / insufficient directional evidence</strong></div>
+          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.50/5 · Unavailable</strong></div>
           <div class="shadow-pill">SHADOW ONLY</div>
         </div>
         <div class="coverage-row">
-          <span>Coverage quality</span><strong class="coverage-badge coverage-thin">Thin</strong>
-          <small>2/2 media queries successful</small>
+          <span>Coverage quality</span><strong class="coverage-badge coverage-unavailable">Unavailable</strong>
+          <small>2/4 media queries successful</small>
         </div>
         <div class="shadow-grid">
-          <div><span>Headline confidence</span><strong>42%</strong></div>
-          <div><span>Directional relevant items</span><strong>0/4</strong></div>
-          <div><span>Official relevant items</span><strong>1</strong></div>
-          <div><span>Media relevant items</span><strong>3</strong></div>
+          <div><span>Headline confidence</span><strong>0%</strong></div>
+          <div><span>Directional relevant items</span><strong>0/0</strong></div>
+          <div><span>Official relevant items</span><strong>0</strong></div>
+          <div><span>Media relevant items</span><strong>0</strong></div>
         </div>
-        <div class="shadow-secondary">Relevance filter: <strong>4</strong> kept of <strong>25</strong> retrieved · rejected: <strong>14</strong> · Evidence gate: <strong>NOT MET</strong></div>
-        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>4</strong> · Agreement: <strong>—</strong></div>
-        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-17 · 13 days · Elevated risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
-        <ul class="shadow-headlines"><li><a href="https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms" target="_blank" rel="noopener noreferrer">Regulators implement growth-friendly securitisation reforms</a><span><b>Official</b> · Bank of England news · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="https://econotimes.com/OECD-Raises-UK-Growth-Outlook-While-Inflation-May-Reach-4-5-1783284" target="_blank" rel="noopener noreferrer">OECD Raises united kingdom Growth Outlook While Inflation May Reach 4 . 5 %</a><span><b>Media</b> · econotimes.com · neutral · relevance 78/100 · target-country macro</span></li><li><a href="https://www.salisburyjournal.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/" target="_blank" rel="noopener noreferrer">Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD</a><span><b>Media</b> · salisburyjournal.co.uk · neutral · relevance 78/100 · target-country macro</span></li><li><a href="https://www.harwichandmanningtreestandard.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/" target="_blank" rel="noopener noreferrer">Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD | Harwich and Manningtree Standard</a><span><b>Media</b> · harwichandmanningtreestandard.co.uk · neutral · relevance 78/100 · target-country macro</span></li></ul>
+        <div class="shadow-secondary">Relevance filter: <strong>0</strong> kept of <strong>5</strong> retrieved · rejected: <strong>5</strong> · Evidence gate: <strong>NOT MET</strong></div>
+        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>0</strong> · Agreement: <strong>—</strong></div>
+        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-17 · 9 days · Elevated risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
+        <ul class="shadow-headlines"><li class="shadow-empty">No usable recent items returned for this run.</li></ul>
       </div>
     
 
-          <div class="recommendation rec-accumulate">Patient Accumulate</div>
-          <div class="rate-primary">£1 = S$1.6786</div>
-          <div class="rate-secondary">S$1 buys 0.596 GBP</div>
+          <div class="recommendation rec-accumulate">Wait</div>
+          <div class="rate-primary">£1 = S$1.6793</div>
+          <div class="rate-secondary">S$1 buys 0.595 GBP</div>
 
           <div class="mini-grid">
-            <div><span>1 month</span><strong>-2.70%</strong></div>
-            <div><span>5Y cost percentile</span><strong>22.5%</strong></div>
-            <div><span>Model/data quality</span><strong>79% · Medium</strong></div>
-            <div><span>Signal agreement</span><strong>55%</strong></div>
+            <div><span>1 month</span><strong>-2.10%</strong></div>
+            <div><span>5Y cost percentile</span><strong>23.1%</strong></div>
+            <div><span>Model/data quality</span><strong>80% · High</strong></div>
+            <div><span>Signal agreement</span><strong>59%</strong></div>
           </div>
 
           <div class="macro-box">
@@ -731,12 +615,12 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
 
           <div class="forward-box">
             <div class="forward-head">
-              <div><span>Phase 2C forward outlook</span><strong>1.80/5 · Supports waiting</strong></div>
+              <div><span>Phase 2C forward outlook</span><strong>1.94/5 · Mixed / neutral</strong></div>
               <div class="forward-note">Model-implied, not futures-implied</div>
             </div>
             <div class="forward-grid">
               <div><span>Policy bias</span><strong>2.47/5</strong><small>Balanced / uncertain</small></div>
-              <div><span>FX momentum</span><strong>1.26/5</strong><small>Weakening</small></div>
+              <div><span>FX momentum</span><strong>1.50/5</strong><small>Weakening</small></div>
               <div><span>Data quality</span><strong>89%</strong><small>High</small></div>
             </div>
           </div>
@@ -744,26 +628,142 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           <div class="zone-box">
             <div class="zone-head"><span>Historical valuation</span><strong>Attractive Historical Value</strong></div>
             <div class="zone-grid">
-              <div><span>Attractive historical value</span><strong>≤ S$1.6979</strong></div>
+              <div><span>Attractive historical value</span><strong>≤ S$1.6978</strong></div>
               <div><span>Strong historical value</span><strong>≤ S$1.6730</strong></div>
               <div><span>Exceptional historical value</span><strong>≤ S$1.6390</strong></div>
-              <div><span>5Y fair value</span><strong>S$1.7097</strong></div>
+              <div><span>5Y fair value</span><strong>S$1.7096</strong></div>
             </div>
             <div class="zone-gap">In attractive historical-value range</div>
           </div>
 
           <div class="action-box">
-            <div><span>Model action</span><strong>Small staged purchases; no need to rush</strong></div>
-            <div class="allocation">Suggested tranche: 10%</div>
+            <div><span>Model action</span><strong>Wait for a better rate unless funds are needed</strong></div>
+            <div class="allocation">Suggested tranche: 0%</div>
           </div>
 
           <div class="driver-columns">
-            <div><h4>Market signals</h4><ul><li>5-year valuation is mid-range at the 22nd cost percentile.</li><li>Buyer-friendly momentum: SGD cost fell 2.7% over roughly one month.</li><li>Current cost is below its 200-day average, supporting longer-term value.</li></ul></div>
+            <div><h4>Market signals</h4><ul><li>5-year valuation is mid-range at the 23rd cost percentile.</li><li>Buyer-friendly momentum: SGD cost fell 2.1% over roughly one month.</li><li>Current cost is below its 200-day average, supporting longer-term value.</li></ul></div>
             <div><h4>Macro signals</h4><ul><li>Bank of England policy rate is 4.00% and up 25 bp over 6 months.</li><li>IMF real-GDP growth outlook is 2026: 1.3%; 2027: 1.2%, 1.8 pp below Singapore next year.</li><li>IMF inflation outlook is 2026: 3.3%; 2027: 2.8%, 0.6 pp above Singapore next year.</li></ul></div>
-            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Broadly neutral — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Recent price structure still favours the SGD buyer, reducing the need to chase the rate.</li><li>Over one month the currency became 2.70% cheaper in SGD terms.</li></ul></div>
-            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</li><li>Forward FX momentum is weakening based on 7D/30D/90D price structure.</li><li>Next Bank of England MPC calendar event is in 13 days (2026-12-17); event risk is elevated.</li></ul></div>
+            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Broadly neutral — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Recent price structure still favours the SGD buyer, reducing the need to chase the rate.</li><li>Over one month the currency became 2.10% cheaper in SGD terms.</li></ul></div>
+            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</li><li>Forward FX momentum is weakening based on 7D/30D/90D price structure.</li><li>Next Bank of England MPC calendar event is in 9 days (2026-12-17); event risk is elevated.</li></ul></div>
           </div>
           <button class="chart-button" onclick="showCurrency('GBP')">View 5-year chart</button>
+        </article>
+        
+
+        <article class="currency-card" data-code="JPY" data-score="3.43">
+          <div class="card-topline">
+            <div>
+              <div class="rank">#4 opportunity</div>
+              <h2>JPY <span>Japanese Yen</span></h2>
+            </div>
+            <div class="score-ring score-good">
+              <strong>3.43</strong><small>/ 5 opportunity</small>
+            </div>
+          </div>
+
+          <div class="score-split">
+            <div><span>Market & valuation</span><strong class="score-good">3.56/5</strong></div>
+            <div><span>Macro backdrop</span><strong class="score-good">3.12/5</strong></div>
+            <div><span>Forward outlook</span><strong class="score-neutral">2.59/5 <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.04</span></strong></div>
+          </div>
+
+          <div class="daily-change-row"><span>Change vs 2026-12-04</span><strong>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.09</span> Forward <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.04</span> Urgency <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.03</span></strong></div>
+
+          <div class="urgency-box urgency-elevated">
+            <div class="urgency-head">
+              <div><span>Buy urgency</span><strong>3.12/5 <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.03</span> · Moderate</strong></div>
+              <div class="urgency-pill">Elevated event risk</div>
+            </div>
+            <div class="urgency-grid">
+              <div><span>Forward policy bias</span><strong>Tightening bias</strong></div>
+              <div><span>Forward FX momentum</span><strong>Mixed / range-bound</strong></div>
+              <div><span>Next policy event</span><strong>2026-12-18 · 10 days</strong></div>
+              <div><span>Valuation rarity</span><strong>4.58/5</strong></div>
+            </div>
+          </div>
+
+          
+      <div class="shadow-box shadow-neutral">
+        <div class="shadow-head">
+          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.50/5 · Relevant coverage / insufficient directional evidence</strong></div>
+          <div class="shadow-pill">SHADOW ONLY</div>
+        </div>
+        <div class="coverage-row">
+          <span>Coverage quality</span><strong class="coverage-badge coverage-thin">Thin</strong>
+          <small>2/3 media queries successful</small>
+        </div>
+        <div class="shadow-grid">
+          <div><span>Headline confidence</span><strong>42%</strong></div>
+          <div><span>Directional relevant items</span><strong>0/3</strong></div>
+          <div><span>Official relevant items</span><strong>2</strong></div>
+          <div><span>Media relevant items</span><strong>1</strong></div>
+        </div>
+        <div class="shadow-secondary">Relevance filter: <strong>3</strong> kept of <strong>9</strong> retrieved · rejected: <strong>6</strong> · Evidence gate: <strong>NOT MET</strong></div>
+        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>2</strong> · Agreement: <strong>—</strong></div>
+        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-18 · 10 days · Elevated risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
+        <ul class="shadow-headlines"><li><a href="http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm" target="_blank" rel="noopener noreferrer">(Research Paper) Households&#x27; Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience</a><span><b>Official</b> · Bank of Japan updates · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf" target="_blank" rel="noopener noreferrer">Average Contract Interest Rates on Loans and Discounts (Oct.)</a><span><b>Official</b> · Bank of Japan updates · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="https://www.thehindubusinessline.com/opinion/japans-inflation-mindset/article71770145.ece" target="_blank" rel="noopener noreferrer">Japan inflation mindset - The HinduBusinessLine</a><span><b>Media</b> · thehindubusinessline.com · neutral · relevance 78/100 · target-country macro</span></li></ul>
+      </div>
+    
+
+          <div class="recommendation rec-accumulate">Wait</div>
+          <div class="rate-primary">¥100 = S$0.8061</div>
+          <div class="rate-secondary">S$1 buys 124.055 JPY</div>
+
+          <div class="mini-grid">
+            <div><span>1 month</span><strong>-0.42%</strong></div>
+            <div><span>5Y cost percentile</span><strong>8.4%</strong></div>
+            <div><span>Model/data quality</span><strong>84% · High</strong></div>
+            <div><span>Signal agreement</span><strong>75%</strong></div>
+          </div>
+
+          <div class="macro-box">
+            <div class="macro-head">
+              <div><span>Macro backdrop</span><strong>100% coverage</strong></div>
+              <div class="macro-weight">30% of opportunity score</div>
+            </div>
+            <div class="macro-grid">
+              <div><span>Policy rate</span><strong>1.25%</strong><small>6M +50 bp</small></div>
+              <div><span>Real GDP growth</span><strong>2026: 0.7% · 2027: 0.7%</strong><small>IMF WEO</small></div>
+              <div><span>Inflation</span><strong>2026: 2.0% · 2027: 2.6%</strong><small>IMF WEO</small></div>
+            </div>
+          </div>
+
+          <div class="forward-box">
+            <div class="forward-head">
+              <div><span>Phase 2C forward outlook</span><strong>2.59/5 · Mixed / neutral</strong></div>
+              <div class="forward-note">Model-implied, not futures-implied</div>
+            </div>
+            <div class="forward-grid">
+              <div><span>Policy bias</span><strong>3.28/5</strong><small>Tightening bias</small></div>
+              <div><span>FX momentum</span><strong>2.03/5</strong><small>Mixed / range-bound</small></div>
+              <div><span>Data quality</span><strong>85%</strong><small>High</small></div>
+            </div>
+          </div>
+
+          <div class="zone-box">
+            <div class="zone-head"><span>Historical valuation</span><strong>Exceptional Historical Value</strong></div>
+            <div class="zone-grid">
+              <div><span>Attractive historical value</span><strong>≤ S$0.8717 per ¥100</strong></div>
+              <div><span>Strong historical value</span><strong>≤ S$0.8311 per ¥100</strong></div>
+              <div><span>Exceptional historical value</span><strong>≤ S$0.8082 per ¥100</strong></div>
+              <div><span>5Y fair value</span><strong>S$0.8963 per ¥100</strong></div>
+            </div>
+            <div class="zone-gap">In attractive historical-value range</div>
+          </div>
+
+          <div class="action-box">
+            <div><span>Model action</span><strong>Wait for a better rate unless funds are needed</strong></div>
+            <div class="allocation">Suggested tranche: 0%</div>
+          </div>
+
+          <div class="driver-columns">
+            <div><h4>Market signals</h4><ul><li>Historically attractive: current cost is in the cheapest 8% of the 5-year range.</li><li>One-month price movement is relatively stable.</li><li>Current cost is above its 200-day average, reducing timing attractiveness.</li></ul></div>
+            <div><h4>Macro signals</h4><ul><li>Bank of Japan policy rate is 1.25% and up 50 bp over 6 months.</li><li>IMF real-GDP growth outlook is 2026: 0.7%; 2027: 0.7%, 2.3 pp below Singapore next year.</li><li>IMF inflation outlook is 2026: 2.0%; 2027: 2.6%, 0.4 pp above Singapore next year.</li></ul></div>
+            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Hawkish — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Tightening bias — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Forward FX momentum is mixed and does not show a decisive reversal yet.</li><li>Over one month the currency became 0.42% cheaper in SGD terms.</li></ul></div>
+            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is tightening bias (model-implied, not futures-implied).</li><li>Forward FX momentum is mixed / range-bound based on 7D/30D/90D price structure.</li><li>Next Bank of Japan MPM schedule event is in 10 days (2026-12-18); event risk is elevated.</li></ul></div>
+          </div>
+          <button class="chart-button" onclick="showCurrency('JPY')">View 5-year chart</button>
         </article>
         
 
@@ -781,56 +781,56 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           <div class="score-split">
             <div><span>Market & valuation</span><strong class="score-good">3.80/5</strong></div>
             <div><span>Macro backdrop</span><strong class="score-weak">2.10/5</strong></div>
-            <div><span>Forward outlook</span><strong class="score-weak">1.50/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.11</span></strong></div>
+            <div><span>Forward outlook</span><strong class="score-weak">1.55/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.05</span></strong></div>
           </div>
 
-          <div class="daily-change-row"><span>Change vs 2026-12-03</span><strong>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.15</span> Forward <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.11</span> Urgency <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.01</span></strong></div>
+          <div class="daily-change-row"><span>Change vs 2026-12-04</span><strong>Opportunity <span class="delta-badge delta-flat" title="Change vs 2026-12-04">• 0.00</span> Forward <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.05</span> Urgency <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.03</span></strong></div>
 
           <div class="urgency-box urgency-low">
             <div class="urgency-head">
-              <div><span>Buy urgency</span><strong>1.89/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.01</span> · Very low</strong></div>
-              <div class="urgency-pill">High event risk</div>
+              <div><span>Buy urgency</span><strong>1.92/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.03</span> · Very low</strong></div>
+              <div class="urgency-pill">Very high event risk</div>
             </div>
             <div class="urgency-grid">
               <div><span>Forward policy bias</span><strong>Balanced / uncertain</strong></div>
               <div><span>Forward FX momentum</span><strong>Weakening</strong></div>
-              <div><span>Next policy event</span><strong>2026-12-10 · 6 days</strong></div>
-              <div><span>Valuation rarity</span><strong>2.52/5</strong></div>
+              <div><span>Next policy event</span><strong>2026-12-10 · 2 days</strong></div>
+              <div><span>Valuation rarity</span><strong>2.55/5</strong></div>
             </div>
           </div>
 
           
       <div class="shadow-box shadow-neutral">
         <div class="shadow-head">
-          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.50/5 · Relevant coverage / insufficient directional evidence</strong></div>
+          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.50/5 · Unavailable</strong></div>
           <div class="shadow-pill">SHADOW ONLY</div>
         </div>
         <div class="coverage-row">
-          <span>Coverage quality</span><strong class="coverage-badge coverage-thin">Thin</strong>
-          <small>2/4 media queries successful</small>
+          <span>Coverage quality</span><strong class="coverage-badge coverage-unavailable">Unavailable</strong>
+          <small>1/4 media queries successful</small>
         </div>
         <div class="shadow-grid">
-          <div><span>Headline confidence</span><strong>31%</strong></div>
-          <div><span>Directional relevant items</span><strong>0/1</strong></div>
+          <div><span>Headline confidence</span><strong>0%</strong></div>
+          <div><span>Directional relevant items</span><strong>0/0</strong></div>
           <div><span>Official relevant items</span><strong>0</strong></div>
-          <div><span>Media relevant items</span><strong>1</strong></div>
+          <div><span>Media relevant items</span><strong>0</strong></div>
         </div>
-        <div class="shadow-secondary">Relevance filter: <strong>1</strong> kept of <strong>2</strong> retrieved · rejected: <strong>1</strong> · Evidence gate: <strong>NOT MET</strong></div>
-        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>1</strong> · Agreement: <strong>—</strong></div>
-        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-10 · 6 days · High risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
-        <ul class="shadow-headlines"><li><a href="https://investinglive.com/news/swiss-economy-comes-back-down-to-earth-in-q3-as-gdp-misses-estimates/" target="_blank" rel="noopener noreferrer">Swiss economy comes back down to earth in Q3 as GDP misses estimates</a><span><b>Media</b> · investinglive.com · neutral · relevance 78/100 · target-country macro</span></li></ul>
+        <div class="shadow-secondary">Relevance filter: <strong>0</strong> kept of <strong>0</strong> retrieved · rejected: <strong>0</strong> · Evidence gate: <strong>NOT MET</strong></div>
+        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>0</strong> · Agreement: <strong>—</strong></div>
+        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-10 · 2 days · Very high risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
+        <ul class="shadow-headlines"><li class="shadow-empty">No usable recent items returned for this run.</li></ul>
       </div>
     
 
           <div class="recommendation rec-accumulate">Wait</div>
-          <div class="rate-primary">CHF1 = S$1.5182</div>
+          <div class="rate-primary">CHF1 = S$1.5175</div>
           <div class="rate-secondary">S$1 buys 0.659 CHF</div>
 
           <div class="mini-grid">
-            <div><span>1 month</span><strong>-3.12%</strong></div>
-            <div><span>5Y cost percentile</span><strong>49.6%</strong></div>
-            <div><span>Model/data quality</span><strong>78% · Medium</strong></div>
-            <div><span>Signal agreement</span><strong>54%</strong></div>
+            <div><span>1 month</span><strong>-3.03%</strong></div>
+            <div><span>5Y cost percentile</span><strong>49.0%</strong></div>
+            <div><span>Model/data quality</span><strong>79% · Medium</strong></div>
+            <div><span>Signal agreement</span><strong>56%</strong></div>
           </div>
 
           <div class="macro-box">
@@ -847,12 +847,12 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
 
           <div class="forward-box">
             <div class="forward-head">
-              <div><span>Phase 2C forward outlook</span><strong>1.50/5 · Supports waiting</strong></div>
+              <div><span>Phase 2C forward outlook</span><strong>1.55/5 · Supports waiting</strong></div>
               <div class="forward-note">Model-implied, not futures-implied</div>
             </div>
             <div class="forward-grid">
               <div><span>Policy bias</span><strong>2.22/5</strong><small>Balanced / uncertain</small></div>
-              <div><span>FX momentum</span><strong>0.91/5</strong><small>Weakening</small></div>
+              <div><span>FX momentum</span><strong>1.00/5</strong><small>Weakening</small></div>
               <div><span>Data quality</span><strong>89%</strong><small>High</small></div>
             </div>
           </div>
@@ -860,12 +860,12 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           <div class="zone-box">
             <div class="zone-head"><span>Historical valuation</span><strong>Near Historical Fair Value</strong></div>
             <div class="zone-grid">
-              <div><span>Attractive historical value</span><strong>≤ S$1.4944</strong></div>
+              <div><span>Attractive historical value</span><strong>≤ S$1.4946</strong></div>
               <div><span>Strong historical value</span><strong>≤ S$1.4590</strong></div>
               <div><span>Exceptional historical value</span><strong>≤ S$1.4405</strong></div>
               <div><span>5Y fair value</span><strong>S$1.5187</strong></div>
             </div>
-            <div class="zone-gap">Needs 1.6% better rate</div>
+            <div class="zone-gap">Needs 1.5% better rate</div>
           </div>
 
           <div class="action-box">
@@ -874,44 +874,44 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           </div>
 
           <div class="driver-columns">
-            <div><h4>Market signals</h4><ul><li>5-year valuation is mid-range at the 50th cost percentile.</li><li>Buyer-friendly momentum: SGD cost fell 3.1% over roughly one month.</li><li>Current cost is below its 200-day average, supporting longer-term value.</li></ul></div>
+            <div><h4>Market signals</h4><ul><li>5-year valuation is mid-range at the 49th cost percentile.</li><li>Buyer-friendly momentum: SGD cost fell 3.0% over roughly one month.</li><li>Current cost is below its 200-day average, supporting longer-term value.</li></ul></div>
             <div><h4>Macro signals</h4><ul><li>Swiss National Bank policy rate is 0.00% and unchanged.</li><li>IMF real-GDP growth outlook is 2026: 1.9%; 2027: 1.2%, 1.8 pp below Singapore next year.</li><li>IMF inflation outlook is 2026: 0.7%; 2027: 0.8%, 1.4 pp below Singapore next year.</li></ul></div>
-            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Broadly neutral — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Recent price structure still favours the SGD buyer, reducing the need to chase the rate.</li><li>Over one month the currency became 3.12% cheaper in SGD terms.</li></ul></div>
-            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</li><li>Forward FX momentum is weakening based on 7D/30D/90D price structure.</li><li>Next Swiss National Bank monetary policy assessment schedule event is in 6 days (2026-12-10); event risk is high.</li></ul></div>
+            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Broadly neutral — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Recent price structure still favours the SGD buyer, reducing the need to chase the rate.</li><li>Over one month the currency became 3.03% cheaper in SGD terms.</li></ul></div>
+            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</li><li>Forward FX momentum is weakening based on 7D/30D/90D price structure.</li><li>Next Swiss National Bank monetary policy assessment schedule event is in 2 days (2026-12-10); event risk is very high.</li></ul></div>
           </div>
           <button class="chart-button" onclick="showCurrency('CHF')">View 5-year chart</button>
         </article>
         
 
-        <article class="currency-card" data-code="MYR" data-score="3.16">
+        <article class="currency-card" data-code="MYR" data-score="3.12">
           <div class="card-topline">
             <div>
               <div class="rank">#6 opportunity</div>
               <h2>MYR <span>Malaysian Ringgit</span></h2>
             </div>
             <div class="score-ring score-good">
-              <strong>3.16</strong><small>/ 5 opportunity</small>
+              <strong>3.12</strong><small>/ 5 opportunity</small>
             </div>
           </div>
 
           <div class="score-split">
-            <div><span>Market & valuation</span><strong class="score-good">3.23/5</strong></div>
+            <div><span>Market & valuation</span><strong class="score-good">3.17/5</strong></div>
             <div><span>Macro backdrop</span><strong class="score-good">3.00/5</strong></div>
-            <div><span>Forward outlook</span><strong class="score-weak">1.85/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.08</span></strong></div>
+            <div><span>Forward outlook</span><strong class="score-weak">1.97/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.12</span></strong></div>
           </div>
 
-          <div class="daily-change-row"><span>Change vs 2026-12-03</span><strong>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.01</span> Forward <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.08</span> Urgency <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.03</span></strong></div>
+          <div class="daily-change-row"><span>Change vs 2026-12-04</span><strong>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.04</span> Forward <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.12</span> Urgency <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.05</span></strong></div>
 
           <div class="urgency-box urgency-normal">
             <div class="urgency-head">
-              <div><span>Buy urgency</span><strong>2.02/5 <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.03</span> · Low</strong></div>
+              <div><span>Buy urgency</span><strong>2.07/5 <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.05</span> · Low</strong></div>
               <div class="urgency-pill">Calendar rollover needed event risk</div>
             </div>
             <div class="urgency-grid">
               <div><span>Forward policy bias</span><strong>Balanced / uncertain</strong></div>
               <div><span>Forward FX momentum</span><strong>Weakening</strong></div>
               <div><span>Next policy event</span><strong>Calendar rollover needed</strong></div>
-              <div><span>Valuation rarity</span><strong>1.90/5</strong></div>
+              <div><span>Valuation rarity</span><strong>1.82/5</strong></div>
             </div>
           </div>
 
@@ -931,7 +931,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           <div><span>Official relevant items</span><strong>0</strong></div>
           <div><span>Media relevant items</span><strong>0</strong></div>
         </div>
-        <div class="shadow-secondary">Relevance filter: <strong>0</strong> kept of <strong>2</strong> retrieved · rejected: <strong>2</strong> · Evidence gate: <strong>NOT MET</strong></div>
+        <div class="shadow-secondary">Relevance filter: <strong>0</strong> kept of <strong>0</strong> retrieved · rejected: <strong>0</strong> · Evidence gate: <strong>NOT MET</strong></div>
         <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>0</strong> · Agreement: <strong>—</strong></div>
         <div class="shadow-horizon"><strong>Event watch:</strong> Calendar rollover needed<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
         <ul class="shadow-headlines"><li class="shadow-empty">No usable recent items returned for this run.</li></ul>
@@ -939,14 +939,14 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
     
 
           <div class="recommendation rec-accumulate">Wait</div>
-          <div class="rate-primary">RM1 = S$0.3095</div>
-          <div class="rate-secondary">S$1 buys 3.231 MYR</div>
+          <div class="rate-primary">RM1 = S$0.3106</div>
+          <div class="rate-secondary">S$1 buys 3.219 MYR</div>
 
           <div class="mini-grid">
-            <div><span>1 month</span><strong>-1.56%</strong></div>
-            <div><span>5Y cost percentile</span><strong>62.1%</strong></div>
-            <div><span>Model/data quality</span><strong>84% · High</strong></div>
-            <div><span>Signal agreement</span><strong>71%</strong></div>
+            <div><span>1 month</span><strong>-1.61%</strong></div>
+            <div><span>5Y cost percentile</span><strong>63.6%</strong></div>
+            <div><span>Model/data quality</span><strong>86% · High</strong></div>
+            <div><span>Signal agreement</span><strong>75%</strong></div>
           </div>
 
           <div class="macro-box">
@@ -963,12 +963,12 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
 
           <div class="forward-box">
             <div class="forward-head">
-              <div><span>Phase 2C forward outlook</span><strong>1.85/5 · Supports waiting</strong></div>
+              <div><span>Phase 2C forward outlook</span><strong>1.97/5 · Mixed / neutral</strong></div>
               <div class="forward-note">Model-implied, not futures-implied</div>
             </div>
             <div class="forward-grid">
               <div><span>Policy bias</span><strong>2.36/5</strong><small>Balanced / uncertain</small></div>
-              <div><span>FX momentum</span><strong>1.43/5</strong><small>Weakening</small></div>
+              <div><span>FX momentum</span><strong>1.65/5</strong><small>Weakening</small></div>
               <div><span>Data quality</span><strong>89%</strong><small>High</small></div>
             </div>
           </div>
@@ -981,7 +981,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
               <div><span>Exceptional historical value</span><strong>≤ S$0.2868</strong></div>
               <div><span>5Y fair value</span><strong>S$0.3044</strong></div>
             </div>
-            <div class="zone-gap">Needs 2.7% better rate</div>
+            <div class="zone-gap">Needs 3.1% better rate</div>
           </div>
 
           <div class="action-box">
@@ -990,44 +990,44 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           </div>
 
           <div class="driver-columns">
-            <div><h4>Market signals</h4><ul><li>5-year valuation is mid-range at the 62nd cost percentile.</li><li>One-month price movement is relatively stable.</li><li>Current cost is below its 200-day average, supporting longer-term value.</li></ul></div>
+            <div><h4>Market signals</h4><ul><li>5-year valuation is mid-range at the 64th cost percentile.</li><li>One-month price movement is relatively stable.</li><li>Current cost is below its 200-day average, supporting longer-term value.</li></ul></div>
             <div><h4>Macro signals</h4><ul><li>Bank Negara Malaysia policy rate is 2.75% and unchanged.</li><li>IMF real-GDP growth outlook is 2026: 5.2%; 2027: 4.6%, 1.6 pp above Singapore next year.</li><li>IMF inflation outlook is 2026: 2.2%; 2027: 1.9%, 0.3 pp below Singapore next year.</li></ul></div>
-            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Broadly neutral — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Recent price structure still favours the SGD buyer, reducing the need to chase the rate.</li><li>Over one month the currency became 1.56% cheaper in SGD terms.</li></ul></div>
+            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Broadly neutral — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Recent price structure still favours the SGD buyer, reducing the need to chase the rate.</li><li>Over one month the currency became 1.61% cheaper in SGD terms.</li></ul></div>
             <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</li><li>Forward FX momentum is weakening based on 7D/30D/90D price structure.</li><li>No later meeting is stored in the current calendar; refresh the annual schedule before the next policy cycle.</li></ul></div>
           </div>
           <button class="chart-button" onclick="showCurrency('MYR')">View 5-year chart</button>
         </article>
         
 
-        <article class="currency-card" data-code="USD" data-score="2.2">
+        <article class="currency-card" data-code="USD" data-score="2.36">
           <div class="card-topline">
             <div>
               <div class="rank">#7 opportunity</div>
               <h2>USD <span>US Dollar</span></h2>
             </div>
-            <div class="score-ring score-weak">
-              <strong>2.20</strong><small>/ 5 opportunity</small>
+            <div class="score-ring score-neutral">
+              <strong>2.36</strong><small>/ 5 opportunity</small>
             </div>
           </div>
 
           <div class="score-split">
-            <div><span>Market & valuation</span><strong class="score-neutral">2.35/5</strong></div>
+            <div><span>Market & valuation</span><strong class="score-neutral">2.58/5</strong></div>
             <div><span>Macro backdrop</span><strong class="score-weak">1.85/5</strong></div>
-            <div><span>Forward outlook</span><strong class="score-neutral">2.98/5 <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.13</span></strong></div>
+            <div><span>Forward outlook</span><strong class="score-neutral">2.80/5 <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.18</span></strong></div>
           </div>
 
-          <div class="daily-change-row"><span>Change vs 2026-12-03</span><strong>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.10</span> Forward <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.13</span> Urgency <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.04</span></strong></div>
+          <div class="daily-change-row"><span>Change vs 2026-12-04</span><strong>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.16</span> Forward <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.18</span> Urgency <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.07</span></strong></div>
 
           <div class="urgency-box urgency-normal">
             <div class="urgency-head">
-              <div><span>Buy urgency</span><strong>2.95/5 <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.04</span> · Moderate</strong></div>
-              <div class="urgency-pill">High event risk</div>
+              <div><span>Buy urgency</span><strong>2.88/5 <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.07</span> · Moderate</strong></div>
+              <div class="urgency-pill">Very high event risk</div>
             </div>
             <div class="urgency-grid">
               <div><span>Forward policy bias</span><strong>Balanced / uncertain</strong></div>
-              <div><span>Forward FX momentum</span><strong>Strengthening</strong></div>
-              <div><span>Next policy event</span><strong>2026-12-09 · 5 days</strong></div>
-              <div><span>Valuation rarity</span><strong>3.52/5</strong></div>
+              <div><span>Forward FX momentum</span><strong>Mixed / range-bound</strong></div>
+              <div><span>Next policy event</span><strong>2026-12-09 · 1 day</strong></div>
+              <div><span>Valuation rarity</span><strong>3.65/5</strong></div>
             </div>
           </div>
 
@@ -1039,30 +1039,30 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
         </div>
         <div class="coverage-row">
           <span>Coverage quality</span><strong class="coverage-badge coverage-thin">Thin</strong>
-          <small>2/4 media queries successful</small>
+          <small>3/4 media queries successful</small>
         </div>
         <div class="shadow-grid">
           <div><span>Headline confidence</span><strong>38%</strong></div>
-          <div><span>Directional relevant items</span><strong>0/2</strong></div>
+          <div><span>Directional relevant items</span><strong>0/3</strong></div>
           <div><span>Official relevant items</span><strong>0</strong></div>
-          <div><span>Media relevant items</span><strong>2</strong></div>
+          <div><span>Media relevant items</span><strong>3</strong></div>
         </div>
-        <div class="shadow-secondary">Relevance filter: <strong>2</strong> kept of <strong>12</strong> retrieved · rejected: <strong>4</strong> · Evidence gate: <strong>NOT MET</strong></div>
+        <div class="shadow-secondary">Relevance filter: <strong>3</strong> kept of <strong>22</strong> retrieved · rejected: <strong>19</strong> · Evidence gate: <strong>NOT MET</strong></div>
         <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>2</strong> · Agreement: <strong>—</strong></div>
-        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-09 · 5 days · High risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
-        <ul class="shadow-headlines"><li><a href="http://www.arabherald.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call" target="_blank" rel="noopener noreferrer">Trump urges lower interest rates ahead of Fed meeting , says Federal Reserve Chair Warsh praised US economy during call</a><span><b>Media</b> · arabherald.com · neutral · relevance 92/100 · target central bank</span></li><li><a href="https://www.clickondetroit.com/news/politics/2026/12/03/trump-says-federal-reserve-chair-warsh-reached-out-to-praise-economic-growth/" target="_blank" rel="noopener noreferrer">Trump says Federal Reserve chair Warsh reached out to praise economic growth</a><span><b>Media</b> · clickondetroit.com · neutral · relevance 92/100 · target central bank</span></li></ul>
+        <div class="shadow-horizon"><strong>Event watch:</strong> 2026-12-09 · 1 days · Very high risk<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
+        <ul class="shadow-headlines"><li><a href="https://aa.com.tr/en/economy/eyes-turn-to-fed-rate-decision-after-surprise-us-job-losses/4148756" target="_blank" rel="noopener noreferrer">Eyes turn to Fed rate decision after surprise US job losses</a><span><b>Media</b> · aa.com.tr · neutral · relevance 92/100 · target central bank</span></li><li><a href="https://aa.com.tr/en/economy/trump-says-fed-chair-praises-us-economy-but-may-push-for-higher-interest-rates/4147273" target="_blank" rel="noopener noreferrer">Trump says Fed chair praises US economy but may push for higher interest rates</a><span><b>Media</b> · aa.com.tr · neutral · relevance 92/100 · target central bank</span></li><li><a href="http://www.cincinnatisun.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call" target="_blank" rel="noopener noreferrer">Trump urges lower interest rates ahead of Fed meeting , says Federal Reserve Chair Warsh praised US economy during call</a><span><b>Media</b> · cincinnatisun.com · neutral · relevance 92/100 · target central bank</span></li></ul>
       </div>
     
 
-          <div class="recommendation rec-avoid">Expensive</div>
-          <div class="rate-primary">US$1 = S$1.2964</div>
-          <div class="rate-secondary">S$1 buys 0.771 USD</div>
+          <div class="recommendation rec-wait">Wait</div>
+          <div class="rate-primary">US$1 = S$1.2932</div>
+          <div class="rate-secondary">S$1 buys 0.773 USD</div>
 
           <div class="mini-grid">
-            <div><span>1 month</span><strong>+1.45%</strong></div>
-            <div><span>5Y cost percentile</span><strong>29.6%</strong></div>
-            <div><span>Model/data quality</span><strong>86% · High</strong></div>
-            <div><span>Signal agreement</span><strong>77%</strong></div>
+            <div><span>1 month</span><strong>+0.91%</strong></div>
+            <div><span>5Y cost percentile</span><strong>27.1%</strong></div>
+            <div><span>Model/data quality</span><strong>89% · High</strong></div>
+            <div><span>Signal agreement</span><strong>84%</strong></div>
           </div>
 
           <div class="macro-box">
@@ -1079,12 +1079,12 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
 
           <div class="forward-box">
             <div class="forward-head">
-              <div><span>Phase 2C forward outlook</span><strong>2.98/5 · Mixed / neutral</strong></div>
+              <div><span>Phase 2C forward outlook</span><strong>2.80/5 · Mixed / neutral</strong></div>
               <div class="forward-note">Model-implied, not futures-implied</div>
             </div>
             <div class="forward-grid">
               <div><span>Policy bias</span><strong>2.46/5</strong><small>Balanced / uncertain</small></div>
-              <div><span>FX momentum</span><strong>3.40/5</strong><small>Strengthening</small></div>
+              <div><span>FX momentum</span><strong>3.08/5</strong><small>Mixed / range-bound</small></div>
               <div><span>Data quality</span><strong>89%</strong><small>High</small></div>
             </div>
           </div>
@@ -1101,15 +1101,15 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           </div>
 
           <div class="action-box">
-            <div><span>Model action</span><strong>Avoid a large discretionary purchase</strong></div>
+            <div><span>Model action</span><strong>Wait for a better rate unless funds are needed</strong></div>
             <div class="allocation">Suggested tranche: 0%</div>
           </div>
 
           <div class="driver-columns">
-            <div><h4>Market signals</h4><ul><li>5-year valuation is mid-range at the 30th cost percentile.</li><li>One-month price movement is relatively stable.</li><li>Current cost is above its 200-day average, reducing timing attractiveness.</li></ul></div>
+            <div><h4>Market signals</h4><ul><li>5-year valuation is mid-range at the 27th cost percentile.</li><li>One-month price movement is relatively stable.</li><li>Current cost is above its 200-day average, reducing timing attractiveness.</li></ul></div>
             <div><h4>Macro signals</h4><ul><li>Federal Reserve policy rate is 3.88% and up 25 bp over 6 months.</li><li>IMF real-GDP growth outlook is 2026: 2.3%; 2027: 2.3%, 0.7 pp below Singapore next year.</li><li>IMF inflation outlook is 2026: 3.6%; 2027: 2.8%, 0.6 pp above Singapore next year.</li></ul></div>
-            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Broadly neutral — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Recent price structure suggests the foreign currency is gaining strength against SGD.</li><li>Over one month the currency became 1.45% more expensive in SGD terms.</li></ul></div>
-            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</li><li>Forward FX momentum is strengthening based on 7D/30D/90D price structure.</li><li>Next Federal Reserve FOMC calendar event is in 5 days (2026-12-09); event risk is high.</li></ul></div>
+            <div><h4>Forward signals</h4><ul><li>Recent policy trend: Broadly neutral — based on actual 6- and 12-month policy-rate changes.</li><li>Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook.</li><li>Forward FX momentum is mixed and does not show a decisive reversal yet.</li><li>Over one month the currency became 0.91% more expensive in SGD terms.</li></ul></div>
+            <div><h4>Timing & urgency</h4><ul><li>Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</li><li>Forward FX momentum is mixed / range-bound based on 7D/30D/90D price structure.</li><li>Next Federal Reserve FOMC calendar event is in 1 days (2026-12-09); event risk is very high.</li></ul></div>
           </div>
           <button class="chart-button" onclick="showCurrency('USD')">View 5-year chart</button>
         </article>
@@ -1118,9 +1118,9 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
   
     <div class="section-header"><div><h2>Baseline performance</h2><p>Retrospective check of whether following each historical Buy/Accumulate or Wait/Avoid action was helpful after 1, 5, 10 and 20 trading days.</p></div></div>
     <section class="performance-panel">
-      <div class="performance-meta"><strong>99 baseline market-day observations</strong><span>Helpful rate excludes moves within ±0.10% as neutral. This is monitoring evidence, not a forecast-accuracy probability.</span></div>
-      <div class="perf-cards"><div class="perf-card"><span>1 trading day</span><strong>58%</strong><small>+0.03% average action benefit · n=672</small></div><div class="perf-card"><span>5 trading days</span><strong>60%</strong><small>+0.17% average action benefit · n=651</small></div><div class="perf-card"><span>10 trading days</span><strong>57%</strong><small>+0.33% average action benefit · n=616</small></div><div class="perf-card"><span>20 trading days</span><strong>66%</strong><small>+0.56% average action benefit · n=546</small></div></div>
-      <div class="performance-table-wrap"><table class="performance-table"><thead><tr><th>Currency</th><th>1D</th><th>5D</th><th>10D</th><th>20D</th></tr></thead><tbody><tr><td><strong>AUD</strong><span>Australian Dollar</span></td><td><strong>50% helpful</strong><span>+0.01% avg benefit · n=98</span></td><td><strong>56% helpful</strong><span>+0.11% avg benefit · n=95</span></td><td><strong>52% helpful</strong><span>+0.40% avg benefit · n=90</span></td><td><strong>58% helpful</strong><span>+1.03% avg benefit · n=80</span></td></tr><tr><td><strong>EUR</strong><span>Euro</span></td><td><strong>66% helpful</strong><span>+0.04% avg benefit · n=98</span></td><td><strong>71% helpful</strong><span>+0.24% avg benefit · n=95</span></td><td><strong>65% helpful</strong><span>+0.39% avg benefit · n=90</span></td><td><strong>79% helpful</strong><span>+0.92% avg benefit · n=80</span></td></tr><tr><td><strong>JPY</strong><span>Japanese Yen</span></td><td><strong>63% helpful</strong><span>+0.06% avg benefit · n=98</span></td><td><strong>63% helpful</strong><span>+0.42% avg benefit · n=95</span></td><td><strong>74% helpful</strong><span>+0.82% avg benefit · n=90</span></td><td><strong>80% helpful</strong><span>+0.57% avg benefit · n=80</span></td></tr><tr><td><strong>GBP</strong><span>British Pound</span></td><td><strong>56% helpful</strong><span>+0.02% avg benefit · n=98</span></td><td><strong>59% helpful</strong><span>+0.14% avg benefit · n=95</span></td><td><strong>55% helpful</strong><span>+0.21% avg benefit · n=90</span></td><td><strong>66% helpful</strong><span>+0.43% avg benefit · n=80</span></td></tr><tr><td><strong>CHF</strong><span>Swiss Franc</span></td><td><strong>61% helpful</strong><span>+0.05% avg benefit · n=84</span></td><td><strong>60% helpful</strong><span>+0.20% avg benefit · n=81</span></td><td><strong>56% helpful</strong><span>+0.34% avg benefit · n=76</span></td><td><strong>73% helpful</strong><span>+0.74% avg benefit · n=66</span></td></tr><tr><td><strong>MYR</strong><span>Malaysian Ringgit</span></td><td><strong>60% helpful</strong><span>+0.01% avg benefit · n=98</span></td><td><strong>54% helpful</strong><span>+0.07% avg benefit · n=95</span></td><td><strong>51% helpful</strong><span>+0.12% avg benefit · n=90</span></td><td><strong>54% helpful</strong><span>+0.08% avg benefit · n=80</span></td></tr><tr><td><strong>USD</strong><span>US Dollar</span></td><td><strong>47% helpful</strong><span>-0.01% avg benefit · n=98</span></td><td><strong>52% helpful</strong><span>+0.04% avg benefit · n=95</span></td><td><strong>47% helpful</strong><span>+0.06% avg benefit · n=90</span></td><td><strong>55% helpful</strong><span>+0.16% avg benefit · n=80</span></td></tr></tbody></table></div>
+      <div class="performance-meta"><strong>100 baseline market-day observations</strong><span>Helpful rate excludes moves within ±0.10% as neutral. This is monitoring evidence, not a forecast-accuracy probability.</span></div>
+      <div class="perf-cards"><div class="perf-card"><span>1 trading day</span><strong>58%</strong><small>+0.03% average action benefit · n=679</small></div><div class="perf-card"><span>5 trading days</span><strong>60%</strong><small>+0.17% average action benefit · n=658</small></div><div class="perf-card"><span>10 trading days</span><strong>57%</strong><small>+0.33% average action benefit · n=623</small></div><div class="perf-card"><span>20 trading days</span><strong>66%</strong><small>+0.57% average action benefit · n=553</small></div></div>
+      <div class="performance-table-wrap"><table class="performance-table"><thead><tr><th>Currency</th><th>1D</th><th>5D</th><th>10D</th><th>20D</th></tr></thead><tbody><tr><td><strong>AUD</strong><span>Australian Dollar</span></td><td><strong>51% helpful</strong><span>+0.01% avg benefit · n=99</span></td><td><strong>55% helpful</strong><span>+0.10% avg benefit · n=96</span></td><td><strong>51% helpful</strong><span>+0.39% avg benefit · n=91</span></td><td><strong>59% helpful</strong><span>+1.05% avg benefit · n=81</span></td></tr><tr><td><strong>EUR</strong><span>Euro</span></td><td><strong>66% helpful</strong><span>+0.05% avg benefit · n=99</span></td><td><strong>70% helpful</strong><span>+0.23% avg benefit · n=96</span></td><td><strong>64% helpful</strong><span>+0.38% avg benefit · n=91</span></td><td><strong>79% helpful</strong><span>+0.93% avg benefit · n=81</span></td></tr><tr><td><strong>GBP</strong><span>British Pound</span></td><td><strong>56% helpful</strong><span>+0.02% avg benefit · n=99</span></td><td><strong>60% helpful</strong><span>+0.14% avg benefit · n=96</span></td><td><strong>55% helpful</strong><span>+0.21% avg benefit · n=91</span></td><td><strong>67% helpful</strong><span>+0.45% avg benefit · n=81</span></td></tr><tr><td><strong>JPY</strong><span>Japanese Yen</span></td><td><strong>63% helpful</strong><span>+0.07% avg benefit · n=99</span></td><td><strong>63% helpful</strong><span>+0.42% avg benefit · n=96</span></td><td><strong>74% helpful</strong><span>+0.82% avg benefit · n=91</span></td><td><strong>80% helpful</strong><span>+0.57% avg benefit · n=81</span></td></tr><tr><td><strong>CHF</strong><span>Swiss Franc</span></td><td><strong>61% helpful</strong><span>+0.05% avg benefit · n=85</span></td><td><strong>60% helpful</strong><span>+0.22% avg benefit · n=82</span></td><td><strong>56% helpful</strong><span>+0.35% avg benefit · n=77</span></td><td><strong>74% helpful</strong><span>+0.78% avg benefit · n=67</span></td></tr><tr><td><strong>MYR</strong><span>Malaysian Ringgit</span></td><td><strong>59% helpful</strong><span>+0.01% avg benefit · n=99</span></td><td><strong>54% helpful</strong><span>+0.07% avg benefit · n=96</span></td><td><strong>51% helpful</strong><span>+0.12% avg benefit · n=91</span></td><td><strong>54% helpful</strong><span>+0.10% avg benefit · n=81</span></td></tr><tr><td><strong>USD</strong><span>US Dollar</span></td><td><strong>48% helpful</strong><span>-0.00% avg benefit · n=99</span></td><td><strong>51% helpful</strong><span>+0.04% avg benefit · n=96</span></td><td><strong>46% helpful</strong><span>+0.06% avg benefit · n=91</span></td><td><strong>54% helpful</strong><span>+0.14% avg benefit · n=81</span></td></tr></tbody></table></div>
       <div class="performance-note"><strong>How to read it:</strong> positive average action benefit means the model's practical action beat the opposite choice in SGD-cost terms over that horizon. For Buy/Accumulate, a later higher FX cost counts as helpful; for Wait/Avoid, a later lower FX cost counts as helpful.</div>
     </section>
     
@@ -1129,8 +1129,8 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
     <div class="section-header"><div><h2>Phase 3A.3 shadow performance</h2><p>Tests whether the separate news/event bias anticipated the later FX direction. It remains completely outside the frozen Phase 2C recommendation.</p></div></div>
     <section class="performance-panel shadow-performance-panel">
       <div class="performance-meta"><strong>Shadow-mode validation</strong><span>Only directional calls are scored. Future FX moves within ±0.10% are neutral and excluded from directional accuracy.</span></div>
-      <div class="perf-cards"><div class="perf-card shadow-perf-card"><span>1 trading day</span><strong>54%</strong><small>6 correct · 5 incorrect · n=24</small></div><div class="perf-card shadow-perf-card"><span>5 trading days</span><strong>62%</strong><small>13 correct · 8 incorrect · n=23</small></div><div class="perf-card shadow-perf-card"><span>10 trading days</span><strong>47%</strong><small>9 correct · 10 incorrect · n=22</small></div></div>
-      <div class="performance-table-wrap"><table class="performance-table"><thead><tr><th>Currency</th><th>1D</th><th>5D</th><th>10D</th></tr></thead><tbody><tr><td><strong>AUD</strong><span>Australian Dollar</span></td><td><strong>50% correct</strong><span>2 correct · 0 neutral · n=4</span></td><td><strong>75% correct</strong><span>3 correct · 0 neutral · n=4</span></td><td><strong>0% correct</strong><span>0 correct · 0 neutral · n=4</span></td></tr><tr><td><strong>EUR</strong><span>Euro</span></td><td><strong>—</strong><span>0 correct · 1 neutral · n=1</span></td><td><strong>0% correct</strong><span>0 correct · 0 neutral · n=1</span></td><td><strong>0% correct</strong><span>0 correct · 0 neutral · n=1</span></td></tr><tr><td><strong>JPY</strong><span>Japanese Yen</span></td><td><strong>0% correct</strong><span>0 correct · 3 neutral · n=5</span></td><td><strong>20% correct</strong><span>1 correct · 0 neutral · n=5</span></td><td><strong>75% correct</strong><span>3 correct · 0 neutral · n=4</span></td></tr><tr><td><strong>GBP</strong><span>British Pound</span></td><td><strong>0% correct</strong><span>0 correct · 3 neutral · n=4</span></td><td><strong>50% correct</strong><span>2 correct · 0 neutral · n=4</span></td><td><strong>50% correct</strong><span>2 correct · 0 neutral · n=4</span></td></tr><tr><td><strong>CHF</strong><span>Swiss Franc</span></td><td><span class="perf-pending">Pending</span></td><td><span class="perf-pending">Pending</span></td><td><span class="perf-pending">Pending</span></td></tr><tr><td><strong>MYR</strong><span>Malaysian Ringgit</span></td><td><strong>—</strong><span>0 correct · 1 neutral · n=1</span></td><td><strong>100% correct</strong><span>1 correct · 0 neutral · n=1</span></td><td><strong>0% correct</strong><span>0 correct · 0 neutral · n=1</span></td></tr><tr><td><strong>USD</strong><span>US Dollar</span></td><td><strong>100% correct</strong><span>4 correct · 5 neutral · n=9</span></td><td><strong>100% correct</strong><span>6 correct · 2 neutral · n=8</span></td><td><strong>80% correct</strong><span>4 correct · 3 neutral · n=8</span></td></tr></tbody></table></div>
+      <div class="perf-cards"><div class="perf-card shadow-perf-card"><span>1 trading day</span><strong>54%</strong><small>6 correct · 5 incorrect · n=24</small></div><div class="perf-card shadow-perf-card"><span>5 trading days</span><strong>62%</strong><small>13 correct · 8 incorrect · n=23</small></div><div class="perf-card shadow-perf-card"><span>10 trading days</span><strong>45%</strong><small>9 correct · 11 incorrect · n=23</small></div></div>
+      <div class="performance-table-wrap"><table class="performance-table"><thead><tr><th>Currency</th><th>1D</th><th>5D</th><th>10D</th></tr></thead><tbody><tr><td><strong>AUD</strong><span>Australian Dollar</span></td><td><strong>50% correct</strong><span>2 correct · 0 neutral · n=4</span></td><td><strong>75% correct</strong><span>3 correct · 0 neutral · n=4</span></td><td><strong>0% correct</strong><span>0 correct · 0 neutral · n=4</span></td></tr><tr><td><strong>EUR</strong><span>Euro</span></td><td><strong>—</strong><span>0 correct · 1 neutral · n=1</span></td><td><strong>0% correct</strong><span>0 correct · 0 neutral · n=1</span></td><td><strong>0% correct</strong><span>0 correct · 0 neutral · n=1</span></td></tr><tr><td><strong>GBP</strong><span>British Pound</span></td><td><strong>0% correct</strong><span>0 correct · 3 neutral · n=4</span></td><td><strong>50% correct</strong><span>2 correct · 0 neutral · n=4</span></td><td><strong>50% correct</strong><span>2 correct · 0 neutral · n=4</span></td></tr><tr><td><strong>JPY</strong><span>Japanese Yen</span></td><td><strong>0% correct</strong><span>0 correct · 3 neutral · n=5</span></td><td><strong>20% correct</strong><span>1 correct · 0 neutral · n=5</span></td><td><strong>60% correct</strong><span>3 correct · 0 neutral · n=5</span></td></tr><tr><td><strong>CHF</strong><span>Swiss Franc</span></td><td><span class="perf-pending">Pending</span></td><td><span class="perf-pending">Pending</span></td><td><span class="perf-pending">Pending</span></td></tr><tr><td><strong>MYR</strong><span>Malaysian Ringgit</span></td><td><strong>—</strong><span>0 correct · 1 neutral · n=1</span></td><td><strong>100% correct</strong><span>1 correct · 0 neutral · n=1</span></td><td><strong>0% correct</strong><span>0 correct · 0 neutral · n=1</span></td></tr><tr><td><strong>USD</strong><span>US Dollar</span></td><td><strong>100% correct</strong><span>4 correct · 5 neutral · n=9</span></td><td><strong>100% correct</strong><span>6 correct · 2 neutral · n=8</span></td><td><strong>80% correct</strong><span>4 correct · 3 neutral · n=8</span></td></tr></tbody></table></div>
       <div class="performance-note"><strong>Purpose:</strong> Phase 3A.3 is an experiment. We are measuring whether headline/event intelligence adds leading information before allowing it to influence any model score.</div>
     </section>
     
@@ -1142,7 +1142,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
     <div class="chart-toolbar">
       <h3 id="chartTitle">AUD cost history</h3>
       <select id="currencySelect" onchange="showCurrency(this.value, false)">
-        <option value="AUD" selected>AUD — Australian Dollar</option><option value="EUR" >EUR — Euro</option><option value="JPY" >JPY — Japanese Yen</option><option value="GBP" >GBP — British Pound</option><option value="CHF" >CHF — Swiss Franc</option><option value="MYR" >MYR — Malaysian Ringgit</option><option value="USD" >USD — US Dollar</option>
+        <option value="AUD" selected>AUD — Australian Dollar</option><option value="EUR" >EUR — Euro</option><option value="GBP" >GBP — British Pound</option><option value="JPY" >JPY — Japanese Yen</option><option value="CHF" >CHF — Swiss Franc</option><option value="MYR" >MYR — Malaysian Ringgit</option><option value="USD" >USD — US Dollar</option>
       </select>
     </div>
     <p id="chart-error" role="status" hidden></p><div class="chart-wrap"><canvas id="fxChart" aria-label="Currency reference-rate history"></canvas></div>
@@ -1157,141 +1157,141 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
       <tbody>
         <tr>
           <td><strong>AUD</strong><span>Australian Dollar</span></td>
-          <td><div class="table-score score-good">3.84</div><span>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.14</span></span></td>
-          <td><div class="table-score urgency-normal">2.44</div><span>Low <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.09</span></span></td>
-          <td>1.63<span>Supports waiting <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.21</span></span></td>
-          <td><div class="table-score shadow-neutral">2.70</div><span>Mixed / neutral · shadow</span></td>
-          <td>4.17</td>
+          <td><div class="table-score score-good">3.74</div><span>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.10</span></span></td>
+          <td><div class="table-score urgency-normal">2.56</div><span>Low <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.12</span></span></td>
+          <td>1.84<span>Supports waiting <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.21</span></span></td>
+          <td><div class="table-score shadow-neutral">2.50</div><span>Unavailable · shadow</span></td>
+          <td>4.02</td>
           <td>3.08<span>100% coverage</span></td>
           <td>2.91<span>Balanced / uncertain</span></td>
-          <td>0.58<span>Strong weakening</span></td>
-          <td><span class="table-rec rec-accumulate">Patient Accumulate</span></td>
-          <td>A$1 = S$0.8515</td>
-          <td>17.5%</td>
-          <td>2026-12-08 · 4 days<span>Reserve Bank of Australia board schedule</span></td>
-          <td>High<span>4.6/5</span></td>
+          <td>0.97<span>Weakening</span></td>
+          <td><span class="table-rec rec-accumulate">Accumulate</span></td>
+          <td>A$1 = S$0.8525</td>
+          <td>18.2%</td>
+          <td>2026-12-08 · today<span>Reserve Bank of Australia board schedule</span></td>
+          <td>Very high<span>5.0/5</span></td>
           <td>S$0.8779<span>In attractive historical-value range</span></td>
-          <td>76%<span>47% agreement</span></td>
+          <td>79%<span>56% agreement</span></td>
         </tr>
         
 
         <tr>
           <td><strong>EUR</strong><span>Euro</span></td>
-          <td><div class="table-score score-good">3.75</div><span>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.01</span></span></td>
-          <td><div class="table-score urgency-normal">2.69</div><span>Low <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.01</span></span></td>
-          <td>1.84<span>Supports waiting <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.01</span></span></td>
-          <td><div class="table-score shadow-neutral">2.50</div><span>Relevant coverage / insufficient directional evidence · shadow</span></td>
-          <td>4.49</td>
+          <td><div class="table-score score-good">3.60</div><span>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.15</span></span></td>
+          <td><div class="table-score urgency-normal">2.81</div><span>Moderate <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.12</span></span></td>
+          <td>2.10<span>Mixed / neutral <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.26</span></span></td>
+          <td><div class="table-score shadow-neutral">2.50</div><span>Unavailable · shadow</span></td>
+          <td>4.28</td>
           <td>2.02<span>100% coverage</span></td>
           <td>2.93<span>Balanced / uncertain</span></td>
-          <td>0.95<span>Weakening</span></td>
+          <td>1.43<span>Weakening</span></td>
           <td><span class="table-rec rec-accumulate">Accumulate</span></td>
-          <td>€1 = S$1.4002</td>
-          <td>3.3%</td>
-          <td>2026-12-17 · 13 days<span>ECB Governing Council calendar</span></td>
+          <td>€1 = S$1.4051</td>
+          <td>6.0%</td>
+          <td>2026-12-17 · 9 days<span>ECB Governing Council calendar</span></td>
           <td>Elevated<span>4.0/5</span></td>
-          <td>S$1.4492<span>In attractive historical-value range</span></td>
-          <td>76%<span>48% agreement</span></td>
-        </tr>
-        
-
-        <tr>
-          <td><strong>JPY</strong><span>Japanese Yen</span></td>
-          <td><div class="table-score score-good">3.52</div><span>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.11</span></span></td>
-          <td><div class="table-score urgency-elevated">3.15</div><span>Moderate <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.02</span></span></td>
-          <td>2.63<span>Mixed / neutral <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.04</span></span></td>
-          <td><div class="table-score shadow-neutral">2.50</div><span>Relevant coverage / insufficient directional evidence · shadow</span></td>
-          <td>3.69</td>
-          <td>3.12<span>100% coverage</span></td>
-          <td>3.28<span>Tightening bias</span></td>
-          <td>2.10<span>Mixed / range-bound</span></td>
-          <td><span class="table-rec rec-accumulate">Accumulate</span></td>
-          <td>¥100 = S$0.8049</td>
-          <td>7.6%</td>
-          <td>2026-12-18 · 14 days<span>Bank of Japan MPM schedule</span></td>
-          <td>Elevated<span>4.0/5</span></td>
-          <td>S$0.8718 per ¥100<span>In attractive historical-value range</span></td>
-          <td>86%<span>76% agreement</span></td>
+          <td>S$1.4491<span>In attractive historical-value range</span></td>
+          <td>79%<span>56% agreement</span></td>
         </tr>
         
 
         <tr>
           <td><strong>GBP</strong><span>British Pound</span></td>
-          <td><div class="table-score score-good">3.50</div><span>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.02</span></span></td>
-          <td><div class="table-score urgency-normal">2.39</div><span>Low <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.02</span></span></td>
-          <td>1.80<span>Supports waiting <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.05</span></span></td>
-          <td><div class="table-score shadow-neutral">2.50</div><span>Relevant coverage / insufficient directional evidence · shadow</span></td>
-          <td>4.19</td>
+          <td><div class="table-score score-good">3.44</div><span>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.06</span></span></td>
+          <td><div class="table-score urgency-normal">2.46</div><span>Low <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.07</span></span></td>
+          <td>1.94<span>Mixed / neutral <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.14</span></span></td>
+          <td><div class="table-score shadow-neutral">2.50</div><span>Unavailable · shadow</span></td>
+          <td>4.11</td>
           <td>1.89<span>100% coverage</span></td>
           <td>2.47<span>Balanced / uncertain</span></td>
-          <td>1.26<span>Weakening</span></td>
-          <td><span class="table-rec rec-accumulate">Patient Accumulate</span></td>
-          <td>£1 = S$1.6786</td>
-          <td>22.5%</td>
-          <td>2026-12-17 · 13 days<span>Bank of England MPC calendar</span></td>
+          <td>1.50<span>Weakening</span></td>
+          <td><span class="table-rec rec-accumulate">Wait</span></td>
+          <td>£1 = S$1.6793</td>
+          <td>23.1%</td>
+          <td>2026-12-17 · 9 days<span>Bank of England MPC calendar</span></td>
           <td>Elevated<span>4.0/5</span></td>
-          <td>S$1.6979<span>In attractive historical-value range</span></td>
-          <td>79%<span>55% agreement</span></td>
+          <td>S$1.6978<span>In attractive historical-value range</span></td>
+          <td>80%<span>59% agreement</span></td>
+        </tr>
+        
+
+        <tr>
+          <td><strong>JPY</strong><span>Japanese Yen</span></td>
+          <td><div class="table-score score-good">3.43</div><span>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.09</span></span></td>
+          <td><div class="table-score urgency-elevated">3.12</div><span>Moderate <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.03</span></span></td>
+          <td>2.59<span>Mixed / neutral <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.04</span></span></td>
+          <td><div class="table-score shadow-neutral">2.50</div><span>Relevant coverage / insufficient directional evidence · shadow</span></td>
+          <td>3.56</td>
+          <td>3.12<span>100% coverage</span></td>
+          <td>3.28<span>Tightening bias</span></td>
+          <td>2.03<span>Mixed / range-bound</span></td>
+          <td><span class="table-rec rec-accumulate">Wait</span></td>
+          <td>¥100 = S$0.8061</td>
+          <td>8.4%</td>
+          <td>2026-12-18 · 10 days<span>Bank of Japan MPM schedule</span></td>
+          <td>Elevated<span>4.0/5</span></td>
+          <td>S$0.8717 per ¥100<span>In attractive historical-value range</span></td>
+          <td>84%<span>75% agreement</span></td>
         </tr>
         
 
         <tr>
           <td><strong>CHF</strong><span>Swiss Franc</span></td>
-          <td><div class="table-score score-good">3.29</div><span>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.15</span></span></td>
-          <td><div class="table-score urgency-low">1.89</div><span>Very low <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.01</span></span></td>
-          <td>1.50<span>Supports waiting <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.11</span></span></td>
-          <td><div class="table-score shadow-neutral">2.50</div><span>Relevant coverage / insufficient directional evidence · shadow</span></td>
+          <td><div class="table-score score-good">3.29</div><span>Opportunity <span class="delta-badge delta-flat" title="Change vs 2026-12-04">• 0.00</span></span></td>
+          <td><div class="table-score urgency-low">1.92</div><span>Very low <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.03</span></span></td>
+          <td>1.55<span>Supports waiting <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.05</span></span></td>
+          <td><div class="table-score shadow-neutral">2.50</div><span>Unavailable · shadow</span></td>
           <td>3.80</td>
           <td>2.10<span>100% coverage</span></td>
           <td>2.22<span>Balanced / uncertain</span></td>
-          <td>0.91<span>Weakening</span></td>
+          <td>1.00<span>Weakening</span></td>
           <td><span class="table-rec rec-accumulate">Wait</span></td>
-          <td>CHF1 = S$1.5182</td>
-          <td>49.6%</td>
-          <td>2026-12-10 · 6 days<span>Swiss National Bank monetary policy assessment schedule</span></td>
-          <td>High<span>4.6/5</span></td>
-          <td>S$1.4944<span>Needs 1.6% better rate</span></td>
-          <td>78%<span>54% agreement</span></td>
+          <td>CHF1 = S$1.5175</td>
+          <td>49.0%</td>
+          <td>2026-12-10 · 2 days<span>Swiss National Bank monetary policy assessment schedule</span></td>
+          <td>Very high<span>5.0/5</span></td>
+          <td>S$1.4946<span>Needs 1.5% better rate</span></td>
+          <td>79%<span>56% agreement</span></td>
         </tr>
         
 
         <tr>
           <td><strong>MYR</strong><span>Malaysian Ringgit</span></td>
-          <td><div class="table-score score-good">3.16</div><span>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.01</span></span></td>
-          <td><div class="table-score urgency-normal">2.02</div><span>Low <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.03</span></span></td>
-          <td>1.85<span>Supports waiting <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.08</span></span></td>
+          <td><div class="table-score score-good">3.12</div><span>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.04</span></span></td>
+          <td><div class="table-score urgency-normal">2.07</div><span>Low <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.05</span></span></td>
+          <td>1.97<span>Mixed / neutral <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.12</span></span></td>
           <td><div class="table-score shadow-neutral">2.50</div><span>Unavailable · shadow</span></td>
-          <td>3.23</td>
+          <td>3.17</td>
           <td>3.00<span>100% coverage</span></td>
           <td>2.36<span>Balanced / uncertain</span></td>
-          <td>1.43<span>Weakening</span></td>
+          <td>1.65<span>Weakening</span></td>
           <td><span class="table-rec rec-accumulate">Wait</span></td>
-          <td>RM1 = S$0.3095</td>
-          <td>62.1%</td>
+          <td>RM1 = S$0.3106</td>
+          <td>63.6%</td>
           <td>Calendar rollover needed<span>Bank Negara Malaysia MPC schedule</span></td>
           <td>Calendar rollover needed<span>1.5/5</span></td>
-          <td>S$0.3014<span>Needs 2.7% better rate</span></td>
-          <td>84%<span>71% agreement</span></td>
+          <td>S$0.3014<span>Needs 3.1% better rate</span></td>
+          <td>86%<span>75% agreement</span></td>
         </tr>
         
 
         <tr>
           <td><strong>USD</strong><span>US Dollar</span></td>
-          <td><div class="table-score score-weak">2.20</div><span>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-03">▼ 0.10</span></span></td>
-          <td><div class="table-score urgency-normal">2.95</div><span>Moderate <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.04</span></span></td>
-          <td>2.98<span>Mixed / neutral <span class="delta-badge delta-up" title="Change vs 2026-12-03">▲ 0.13</span></span></td>
+          <td><div class="table-score score-neutral">2.36</div><span>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-04">▲ 0.16</span></span></td>
+          <td><div class="table-score urgency-normal">2.88</div><span>Moderate <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.07</span></span></td>
+          <td>2.80<span>Mixed / neutral <span class="delta-badge delta-down" title="Change vs 2026-12-04">▼ 0.18</span></span></td>
           <td><div class="table-score shadow-neutral">2.50</div><span>Relevant coverage / insufficient directional evidence · shadow</span></td>
-          <td>2.35</td>
+          <td>2.58</td>
           <td>1.85<span>100% coverage</span></td>
           <td>2.46<span>Balanced / uncertain</span></td>
-          <td>3.40<span>Strengthening</span></td>
-          <td><span class="table-rec rec-avoid">Expensive</span></td>
-          <td>US$1 = S$1.2964</td>
-          <td>29.6%</td>
-          <td>2026-12-09 · 5 days<span>Federal Reserve FOMC calendar</span></td>
-          <td>High<span>4.6/5</span></td>
+          <td>3.08<span>Mixed / range-bound</span></td>
+          <td><span class="table-rec rec-wait">Wait</span></td>
+          <td>US$1 = S$1.2932</td>
+          <td>27.1%</td>
+          <td>2026-12-09 · 1 day<span>Federal Reserve FOMC calendar</span></td>
+          <td>Very high<span>5.0/5</span></td>
           <td>S$1.3080<span>In attractive historical-value range</span></td>
-          <td>86%<span>77% agreement</span></td>
+          <td>89%<span>84% agreement</span></td>
         </tr>
         </tbody>
     </table>
@@ -1317,13 +1317,13 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
   </section>
 
   <div class="notice"><strong>Phase 3A.3 shadow mode:</strong> the frozen Phase 2C baseline remains the sole source of Opportunity, Forward Outlook, Buy Urgency, suggested tranche and recommendation. The shadow layer now applies a hard target-currency relevance gate, pair-aware cross-currency direction semantics, a stricter official-content gate, English-language filtering and context-aware classification before scoring. Coverage is Strong, Adequate, Thin or Unavailable, and a minimum-evidence rule must pass before a directional call is validated. The shadow layer is logged separately and evaluated after 1, 5 and 10 trading days before any future decision is made about giving it model weight.<br><br><strong>Limitations:</strong> scoring is still headline/summary heuristic analysis rather than full-text or LLM interpretation, but generic uses of words such as “easing” no longer count unless they refer to monetary policy. Explicit against/versus and ticker-pair relationships are interpreted from the target currency viewpoint, but the headline-only model may still miss nuance, conditional statements or more complex multi-asset relationships. “Headline confidence” measures data coverage, source diversity, official-source participation and directional agreement; it is not a probability that the currency will move as indicated. The existing Phase 2C policy bias remains model-implied rather than futures-implied, and retail FX rates may differ from ECB reference rates.</div>
-  <footer>Generated automatically by GitHub Actions · Last build 2026-12-04T23:43:35.741297+00:00</footer>
+  <footer>Generated automatically by GitHub Actions · Last build 2026-12-08T05:40:04.887735+00:00</footer>
 </div>
 
 <script>
 let historyData = null;
 let chart = null;
-const currencyMeta = {"AUD": {"name": "Australian Dollar", "unit": 1, "symbol": "A$", "buyZone": 0.877888, "strongBuy": 0.856034, "exceptional": 0.842296, "fairValue": 0.891376}, "EUR": {"name": "Euro", "unit": 1, "symbol": "\u20ac", "buyZone": 1.4492, "strongBuy": 1.4288, "exceptional": 1.4129, "fairValue": 1.4593}, "JPY": {"name": "Japanese Yen", "unit": 100, "symbol": "\u00a5", "buyZone": 0.871792, "strongBuy": 0.831146, "exceptional": 0.808253, "fairValue": 0.896358}, "GBP": {"name": "British Pound", "unit": 1, "symbol": "\u00a3", "buyZone": 1.697889, "strongBuy": 1.673031, "exceptional": 1.639, "fairValue": 1.709679}, "CHF": {"name": "Swiss Franc", "unit": 1, "symbol": "CHF", "buyZone": 1.494357, "strongBuy": 1.458953, "exceptional": 1.440451, "fairValue": 1.518696}, "MYR": {"name": "Malaysian Ringgit", "unit": 1, "symbol": "RM", "buyZone": 0.301383, "strongBuy": 0.291293, "exceptional": 0.286768, "fairValue": 0.304388}, "USD": {"name": "US Dollar", "unit": 1, "symbol": "US$", "buyZone": 1.308034, "strongBuy": 1.287064, "exceptional": 1.279244, "fairValue": 1.338323}};
+const currencyMeta = {"AUD": {"name": "Australian Dollar", "unit": 1, "symbol": "A$", "buyZone": 0.877883, "strongBuy": 0.856017, "exceptional": 0.842296, "fairValue": 0.891306}, "EUR": {"name": "Euro", "unit": 1, "symbol": "\u20ac", "buyZone": 1.4491, "strongBuy": 1.4287, "exceptional": 1.4128, "fairValue": 1.4593}, "GBP": {"name": "British Pound", "unit": 1, "symbol": "\u00a3", "buyZone": 1.697802, "strongBuy": 1.673031, "exceptional": 1.639, "fairValue": 1.709554}, "JPY": {"name": "Japanese Yen", "unit": 100, "symbol": "\u00a5", "buyZone": 0.871747, "strongBuy": 0.831111, "exceptional": 0.808152, "fairValue": 0.896322}, "CHF": {"name": "Swiss Franc", "unit": 1, "symbol": "CHF", "buyZone": 1.494554, "strongBuy": 1.458953, "exceptional": 1.440451, "fairValue": 1.518696}, "MYR": {"name": "Malaysian Ringgit", "unit": 1, "symbol": "RM", "buyZone": 0.301383, "strongBuy": 0.291293, "exceptional": 0.286768, "fairValue": 0.304388}, "USD": {"name": "US Dollar", "unit": 1, "symbol": "US$", "buyZone": 1.308016, "strongBuy": 1.287064, "exceptional": 1.279244, "fairValue": 1.33829}};
 
 async function loadHistory() {
   if (historyData) return historyData;
