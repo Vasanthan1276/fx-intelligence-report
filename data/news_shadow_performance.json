@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T05:40:05.661956+00:00",
+  "generated_at_utc": "2026-12-09T02:22:34.360968+00:00",
   "phase": "Phase 3A.3 direction-semantics shadow mode",
   "app_release": "3.3-phase3a3-direction-semantics",
   "horizons_trading_days": [
@@ -22,11 +22,11 @@
       "directional_accuracy_pct": 54.5
     },
     "5": {
-      "directional_calls": 23,
-      "correct": 13,
+      "directional_calls": 24,
+      "correct": 14,
       "incorrect": 8,
       "neutral_move": 2,
-      "directional_accuracy_pct": 61.9
+      "directional_accuracy_pct": 63.6
     },
     "10": {
       "directional_calls": 23,
@@ -46,8 +46,8 @@
         "directional_accuracy_pct": 100.0
       },
       "5": {
-        "directional_calls": 8,
-        "correct": 6,
+        "directional_calls": 9,
+        "correct": 7,
         "incorrect": 0,
         "neutral_move": 2,
         "directional_accuracy_pct": 100.0
@@ -1178,6 +1178,20 @@
       "entry_rate_sgd": 1.291373,
       "future_rate_sgd": 1.294676,
       "rate_change_pct": 0.256,
+      "outcome": "correct"
+    },
+    {
+      "run_date_sgt": "2026-12-02",
+      "market_date": "2026-12-01",
+      "future_date": "2026-12-08",
+      "currency": "USD",
+      "horizon_trading_days": 5,
+      "shadow_score": 3.62,
+      "shadow_confidence_pct": 73,
+      "predicted_direction": "strengthen",
+      "entry_rate_sgd": 1.291373,
+      "future_rate_sgd": 1.29338,
+      "rate_change_pct": 0.155,
       "outcome": "correct"
     }
   ]
