@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-09T02:20:23.108145+00:00",
+  "updated_at_utc": "2026-12-10T06:42:40.776614+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
       "fetched_at_utc": "2026-12-08T05:18:46.570078+00:00",
@@ -109,140 +109,150 @@
       }
     },
     "7d|(\"US inflation\" OR \"US jobs\" OR \"US GDP\")": {
-      "fetched_at_utc": "2026-12-03T18:25:04.897780+00:00",
+      "fetched_at_utc": "2026-12-10T06:24:52.638036+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.kommersant.ru/doc/9131716",
-            "url_mobile": "",
-            "title": "\u0418\u043c\u043f\u043e\u0440\u0442 \u043e\u0431\u043e\u0440\u0443\u0434\u043e\u0432\u0430\u043d\u0438\u044f \u0434\u043b\u044f \u0418\u0418 \u0441\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u0442 \u0440\u043e\u0441\u0442 \u0412\u0412\u041f \u0421\u0428\u0410",
-            "seendate": "20261126T223000Z",
-            "socialimage": "https://im2.kommersant.ru/SocialPics/9131716_49_3261360_1921188045",
-            "domain": "kommersant.ru",
-            "language": "Russian",
-            "sourcecountry": "Russia"
+            "url": "https://finans.sabah.com.tr/doviz-emtia/gumus-fiyatlari-dususe-gecti-9-aralik-gram-gumus-fiyatlari-7718439",
+            "url_mobile": "https://m.sabah.com.tr/finans/doviz-emtia/gumus-fiyatlari-dususe-gecti-9-aralik-gram-gumus-fiyatlari-7718439/amp",
+            "title": "G\u00fcm\u00fc\u015f fiyatlar\u0131 d\u00fc\u015f\u00fc\u015fe ge\u00e7ti : 9 Aral\u0131k gram g\u00fcm\u00fc\u015f fiyatlar\u0131 ... ",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://isbh.tmgrup.com.tr/sbh/2026/12/09/gumus-fiyatlari-dususe-gecti-9-aralik-gram-gumus-fiyatlari-1796791374310.jpeg",
+            "domain": "finans.sabah.com.tr",
+            "language": "Turkish",
+            "sourcecountry": "Turkey"
           },
           {
-            "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-drop-rate-hike-bets-offset-equity-driven-recovery",
+            "url": "https://www.ntv.com.tr/ntvpara/galeri-altinda-bas-donduren-yil-2026-hem-rekora-hem-de-cokuse-sahne-oldu-1754603",
             "url_mobile": "",
-            "title": "Gold holds drop as rate hike bets offset equity - driven recovery",
-            "seendate": "20261201T033000Z",
-            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/413c7877e10963a45e1554f6beff563f97700069635f34d9460b0d932e29a582?t=og&f=webp",
-            "domain": "businesstimes.com.sg",
+            "title": "Alt\u0131nda ba\u015f d\u00f6nd\u00fcren y\u0131l . 2026 hem rekora hem de k\u00fc\u015fe sahne oldu",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://images.ntv.com.tr/images/alt%C4%B1n3-138728.jpg?format=webp",
+            "domain": "ntv.com.tr",
+            "language": "Turkish",
+            "sourcecountry": "Turkey"
+          },
+          {
+            "url": "https://aa.com.tr/en/economy/gold-retreats-over-2-as-tech-sell-off-erases-crypto-driven-haven-gains/4147367",
+            "url_mobile": "",
+            "title": "Gold retreats over 2 % as tech sell - off erases crypto - driven haven gains",
+            "seendate": "20261204T110000Z",
+            "socialimage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_67b9702a117546a3953f37b81e1aba4d.jpg",
+            "domain": "aa.com.tr",
             "language": "English",
-            "sourcecountry": "Singapore"
+            "sourcecountry": "Turkey"
           },
           {
-            "url": "https://www.livemint.com/market/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data-11795998364902.html",
-            "url_mobile": "https://www.livemint.com/market/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data/amp-11795998364902.html",
-            "title": "Gold Advances as Risk Appetite Recovers Ahead of US Jobs Data",
-            "seendate": "20261130T011500Z",
-            "socialimage": "https://www.livemint.com/lm-img/img/2024/12/06/600x338/market_4_1733466069237_1733466076549.png",
-            "domain": "livemint.com",
-            "language": "English",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.abcnyheter.no/nyheter/bnp-tall-var-fake/1748160",
-            "url_mobile": "",
-            "title": " \u2013 BNP - tall var \u00ab fake \u00bb ",
-            "seendate": "20261129T091500Z",
-            "socialimage": "https://image.abcnyheter.no/1748165.jpg?imageId=1748165&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100",
-            "domain": "abcnyheter.no",
-            "language": "Norwegian",
-            "sourcecountry": "Norway"
-          },
-          {
-            "url": "https://www.portfolio.hu/befektetes/20261128/a-tortenelem-into-tanulsaga-az-anthropic-szamara-879608",
-            "url_mobile": "",
-            "title": "A t\u00f6rt\u00e9nelem int\u0151 tanuls\u00e1ga az Anthropic sz\u00e1m\u00e1ra",
-            "seendate": "20261128T151500Z",
-            "socialimage": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2045498917-hajo-digitalizacio-technologia-hajozas-digitalis-halozat-tenger-inno-873340.jpg",
-            "domain": "portfolio.hu",
-            "language": "Hungarian",
-            "sourcecountry": "Hungary"
-          },
-          {
-            "url": "https://tvzvezda.ru/news/20261211354-6SnVI.html",
-            "url_mobile": "",
-            "title": "\u041d\u0430\u0431\u0438\u0443\u043b\u043b\u0438\u043d\u0430 : \u043a\u043b\u044e\u0447\u0435\u0432\u0430\u044f \u0441\u0442\u0430\u0432\u043a\u0430 \u0432 21 % \u0441\u0434\u0435\u043b\u0430\u043b\u0430 \u0441\u0432\u043e\u0435 \u0434\u0435\u043b\u043e",
-            "seendate": "20261201T113000Z",
-            "socialimage": "https://mcdn2.tvzvezda.ru/storage/news_other_images/2026/12/01/398b3d936fa54363b605eaf728529cae.jpg",
-            "domain": "tvzvezda.ru",
-            "language": "Russian",
-            "sourcecountry": "Russia"
-          },
-          {
-            "url": "https://www.businesstoday.in/markets/stocks/story/bt-opening-bell-sensex-falls-751-pts-nifty-gives-up-25700-mark-570640-2026-12-02",
-            "url_mobile": "https://www.businesstoday.in/amp/markets/stocks/story/bt-opening-bell-sensex-falls-751-pts-nifty-gives-up-25700-mark-570640-2026-12-02",
-            "title": "BT Opening Bell : Sensex falls 751 pts , Nifty gives up 25 , 700 mark",
-            "seendate": "20261202T053000Z",
-            "socialimage": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b0f97c05ca5c-the-correction-in-the-indian-market-comes-amid-reports-of-three-oil-tankers-striking-mines-and-explo-02595949-16x9.jpg",
-            "domain": "businesstoday.in",
+            "url": "https://www.freepressjournal.in/business/bulls-extend-winning-streak-as-sensex-surges-681-points-nifty-eyes-26000-amid-it-led-rally",
+            "url_mobile": "https://www.freepressjournal.in/amp/business/bulls-extend-winning-streak-as-sensex-surges-681-points-nifty-eyes-26000-amid-it-led-rally",
+            "title": "Bulls Extend Winning Streak As Sensex Surges 681 Points , Nifty Eyes 26 , 000 Amid IT - Led Rally",
+            "seendate": "20261207T114500Z",
+            "socialimage": "https://media.assettype.com/freepressjournal/2026-10-09/phf9pyuh/7604be0e-9a3b-4442-9911-4f3f2863506e.png",
+            "domain": "freepressjournal.in",
             "language": "English",
             "sourcecountry": "India"
           },
           {
-            "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/audusd-analysis-1-december-2026/252359",
+            "url": "https://www.aol.com/articles/european-shares-slip-tech-weakness-081030000.html",
             "url_mobile": "",
-            "title": "Is AUD / USD Recovery Facing a Jobs Report Test ? ",
-            "seendate": "20261201T113000Z",
+            "title": "Europe STOXX 600 muted ahead of US jobs data ; AI growth doubts hit tech",
+            "seendate": "20261204T110000Z",
+            "socialimage": "https://hermes.media.transform.aol.com/42ef25a335f88566a74a1ddbdb3bd684c2ead666/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/04/9133df37-6aec-3ee7-8381-bd7cba47ed8a/6ff86c68-5dd3-4ad7-83ca-527ab23a9339.jpg",
+            "domain": "aol.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.blic.rs/zabava/ena-i-peja-o-gala-svadbi-evo-ko-je-na-spisku-zvanica-ide-satra-tri-dana/n6wdf8c",
+            "url_mobile": "",
+            "title": "Ena i Peja o gala svadbi , evo ko je na spisku zvanica :  Ide \u0161atra tri dana  ",
+            "seendate": "20261203T213000Z",
+            "socialimage": "https://ocdn.eu/pulscms-transforms/1/_6zktkpTURBXy81NmI4Njk3YzMzZTNlZjliNjQ5MGUxMjE1ZWQ1NmVjNC5qcGeRkwXNBLDNAqM",
+            "domain": "blic.rs",
+            "language": "Serbian",
+            "sourcecountry": "Serbia"
+          },
+          {
+            "url": "https://www.aol.com/articles/asian-shares-rise-tech-rally-021848000.html",
+            "url_mobile": "",
+            "title": "Asian shares rise on tech rally , bitcoin extends fall on encryption fear",
+            "seendate": "20261204T033000Z",
+            "socialimage": "https://hermes.media.transform.aol.com/c54c19587b03bfa239cebd673d34a492bc702051/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/04/4acabfe9-34e2-3fc5-b154-e610ef5d39e0/2bb203f5-a296-448b-a2d7-4a77ba6ff312.jpg",
+            "domain": "aol.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://aa.com.tr/en/economy/global-markets-plunge-due-to-new-crypto-security-fears-ai-profitability-concerns/4147428",
+            "url_mobile": "",
+            "title": "Global markets plunge due to new crypto security fears , AI profitability concerns",
+            "seendate": "20261204T110000Z",
+            "socialimage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/04/thumbs_b_c_16a48243bb717c21604fa95628a7dd22.jpg",
+            "domain": "aa.com.tr",
+            "language": "English",
+            "sourcecountry": "Turkey"
+          },
+          {
+            "url": "https://www.cnnindonesia.com/nasional/20261209123726-32-1436695/prabowo-indonesia-mau-dihancurkan-berkali-kali-tapi-tetap-kuat",
+            "url_mobile": "https://www.cnnindonesia.com/nasional/20261209123726-32-1436695/prabowo-indonesia-mau-dihancurkan-berkali-kali-tapi-tetap-kuat/amp",
+            "title": "Prabowo : Indonesia Mau Dihancurkan Berkali - kali Tapi Tetap Kuat",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://akcdn.detik.net.id/visual/2026/12/09/prabowo-di-peresmian-pabrik-baterai-kendaraan-listrik-groundbreaking-smelter-hpal-9-desember-2026-1796795087625_169.png",
+            "domain": "cnnindonesia.com",
+            "language": "Indonesian",
+            "sourcecountry": "Indonesia"
+          },
+          {
+            "url": "https://www.vetogate.com/5784784",
+            "url_mobile": "",
+            "title": "\u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u064a\u0648\u0627\u0635\u0644 \u0627\u0644\u0635\u0639\u0648\u062f \u0639\u0627\u0644\u0645\u064a\u0627 \u060c \u0627\u0644\u0623\u062e\u0636\u0631 \u064a\u0633\u062c\u0644 \u0642\u0641\u0632\u0629 \u062c\u062f\u064a\u062f\u0629 \u0648\u064a\u062a\u0631\u0642\u0628 \u0627\u0644\u0623\u0633\u0648\u0627\u0642",
+            "seendate": "20261205T123000Z",
             "socialimage": "",
-            "domain": "dailyforex.com",
-            "language": "English",
-            "sourcecountry": "United Kingdom"
+            "domain": "vetogate.com",
+            "language": "Arabic",
+            "sourcecountry": "Egypt"
           },
           {
-            "url": "https://www.thestar.com.my/business/business-news/2026/11/30/ringgit-opens-higher-vs-major-currencies-flat-against-us",
+            "url": "https://www.prnewswire.com/news-releases/resonance-consultancy-acquiert-lactivite-mondiale-de-conseil-en-tourisme-et-en-destinations-de-jll-devenant-ainsi-le-premier-cabinet-conseil-en-destinations-en-amerique-du-nord-302961527.html",
             "url_mobile": "",
-            "title": "Ringgit opens higher vs major currencies , flat against US$",
-            "seendate": "20261130T014500Z",
-            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/11/30/4237875.jpeg",
-            "domain": "thestar.com.my",
-            "language": "English",
-            "sourcecountry": "Malaysia"
+            "title": "Resonance Consultancy acquiert lactivit\u00e9 mondiale de conseil en tourisme et en destinations de JLL , devenant ainsi le premier cabinet - conseil en destinations en Am\u00e9rique du Nord",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://mmx.prnewswire.com/media/MS1750563/Resonance-Consultancy-Ltd-Resonance-Consultancy-acquiert-l-acti.jpg?id=OA3119577&p=facebook",
+            "domain": "prnewswire.com",
+            "language": "French",
+            "sourcecountry": "United States"
           },
           {
-            "url": "https://www.moneycontrol.com/news/opinion/us-jobs-data-opec-and-boj-outlook-to-take-centre-stage-next-week-ahead-of-fed-meeting-14091240.html",
-            "url_mobile": "https://www.moneycontrol.com/news/opinion/us-jobs-data-opec-and-boj-outlook-to-take-centre-stage-next-week-ahead-of-fed-meeting-14091240.html/amp",
-            "title": "US jobs data , OPEC+ and BoJ outlook to take centre stage next week ahead of Fed meeting",
-            "seendate": "20261129T134500Z",
-            "socialimage": "https://images.moneycontrol.com/static-mcnews/2024/09/20240906033445_stock-market-pexels-.jpg",
-            "domain": "moneycontrol.com",
-            "language": "English",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.penzcentrum.hu/gazdasag/20261129/nem-vart-lepesre-keszul-az-egyesult-allamok-a-forint-is-megerezheti-a-hatasat-mi-lesz-az-arfolyammal-1209901",
-            "url_mobile": "https://www.penzcentrum.hu/gazdasag/20261129/nem-vart-lepesre-keszul-az-egyesult-allamok-a-forint-is-megerezheti-a-hatasat-mi-lesz-az-arfolyammal-1209901/amp",
-            "title": "Nem v\u00e1rt l\u00e9p\u00e9sre k\u00e9sz\u00fcl az Egyes\u00fclt \u00c1llamok : a forint is meg\u00e9rezheti a hat\u00e1s\u00e1t , mi lesz az \u00e1rfolyammal ? ",
-            "seendate": "20261129T164500Z",
-            "socialimage": "https://cdn.penzcentrum.hu/images/articles/lead/2026/10/1793024488-HMDE7E6Ad_lg.jpg",
-            "domain": "penzcentrum.hu",
-            "language": "Hungarian",
-            "sourcecountry": "Hungary"
-          },
-          {
-            "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-bounces-ahead-of-1600-in-early-trade",
-            "url_mobile": "",
-            "title": "FBM KLCI bounces ahead of 1 , 600 in early trade",
-            "seendate": "20261130T023000Z",
-            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/11/30/4237883.jpeg",
-            "domain": "thestar.com.my",
-            "language": "English",
-            "sourcecountry": "Malaysia"
+            "url": "https://www.haberler.com/haber/fed-faiz-karari-ne-zaman-saat-kacta-aciklanacak-20506536-haberi/",
+            "url_mobile": "https://www.haberler.com/amp/fed-faiz-karari-ne-zaman-saat-kacta-aciklanacak-20506536-haberi/",
+            "title": "Fed faiz karar\u0131 ne zaman , saat ka\u00e7ta a\u00e7\u0131klanacak ? Fed faiz beklentisi ne y\u00f6nde ? ",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://foto.haberler.com/haber/2026/12/09/fed-faiz-karari-ne-zaman-saat-kacta-aciklanacak_2572583e60_amp.jpg",
+            "domain": "haberler.com",
+            "language": "Turkish",
+            "sourcecountry": "Turkey"
           }
         ]
       }
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:federalreserve.gov": {
-      "fetched_at_utc": "2026-12-09T02:03:54.909143+00:00",
+      "fetched_at_utc": "2026-12-10T06:26:15.057112+00:00",
       "payload": {}
     },
     "96h|\"Japanese yen\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-09T02:04:36.264234+00:00",
+      "fetched_at_utc": "2026-12-10T06:26:32.024270+00:00",
       "payload": {
         "articles": [
+          {
+            "url": "https://en.dailypakistan.com.pk/09-Dec-2026/today-currency-exchange-rates-in-pakistan-us-dollar-euro-pound-dirham-and-riyal-december-9-2026",
+            "url_mobile": "",
+            "title": "Today Currency Exchange Rates in Pakistan \u2013 US Dollar , Euro , Pound , Dirham and Riyal",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/09/currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-21-september-2024-news-251016.jpg",
+            "domain": "en.dailypakistan.com.pk",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
           {
             "url": "https://bankwars.gr/wall-street-anodiki-antidrasi-me-odigo-tin-technologia-ola-ta-vlemmata-sti-fed/",
             "url_mobile": "",
@@ -257,7 +267,7 @@
       }
     },
     "96h|\"Bank of Japan\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-09T02:05:54.601433+00:00",
+      "fetched_at_utc": "2026-12-10T06:26:56.502597+00:00",
       "payload": {
         "articles": [
           {
@@ -269,16 +279,6 @@
             "domain": "inews24.com",
             "language": "Korean",
             "sourcecountry": ""
-          },
-          {
-            "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
-            "url_mobile": "",
-            "title": "India hikes rates sharply as inflation risks mount",
-            "seendate": "20261205T213000Z",
-            "socialimage": "",
-            "domain": "thedailystar.net",
-            "language": "English",
-            "sourcecountry": "Bangladesh"
           },
           {
             "url": "https://internationalbanker.com/finance/the-economic-cost-of-bringing-inflation-back-to-target/",
@@ -294,18 +294,18 @@
       }
     },
     "7d|(\"euro area inflation\" OR \"euro area growth\" OR \"eurozone GDP\")": {
-      "fetched_at_utc": "2026-11-24T03:06:45.090317+00:00",
+      "fetched_at_utc": "2026-12-10T06:29:37.884937+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://dariknews.bg/novini/bylgariia/triabva-da-sme-gotovi-za-dopylnitelno-zatiagane-shefyt-na-bnb-s-preduprezhdenie-za-inflaciiata-i-lihvite-2472656",
+            "url": "https://internationalbanker.com/finance/the-economic-cost-of-bringing-inflation-back-to-target/",
             "url_mobile": "",
-            "title": " \u201e \u0422\u0440\u044f\u0431\u0432\u0430 \u0434\u0430 \u0441\u043c\u0435 \u0433\u043e\u0442\u043e\u0432\u0438 \u0437\u0430 \u0434\u043e\u043f\u044a\u043b\u043d\u0438\u0442\u0435\u043b\u043d\u043e \u0437\u0430\u0442\u044f\u0433\u0430\u043d\u0435 : \u0428\u0435\u0444\u044a\u0442 \u043d\u0430 \u0411\u041d\u0411 \u0441 \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u0435 \u0437\u0430 \u0438\u043d\u0444\u043b\u0430\u0446\u0438\u044f\u0442\u0430 \u0438 \u043b\u0438\u0445\u0432\u0438\u0442\u0435",
-            "seendate": "20261121T163000Z",
-            "socialimage": "https://mm.netinfo.bg/branding/dbrand.php?p=aDE1UTNyWEtkWWZ3YWRpN09YV25aSGpWOWJTOE5raDFCbXpTWklVM0kyMWdtSEZpMG1zcEZiajdKeUtHa0NUY0lzRXcycFBkVmluWlpiNGxMRjhId0xXbUtsSDhvYlJHMnVNeWhWZzg4clFsNGN0VE5sZVpWN3lKdnE1V1RzUXhnOERBMkc3c1VHRW1kK0lIV1Ezbk14YWlzTXBzMFI2amJFZWIrcWoyWmIzZWFFbUtlajhzSjBUS3FpbGdsYWFSTXNGQ0h2dDRVS1plbTMySVdzZjlzZz09",
-            "domain": "dariknews.bg",
-            "language": "Bulgarian",
-            "sourcecountry": "Bulgaria"
+            "title": "The Economic Cost of Bringing Inflation Back to Target",
+            "seendate": "20261207T114500Z",
+            "socialimage": "https://internationalbanker.com/wp-content/uploads/2026/12/Furnace-e1796642705508.jpg",
+            "domain": "internationalbanker.com",
+            "language": "English",
+            "sourcecountry": "China"
           }
         ]
       }
@@ -328,7 +328,7 @@
       }
     },
     "7d|(\"UK inflation\" OR \"UK wages\" OR \"UK GDP\")": {
-      "fetched_at_utc": "2026-12-09T02:12:18.114559+00:00",
+      "fetched_at_utc": "2026-12-10T06:33:29.833287+00:00",
       "payload": {}
     },
     "96h|\"Australian dollar\" (forex OR currency OR \"exchange rate\")": {
@@ -349,19 +349,9 @@
       }
     },
     "7d|(\"Australia inflation\" OR \"Australia jobs\" OR \"Australia GDP\")": {
-      "fetched_at_utc": "2026-12-09T02:15:39.185751+00:00",
+      "fetched_at_utc": "2026-12-10T06:36:12.519723+00:00",
       "payload": {
         "articles": [
-          {
-            "url": "https://www.di.se/nyheter/australiens-bnp-stiger-mindre-an-vantat/",
-            "url_mobile": "",
-            "title": "Australiens BNP stiger mindre \u00e4n v\u00e4ntat",
-            "seendate": "20261202T053000Z",
-            "socialimage": "",
-            "domain": "di.se",
-            "language": "Swedish",
-            "sourcecountry": "Sweden"
-          },
           {
             "url": "http://www.sydneysun.com/news/279482267/australia-is-still-giving-miners-5-billion-a-year-in-diesel-rebates-it-doesnt-add-up",
             "url_mobile": "",
@@ -555,35 +545,12 @@
       }
     },
     "96h|\"Swiss National Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-09T02:20:23.108129+00:00",
+      "fetched_at_utc": "2026-12-10T06:42:09.308652+00:00",
       "payload": {}
     },
     "7d|(\"Switzerland inflation\" OR \"Swiss growth\" OR \"Switzerland GDP\")": {
-      "fetched_at_utc": "2026-12-04T23:42:37.491645+00:00",
-      "payload": {
-        "articles": [
-          {
-            "url": "https://investinglive.com/news/swiss-economy-comes-back-down-to-earth-in-q3-as-gdp-misses-estimates/",
-            "url_mobile": "",
-            "title": "Swiss economy comes back down to earth in Q3 as GDP misses estimates",
-            "seendate": "20261130T113000Z",
-            "socialimage": "https://investinglive.com/cms/media/Processed/Categories/featured/Switzerland%20Flag%20Data-featured-1796025606.jpg?&format=webp",
-            "domain": "investinglive.com",
-            "language": "English",
-            "sourcecountry": ""
-          },
-          {
-            "url": "https://es.dailyforex.com/forex-technical-analysis/2026/11/30-a-4-diciembre-pares-en-foco-semanal-dolar-mantiene-fortaleza/252283",
-            "url_mobile": "",
-            "title": "Pares en Foco : D\u00f3lar Resiste y Wall Street Recupera Terreno",
-            "seendate": "20261129T121500Z",
-            "socialimage": "",
-            "domain": "es.dailyforex.com",
-            "language": "Spanish",
-            "sourcecountry": "United Kingdom"
-          }
-        ]
-      }
+      "fetched_at_utc": "2026-12-10T06:42:23.607212+00:00",
+      "payload": {}
     },
     "96h|\"Bank of England\" (rates OR inflation OR policy OR economy)": {
       "fetched_at_utc": "2026-12-04T23:35:13.707375+00:00",
@@ -713,7 +680,7 @@
       }
     },
     "96h|\"Reserve Bank of Australia\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-09T02:14:38.775553+00:00",
+      "fetched_at_utc": "2026-12-10T06:35:55.363940+00:00",
       "payload": {
         "articles": [
           {
@@ -735,12 +702,22 @@
             "domain": "bordermail.com.au",
             "language": "English",
             "sourcecountry": "Australia"
+          },
+          {
+            "url": "https://www.energymatters.com.au/renewable-news/data-centre-waste-heat-australia-homes/",
+            "url_mobile": "",
+            "title": "Data Centre Waste Heat in Australian Homes : Could It Work ? ",
+            "seendate": "20261209T234500Z",
+            "socialimage": "https://www.energymatters.com.au/wp-content/uploads/2026/12/data-centre-waste-heat-australia-homes.webp",
+            "domain": "energymatters.com.au",
+            "language": "English",
+            "sourcecountry": "Australia"
           }
         ]
       }
     },
     "7d|(\"Malaysia inflation\" OR \"Malaysia growth\" OR \"Malaysia GDP\")": {
-      "fetched_at_utc": "2026-12-09T02:18:07.085081+00:00",
+      "fetched_at_utc": "2026-12-10T06:39:21.960948+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:bankofengland.co.uk": {
@@ -875,7 +852,7 @@
       }
     },
     "96h|\"European Central Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-09T02:08:06.918180+00:00",
+      "fetched_at_utc": "2026-12-10T06:29:22.551007+00:00",
       "payload": {
         "articles": [
           {
@@ -887,6 +864,26 @@
             "domain": "internationalbanker.com",
             "language": "English",
             "sourcecountry": "China"
+          },
+          {
+            "url": "https://www.riotimesonline.com/global-economy-briefing-december-9-2026/",
+            "url_mobile": "",
+            "title": "Fed Rate Rise Looms as Wall Street Rallies | Global Economy , Dec 9",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://www.riotimesonline.com/wp-content/uploads/2026/12/gc_207414144.jpg",
+            "domain": "riotimesonline.com",
+            "language": "English",
+            "sourcecountry": "Brazil"
+          },
+          {
+            "url": "http://www.schwaebische-post.de/welt/wirtschaft/fed-hebt-leitzins-im-kampf-gegen-inflation-abermals-an-zr-94631573.html",
+            "url_mobile": "",
+            "title": "Fed hebt Leitzins im Kampf gegen Inflation abermals an",
+            "seendate": "20261209T234500Z",
+            "socialimage": "",
+            "domain": "schwaebische-post.de",
+            "language": "German",
+            "sourcecountry": "Germany"
           },
           {
             "url": "https://www.netzwelt.de/news/261881-trade-republic-startet-kostenloses-gemeinschaftskonto-25-prozent-zinsen-2-karten-wen-lohnt.html",
@@ -916,27 +913,17 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:snb.ch": {
-      "fetched_at_utc": "2026-12-08T05:40:04.855434+00:00",
+      "fetched_at_utc": "2026-12-10T06:42:40.776598+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:financialmarkets.bnm.gov.my": {
-      "fetched_at_utc": "2026-12-08T05:36:49.304706+00:00",
+      "fetched_at_utc": "2026-12-10T06:40:36.112893+00:00",
       "payload": {}
     },
     "7d|(\"Japan inflation\" OR \"Japan wages\" OR \"Japan GDP\")": {
-      "fetched_at_utc": "2026-12-08T05:23:45.099784+00:00",
+      "fetched_at_utc": "2026-12-10T06:27:36.800303+00:00",
       "payload": {
         "articles": [
-          {
-            "url": "https://www.thehindubusinessline.com/opinion/japans-inflation-mindset/article71770145.ece",
-            "url_mobile": "https://www.thehindubusinessline.com/opinion/japans-inflation-mindset/article71770145.ece/amp/",
-            "title": "Japan inflation mindset - The HinduBusinessLine",
-            "seendate": "20261203T023000Z",
-            "socialimage": "https://bl-i.thgim.com/public/incoming/5won0h/article71770144.ece/alternates/LANDSCAPE_1200/2026-10-23T082126Z_1857736131_RC2U8OA3BL3E_RTRMADP_3_JAPAN-ECONOMY-INFLATION.JPG",
-            "domain": "thehindubusinessline.com",
-            "language": "English",
-            "sourcecountry": "India"
-          },
           {
             "url": "https://www.segye.com:443/newsView/20261130503756",
             "url_mobile": "https://m.segye.com/ampView/20261130503756",

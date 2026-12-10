@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-09T02:22:34.316950+00:00",
+  "generated_at_utc": "2026-12-10T06:42:42.390336+00:00",
   "model_version": "2.2-phase2c-baseline",
   "app_release": "3.3-phase3a3-direction-semantics",
   "neutral_band_pct": 0.1,
-  "baseline_observations": 101,
+  "baseline_observations": 102,
   "horizons_trading_days": [
     1,
     5,
@@ -13,12 +13,12 @@
   "definition": "Positive action benefit means the practical model action beat the opposite action in SGD cost terms. Buy/accumulate signals benefit when the foreign currency later costs more SGD; wait/avoid signals benefit when it later costs less SGD. Outcomes within the neutral band are treated as neutral.",
   "overall": {
     "1": {
-      "matured_signals": 686,
-      "helpful": 250,
-      "neutral": 252,
-      "unhelpful": 184,
-      "helpful_rate_pct": 57.6,
-      "average_action_benefit_pct": 0.026,
+      "matured_signals": 693,
+      "helpful": 252,
+      "neutral": 254,
+      "unhelpful": 187,
+      "helpful_rate_pct": 57.4,
+      "average_action_benefit_pct": 0.025,
       "median_action_benefit_pct": 0.032
     },
     "5": {
@@ -31,34 +31,34 @@
       "median_action_benefit_pct": 0.093
     },
     "10": {
-      "matured_signals": 630,
-      "helpful": 324,
-      "neutral": 63,
-      "unhelpful": 243,
-      "helpful_rate_pct": 57.1,
-      "average_action_benefit_pct": 0.332,
-      "median_action_benefit_pct": 0.149
+      "matured_signals": 637,
+      "helpful": 328,
+      "neutral": 65,
+      "unhelpful": 244,
+      "helpful_rate_pct": 57.3,
+      "average_action_benefit_pct": 0.335,
+      "median_action_benefit_pct": 0.15
     },
     "20": {
-      "matured_signals": 560,
-      "helpful": 349,
+      "matured_signals": 567,
+      "helpful": 355,
       "neutral": 37,
-      "unhelpful": 174,
-      "helpful_rate_pct": 66.7,
-      "average_action_benefit_pct": 0.581,
-      "median_action_benefit_pct": 0.484
+      "unhelpful": 175,
+      "helpful_rate_pct": 67.0,
+      "average_action_benefit_pct": 0.589,
+      "median_action_benefit_pct": 0.487
     }
   },
   "by_currency": {
     "USD": {
       "1": {
-        "matured_signals": 100,
+        "matured_signals": 101,
         "helpful": 24,
-        "neutral": 50,
+        "neutral": 51,
         "unhelpful": 26,
         "helpful_rate_pct": 48.0,
-        "average_action_benefit_pct": -0.004,
-        "median_action_benefit_pct": -0.009
+        "average_action_benefit_pct": -0.003,
+        "median_action_benefit_pct": -0.007
       },
       "5": {
         "matured_signals": 97,
@@ -70,33 +70,33 @@
         "median_action_benefit_pct": 0.005
       },
       "10": {
-        "matured_signals": 92,
+        "matured_signals": 93,
         "helpful": 36,
-        "neutral": 13,
+        "neutral": 14,
         "unhelpful": 43,
         "helpful_rate_pct": 45.6,
-        "average_action_benefit_pct": 0.051,
-        "median_action_benefit_pct": -0.03
+        "average_action_benefit_pct": 0.05,
+        "median_action_benefit_pct": -0.033
       },
       "20": {
-        "matured_signals": 82,
+        "matured_signals": 83,
         "helpful": 41,
         "neutral": 5,
-        "unhelpful": 36,
-        "helpful_rate_pct": 53.2,
-        "average_action_benefit_pct": 0.126,
-        "median_action_benefit_pct": 0.098
+        "unhelpful": 37,
+        "helpful_rate_pct": 52.6,
+        "average_action_benefit_pct": 0.115,
+        "median_action_benefit_pct": 0.089
       }
     },
     "JPY": {
       "1": {
-        "matured_signals": 100,
+        "matured_signals": 101,
         "helpful": 44,
         "neutral": 31,
-        "unhelpful": 25,
-        "helpful_rate_pct": 63.8,
-        "average_action_benefit_pct": 0.065,
-        "median_action_benefit_pct": 0.069
+        "unhelpful": 26,
+        "helpful_rate_pct": 62.9,
+        "average_action_benefit_pct": 0.061,
+        "median_action_benefit_pct": 0.068
       },
       "5": {
         "matured_signals": 97,
@@ -108,33 +108,33 @@
         "median_action_benefit_pct": 0.28
       },
       "10": {
-        "matured_signals": 92,
-        "helpful": 64,
+        "matured_signals": 93,
+        "helpful": 65,
         "neutral": 6,
         "unhelpful": 22,
-        "helpful_rate_pct": 74.4,
-        "average_action_benefit_pct": 0.821,
-        "median_action_benefit_pct": 0.704
+        "helpful_rate_pct": 74.7,
+        "average_action_benefit_pct": 0.825,
+        "median_action_benefit_pct": 0.709
       },
       "20": {
-        "matured_signals": 82,
-        "helpful": 57,
+        "matured_signals": 83,
+        "helpful": 58,
         "neutral": 11,
         "unhelpful": 14,
-        "helpful_rate_pct": 80.3,
-        "average_action_benefit_pct": 0.566,
-        "median_action_benefit_pct": 0.516
+        "helpful_rate_pct": 80.6,
+        "average_action_benefit_pct": 0.565,
+        "median_action_benefit_pct": 0.495
       }
     },
     "EUR": {
       "1": {
-        "matured_signals": 100,
-        "helpful": 41,
+        "matured_signals": 101,
+        "helpful": 42,
         "neutral": 37,
         "unhelpful": 22,
-        "helpful_rate_pct": 65.1,
-        "average_action_benefit_pct": 0.044,
-        "median_action_benefit_pct": 0.051
+        "helpful_rate_pct": 65.6,
+        "average_action_benefit_pct": 0.046,
+        "median_action_benefit_pct": 0.054
       },
       "5": {
         "matured_signals": 97,
@@ -146,33 +146,33 @@
         "median_action_benefit_pct": 0.243
       },
       "10": {
-        "matured_signals": 92,
+        "matured_signals": 93,
         "helpful": 52,
         "neutral": 10,
-        "unhelpful": 30,
-        "helpful_rate_pct": 63.4,
-        "average_action_benefit_pct": 0.366,
-        "median_action_benefit_pct": 0.334
+        "unhelpful": 31,
+        "helpful_rate_pct": 62.7,
+        "average_action_benefit_pct": 0.357,
+        "median_action_benefit_pct": 0.322
       },
       "20": {
-        "matured_signals": 82,
-        "helpful": 62,
+        "matured_signals": 83,
+        "helpful": 63,
         "neutral": 4,
         "unhelpful": 16,
-        "helpful_rate_pct": 79.5,
-        "average_action_benefit_pct": 0.943,
-        "median_action_benefit_pct": 1.116
+        "helpful_rate_pct": 79.7,
+        "average_action_benefit_pct": 0.949,
+        "median_action_benefit_pct": 1.128
       }
     },
     "GBP": {
       "1": {
-        "matured_signals": 100,
+        "matured_signals": 101,
         "helpful": 34,
         "neutral": 39,
-        "unhelpful": 27,
-        "helpful_rate_pct": 55.7,
-        "average_action_benefit_pct": 0.02,
-        "median_action_benefit_pct": 0.022
+        "unhelpful": 28,
+        "helpful_rate_pct": 54.8,
+        "average_action_benefit_pct": 0.016,
+        "median_action_benefit_pct": 0.021
       },
       "5": {
         "matured_signals": 97,
@@ -184,33 +184,33 @@
         "median_action_benefit_pct": 0.087
       },
       "10": {
-        "matured_signals": 92,
+        "matured_signals": 93,
         "helpful": 48,
-        "neutral": 6,
+        "neutral": 7,
         "unhelpful": 38,
         "helpful_rate_pct": 55.8,
-        "average_action_benefit_pct": 0.215,
-        "median_action_benefit_pct": 0.195
+        "average_action_benefit_pct": 0.213,
+        "median_action_benefit_pct": 0.194
       },
       "20": {
-        "matured_signals": 82,
-        "helpful": 53,
+        "matured_signals": 83,
+        "helpful": 54,
         "neutral": 3,
         "unhelpful": 26,
-        "helpful_rate_pct": 67.1,
-        "average_action_benefit_pct": 0.472,
-        "median_action_benefit_pct": 0.736
+        "helpful_rate_pct": 67.5,
+        "average_action_benefit_pct": 0.481,
+        "median_action_benefit_pct": 0.747
       }
     },
     "AUD": {
       "1": {
-        "matured_signals": 100,
-        "helpful": 38,
+        "matured_signals": 101,
+        "helpful": 39,
         "neutral": 24,
         "unhelpful": 38,
-        "helpful_rate_pct": 50.0,
-        "average_action_benefit_pct": 0.004,
-        "median_action_benefit_pct": -0.004
+        "helpful_rate_pct": 50.6,
+        "average_action_benefit_pct": 0.006,
+        "median_action_benefit_pct": 0.0
       },
       "5": {
         "matured_signals": 97,
@@ -222,32 +222,32 @@
         "median_action_benefit_pct": -0.002
       },
       "10": {
-        "matured_signals": 92,
-        "helpful": 43,
+        "matured_signals": 93,
+        "helpful": 44,
         "neutral": 7,
         "unhelpful": 42,
-        "helpful_rate_pct": 50.6,
-        "average_action_benefit_pct": 0.383,
-        "median_action_benefit_pct": -0.016
+        "helpful_rate_pct": 51.2,
+        "average_action_benefit_pct": 0.382,
+        "median_action_benefit_pct": 0.016
       },
       "20": {
-        "matured_signals": 82,
-        "helpful": 47,
+        "matured_signals": 83,
+        "helpful": 48,
         "neutral": 3,
         "unhelpful": 32,
-        "helpful_rate_pct": 59.5,
-        "average_action_benefit_pct": 1.086,
-        "median_action_benefit_pct": 0.986
+        "helpful_rate_pct": 60.0,
+        "average_action_benefit_pct": 1.111,
+        "median_action_benefit_pct": 0.999
       }
     },
     "MYR": {
       "1": {
-        "matured_signals": 100,
+        "matured_signals": 101,
         "helpful": 27,
         "neutral": 53,
-        "unhelpful": 20,
-        "helpful_rate_pct": 57.4,
-        "average_action_benefit_pct": 0.003,
+        "unhelpful": 21,
+        "helpful_rate_pct": 56.2,
+        "average_action_benefit_pct": 0.002,
         "median_action_benefit_pct": -0.001
       },
       "5": {
@@ -260,33 +260,33 @@
         "median_action_benefit_pct": 0.012
       },
       "10": {
-        "matured_signals": 92,
-        "helpful": 40,
+        "matured_signals": 93,
+        "helpful": 41,
         "neutral": 15,
         "unhelpful": 37,
-        "helpful_rate_pct": 51.9,
-        "average_action_benefit_pct": 0.128,
+        "helpful_rate_pct": 52.6,
+        "average_action_benefit_pct": 0.129,
         "median_action_benefit_pct": -0.009
       },
       "20": {
-        "matured_signals": 82,
-        "helpful": 40,
+        "matured_signals": 83,
+        "helpful": 41,
         "neutral": 9,
         "unhelpful": 33,
-        "helpful_rate_pct": 54.8,
-        "average_action_benefit_pct": 0.109,
-        "median_action_benefit_pct": 0.042
+        "helpful_rate_pct": 55.4,
+        "average_action_benefit_pct": 0.116,
+        "median_action_benefit_pct": 0.045
       }
     },
     "CHF": {
       "1": {
-        "matured_signals": 86,
+        "matured_signals": 87,
         "helpful": 42,
-        "neutral": 18,
+        "neutral": 19,
         "unhelpful": 26,
         "helpful_rate_pct": 61.8,
         "average_action_benefit_pct": 0.05,
-        "median_action_benefit_pct": 0.089
+        "median_action_benefit_pct": 0.081
       },
       "5": {
         "matured_signals": 83,
@@ -298,22 +298,22 @@
         "median_action_benefit_pct": 0.292
       },
       "10": {
-        "matured_signals": 78,
-        "helpful": 41,
+        "matured_signals": 79,
+        "helpful": 42,
         "neutral": 6,
         "unhelpful": 31,
-        "helpful_rate_pct": 56.9,
-        "average_action_benefit_pct": 0.369,
-        "median_action_benefit_pct": 0.172
+        "helpful_rate_pct": 57.5,
+        "average_action_benefit_pct": 0.4,
+        "median_action_benefit_pct": 0.22
       },
       "20": {
-        "matured_signals": 68,
-        "helpful": 49,
+        "matured_signals": 69,
+        "helpful": 50,
         "neutral": 2,
         "unhelpful": 17,
-        "helpful_rate_pct": 74.2,
-        "average_action_benefit_pct": 0.807,
-        "median_action_benefit_pct": 1.024
+        "helpful_rate_pct": 74.6,
+        "average_action_benefit_pct": 0.827,
+        "median_action_benefit_pct": 1.041
       }
     }
   },
@@ -38451,6 +38451,23 @@
     },
     {
       "signal_date": "2026-11-11",
+      "future_date": "2026-12-09",
+      "currency": "USD",
+      "horizon_trading_days": 20,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 1.282556,
+      "future_rate_sgd": 1.292647,
+      "rate_change_pct": 0.787,
+      "action_benefit_pct": -0.787,
+      "outcome": "unhelpful",
+      "opportunity_score": 2.74,
+      "forward_outlook_score": 2.62,
+      "buy_urgency_score": 2.91
+    },
+    {
+      "signal_date": "2026-11-11",
       "future_date": "2026-11-12",
       "currency": "JPY",
       "horizon_trading_days": 1,
@@ -38502,6 +38519,23 @@
     },
     {
       "signal_date": "2026-11-11",
+      "future_date": "2026-12-09",
+      "currency": "JPY",
+      "horizon_trading_days": 20,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 0.805452,
+      "future_rate_sgd": 0.801916,
+      "rate_change_pct": -0.439,
+      "action_benefit_pct": 0.439,
+      "outcome": "helpful",
+      "opportunity_score": 3.48,
+      "forward_outlook_score": 2.7,
+      "buy_urgency_score": 3.12
+    },
+    {
+      "signal_date": "2026-11-11",
       "future_date": "2026-11-12",
       "currency": "EUR",
       "horizon_trading_days": 1,
@@ -38546,6 +38580,23 @@
       "future_rate_sgd": 1.4129,
       "rate_change_pct": -0.995,
       "action_benefit_pct": 0.995,
+      "outcome": "helpful",
+      "opportunity_score": 3.41,
+      "forward_outlook_score": 2.24,
+      "buy_urgency_score": 2.73
+    },
+    {
+      "signal_date": "2026-11-11",
+      "future_date": "2026-12-09",
+      "currency": "EUR",
+      "horizon_trading_days": 20,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 1.4271,
+      "future_rate_sgd": 1.4064,
+      "rate_change_pct": -1.45,
+      "action_benefit_pct": 1.45,
       "outcome": "helpful",
       "opportunity_score": 3.41,
       "forward_outlook_score": 2.24,
@@ -38604,6 +38655,23 @@
     },
     {
       "signal_date": "2026-11-11",
+      "future_date": "2026-12-09",
+      "currency": "GBP",
+      "horizon_trading_days": 20,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 1.70669,
+      "future_rate_sgd": 1.686533,
+      "rate_change_pct": -1.181,
+      "action_benefit_pct": 1.181,
+      "outcome": "helpful",
+      "opportunity_score": 2.78,
+      "forward_outlook_score": 2.19,
+      "buy_urgency_score": 2.36
+    },
+    {
+      "signal_date": "2026-11-11",
       "future_date": "2026-11-12",
       "currency": "AUD",
       "horizon_trading_days": 1,
@@ -38648,6 +38716,23 @@
       "future_rate_sgd": 0.848894,
       "rate_change_pct": -3.505,
       "action_benefit_pct": 3.505,
+      "outcome": "helpful",
+      "opportunity_score": 3.37,
+      "forward_outlook_score": 1.93,
+      "buy_urgency_score": 2.39
+    },
+    {
+      "signal_date": "2026-11-11",
+      "future_date": "2026-12-09",
+      "currency": "AUD",
+      "horizon_trading_days": 20,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 0.879731,
+      "future_rate_sgd": 0.852002,
+      "rate_change_pct": -3.152,
+      "action_benefit_pct": 3.152,
       "outcome": "helpful",
       "opportunity_score": 3.37,
       "forward_outlook_score": 1.93,
@@ -38706,6 +38791,23 @@
     },
     {
       "signal_date": "2026-11-11",
+      "future_date": "2026-12-09",
+      "currency": "MYR",
+      "horizon_trading_days": 20,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 0.314852,
+      "future_rate_sgd": 0.312728,
+      "rate_change_pct": -0.675,
+      "action_benefit_pct": 0.675,
+      "outcome": "helpful",
+      "opportunity_score": 2.5,
+      "forward_outlook_score": 2.59,
+      "buy_urgency_score": 2.3
+    },
+    {
+      "signal_date": "2026-11-11",
       "future_date": "2026-11-12",
       "currency": "CHF",
       "horizon_trading_days": 1,
@@ -38751,6 +38853,23 @@
       "rate_change_pct": 0.629,
       "action_benefit_pct": -0.629,
       "outcome": "unhelpful",
+      "opportunity_score": 2.78,
+      "forward_outlook_score": 2.08,
+      "buy_urgency_score": 2.06
+    },
+    {
+      "signal_date": "2026-11-11",
+      "future_date": "2026-12-09",
+      "currency": "CHF",
+      "horizon_trading_days": 20,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 1.545484,
+      "future_rate_sgd": 1.51177,
+      "rate_change_pct": -2.181,
+      "action_benefit_pct": 2.181,
+      "outcome": "helpful",
       "opportunity_score": 2.78,
       "forward_outlook_score": 2.08,
       "buy_urgency_score": 2.06
@@ -42004,6 +42123,23 @@
     },
     {
       "signal_date": "2026-11-25",
+      "future_date": "2026-12-09",
+      "currency": "USD",
+      "horizon_trading_days": 10,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 1.29209,
+      "future_rate_sgd": 1.292647,
+      "rate_change_pct": 0.043,
+      "action_benefit_pct": -0.043,
+      "outcome": "neutral",
+      "opportunity_score": 2.35,
+      "forward_outlook_score": 2.82,
+      "buy_urgency_score": 2.91
+    },
+    {
+      "signal_date": "2026-11-25",
       "future_date": "2026-11-26",
       "currency": "JPY",
       "horizon_trading_days": 1,
@@ -42031,6 +42167,23 @@
       "future_rate_sgd": 0.802363,
       "rate_change_pct": -1.063,
       "action_benefit_pct": 1.063,
+      "outcome": "helpful",
+      "opportunity_score": 3.14,
+      "forward_outlook_score": 2.98,
+      "buy_urgency_score": 3.25
+    },
+    {
+      "signal_date": "2026-11-25",
+      "future_date": "2026-12-09",
+      "currency": "JPY",
+      "horizon_trading_days": 10,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 0.810986,
+      "future_rate_sgd": 0.801916,
+      "rate_change_pct": -1.118,
+      "action_benefit_pct": 1.118,
       "outcome": "helpful",
       "opportunity_score": 3.14,
       "forward_outlook_score": 2.98,
@@ -42072,6 +42225,23 @@
     },
     {
       "signal_date": "2026-11-25",
+      "future_date": "2026-12-09",
+      "currency": "EUR",
+      "horizon_trading_days": 10,
+      "recommendation": "Accumulate",
+      "action_family": "buy",
+      "suggested_buy_pct": 15,
+      "entry_rate_sgd": 1.4129,
+      "future_rate_sgd": 1.4064,
+      "rate_change_pct": -0.46,
+      "action_benefit_pct": -0.46,
+      "outcome": "unhelpful",
+      "opportunity_score": 3.55,
+      "forward_outlook_score": 2.14,
+      "buy_urgency_score": 2.77
+    },
+    {
+      "signal_date": "2026-11-25",
       "future_date": "2026-11-26",
       "currency": "GBP",
       "horizon_trading_days": 1,
@@ -42106,6 +42276,23 @@
     },
     {
       "signal_date": "2026-11-25",
+      "future_date": "2026-12-09",
+      "currency": "GBP",
+      "horizon_trading_days": 10,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 1.687448,
+      "future_rate_sgd": 1.686533,
+      "rate_change_pct": -0.054,
+      "action_benefit_pct": 0.054,
+      "outcome": "neutral",
+      "opportunity_score": 3.32,
+      "forward_outlook_score": 1.82,
+      "buy_urgency_score": 2.31
+    },
+    {
+      "signal_date": "2026-11-25",
       "future_date": "2026-11-26",
       "currency": "AUD",
       "horizon_trading_days": 1,
@@ -42133,6 +42320,23 @@
       "future_rate_sgd": 0.857744,
       "rate_change_pct": 1.043,
       "action_benefit_pct": 1.043,
+      "outcome": "helpful",
+      "opportunity_score": 3.98,
+      "forward_outlook_score": 1.45,
+      "buy_urgency_score": 2.35
+    },
+    {
+      "signal_date": "2026-11-25",
+      "future_date": "2026-12-09",
+      "currency": "AUD",
+      "horizon_trading_days": 10,
+      "recommendation": "Patient Accumulate",
+      "action_family": "buy",
+      "suggested_buy_pct": 10,
+      "entry_rate_sgd": 0.848894,
+      "future_rate_sgd": 0.852002,
+      "rate_change_pct": 0.366,
+      "action_benefit_pct": 0.366,
       "outcome": "helpful",
       "opportunity_score": 3.98,
       "forward_outlook_score": 1.45,
@@ -42174,6 +42378,23 @@
     },
     {
       "signal_date": "2026-11-25",
+      "future_date": "2026-12-09",
+      "currency": "MYR",
+      "horizon_trading_days": 10,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 0.31365,
+      "future_rate_sgd": 0.312728,
+      "rate_change_pct": -0.294,
+      "action_benefit_pct": 0.294,
+      "outcome": "helpful",
+      "opportunity_score": 2.68,
+      "forward_outlook_score": 2.42,
+      "buy_urgency_score": 2.23
+    },
+    {
+      "signal_date": "2026-11-25",
       "future_date": "2026-11-26",
       "currency": "CHF",
       "horizon_trading_days": 1,
@@ -42201,6 +42422,23 @@
       "future_rate_sgd": 1.523908,
       "rate_change_pct": -2.012,
       "action_benefit_pct": 2.012,
+      "outcome": "helpful",
+      "opportunity_score": 2.39,
+      "forward_outlook_score": 2.62,
+      "buy_urgency_score": 2.31
+    },
+    {
+      "signal_date": "2026-11-25",
+      "future_date": "2026-12-09",
+      "currency": "CHF",
+      "horizon_trading_days": 10,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 1.555201,
+      "future_rate_sgd": 1.51177,
+      "rate_change_pct": -2.793,
+      "action_benefit_pct": 2.793,
       "outcome": "helpful",
       "opportunity_score": 2.39,
       "forward_outlook_score": 2.62,
@@ -43514,6 +43752,125 @@
       "opportunity_score": 3.29,
       "forward_outlook_score": 1.55,
       "buy_urgency_score": 1.92
+    },
+    {
+      "signal_date": "2026-12-08",
+      "future_date": "2026-12-09",
+      "currency": "USD",
+      "horizon_trading_days": 1,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 1.29338,
+      "future_rate_sgd": 1.292647,
+      "rate_change_pct": -0.057,
+      "action_benefit_pct": 0.057,
+      "outcome": "neutral",
+      "opportunity_score": 2.35,
+      "forward_outlook_score": 2.81,
+      "buy_urgency_score": 2.89
+    },
+    {
+      "signal_date": "2026-12-08",
+      "future_date": "2026-12-09",
+      "currency": "JPY",
+      "horizon_trading_days": 1,
+      "recommendation": "Accumulate",
+      "action_family": "buy",
+      "suggested_buy_pct": 15,
+      "entry_rate_sgd": 0.80505,
+      "future_rate_sgd": 0.801916,
+      "rate_change_pct": -0.389,
+      "action_benefit_pct": -0.389,
+      "outcome": "unhelpful",
+      "opportunity_score": 3.51,
+      "forward_outlook_score": 2.53,
+      "buy_urgency_score": 3.1
+    },
+    {
+      "signal_date": "2026-12-08",
+      "future_date": "2026-12-09",
+      "currency": "EUR",
+      "horizon_trading_days": 1,
+      "recommendation": "Accumulate",
+      "action_family": "buy",
+      "suggested_buy_pct": 15,
+      "entry_rate_sgd": 1.4028,
+      "future_rate_sgd": 1.4064,
+      "rate_change_pct": 0.257,
+      "action_benefit_pct": 0.257,
+      "outcome": "helpful",
+      "opportunity_score": 3.65,
+      "forward_outlook_score": 2.03,
+      "buy_urgency_score": 2.78
+    },
+    {
+      "signal_date": "2026-12-08",
+      "future_date": "2026-12-09",
+      "currency": "GBP",
+      "horizon_trading_days": 1,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 1.680201,
+      "future_rate_sgd": 1.686533,
+      "rate_change_pct": 0.377,
+      "action_benefit_pct": -0.377,
+      "outcome": "unhelpful",
+      "opportunity_score": 3.42,
+      "forward_outlook_score": 1.96,
+      "buy_urgency_score": 2.47
+    },
+    {
+      "signal_date": "2026-12-08",
+      "future_date": "2026-12-09",
+      "currency": "AUD",
+      "horizon_trading_days": 1,
+      "recommendation": "Patient Accumulate",
+      "action_family": "buy",
+      "suggested_buy_pct": 10,
+      "entry_rate_sgd": 0.850801,
+      "future_rate_sgd": 0.852002,
+      "rate_change_pct": 0.141,
+      "action_benefit_pct": 0.141,
+      "outcome": "helpful",
+      "opportunity_score": 3.81,
+      "forward_outlook_score": 1.71,
+      "buy_urgency_score": 2.42
+    },
+    {
+      "signal_date": "2026-12-08",
+      "future_date": "2026-12-09",
+      "currency": "MYR",
+      "horizon_trading_days": 1,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 0.312219,
+      "future_rate_sgd": 0.312728,
+      "rate_change_pct": 0.163,
+      "action_benefit_pct": -0.163,
+      "outcome": "unhelpful",
+      "opportunity_score": 2.9,
+      "forward_outlook_score": 2.27,
+      "buy_urgency_score": 2.2
+    },
+    {
+      "signal_date": "2026-12-08",
+      "future_date": "2026-12-09",
+      "currency": "CHF",
+      "horizon_trading_days": 1,
+      "recommendation": "Wait",
+      "action_family": "wait",
+      "suggested_buy_pct": 0,
+      "entry_rate_sgd": 1.511964,
+      "future_rate_sgd": 1.51177,
+      "rate_change_pct": -0.013,
+      "action_benefit_pct": 0.013,
+      "outcome": "neutral",
+      "opportunity_score": 3.39,
+      "forward_outlook_score": 1.47,
+      "buy_urgency_score": 1.93
     }
   ]
 }

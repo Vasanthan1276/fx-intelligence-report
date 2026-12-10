@@ -21093,6 +21093,219 @@
         "MYR": "Above Historical Fair Value",
         "USD": "Attractive Historical Value"
       }
+    },
+    {
+      "date": "2026-12-09",
+      "observed_at_utc": "2026-12-10T06:42:40.906904+00:00",
+      "model_version": "2.2-phase2c-baseline",
+      "app_release": "3.3-phase3a3-direction-semantics",
+      "scores": {
+        "AUD": 3.76,
+        "JPY": 3.65,
+        "EUR": 3.54,
+        "CHF": 3.37,
+        "GBP": 3.29,
+        "MYR": 2.83,
+        "USD": 2.4
+      },
+      "opportunity_scores": {
+        "AUD": 3.76,
+        "JPY": 3.65,
+        "EUR": 3.54,
+        "CHF": 3.37,
+        "GBP": 3.29,
+        "MYR": 2.83,
+        "USD": 2.4
+      },
+      "buy_urgency_scores": {
+        "AUD": 2.45,
+        "JPY": 3.09,
+        "EUR": 2.85,
+        "CHF": 1.98,
+        "GBP": 2.53,
+        "MYR": 2.28,
+        "USD": 2.86
+      },
+      "forward_policy_scores": {
+        "AUD": 2.91,
+        "JPY": 3.28,
+        "EUR": 2.93,
+        "CHF": 2.22,
+        "GBP": 2.47,
+        "MYR": 2.36,
+        "USD": 2.46
+      },
+      "forward_fx_momentum_scores": {
+        "AUD": 0.84,
+        "JPY": 1.81,
+        "EUR": 1.56,
+        "CHF": 1.02,
+        "GBP": 1.87,
+        "MYR": 2.48,
+        "USD": 2.96
+      },
+      "forward_outlook_scores": {
+        "AUD": 1.77,
+        "JPY": 2.47,
+        "EUR": 2.18,
+        "CHF": 1.56,
+        "GBP": 2.14,
+        "MYR": 2.43,
+        "USD": 2.74
+      },
+      "decision_confidence": {
+        "AUD": 78,
+        "JPY": 84,
+        "EUR": 80,
+        "CHF": 79,
+        "GBP": 83,
+        "MYR": 91,
+        "USD": 90
+      },
+      "signal_agreement_pct": {
+        "AUD": 54,
+        "JPY": 69,
+        "EUR": 59,
+        "CHF": 55,
+        "GBP": 66,
+        "MYR": 91,
+        "USD": 86
+      },
+      "event_risk_labels": {
+        "AUD": "Calendar rollover needed",
+        "JPY": "Elevated",
+        "EUR": "High",
+        "CHF": "Very high",
+        "GBP": "High",
+        "MYR": "Calendar rollover needed",
+        "USD": "Calendar rollover needed"
+      },
+      "next_policy_meeting_dates": {
+        "AUD": null,
+        "JPY": "2026-12-18",
+        "EUR": "2026-12-17",
+        "CHF": "2026-12-10",
+        "GBP": "2026-12-17",
+        "MYR": null,
+        "USD": null
+      },
+      "market_scores": {
+        "AUD": 4.05,
+        "JPY": 3.88,
+        "EUR": 4.19,
+        "CHF": 3.91,
+        "GBP": 3.89,
+        "MYR": 2.76,
+        "USD": 2.64
+      },
+      "macro_scores": {
+        "AUD": 3.08,
+        "JPY": 3.12,
+        "EUR": 2.02,
+        "CHF": 2.1,
+        "GBP": 1.89,
+        "MYR": 3.0,
+        "USD": 1.85
+      },
+      "macro_coverage_pct": {
+        "AUD": 100,
+        "JPY": 100,
+        "EUR": 100,
+        "CHF": 100,
+        "GBP": 100,
+        "MYR": 100,
+        "USD": 100
+      },
+      "effective_macro_weight_pct": {
+        "AUD": 30,
+        "JPY": 30,
+        "EUR": 30,
+        "CHF": 30,
+        "GBP": 30,
+        "MYR": 30,
+        "USD": 30
+      },
+      "recommendations": {
+        "AUD": "Patient Accumulate",
+        "JPY": "Accumulate",
+        "EUR": "Accumulate",
+        "CHF": "Wait",
+        "GBP": "Wait",
+        "MYR": "Wait",
+        "USD": "Wait"
+      },
+      "suggested_buy_pct": {
+        "AUD": 10,
+        "JPY": 15,
+        "EUR": 15,
+        "CHF": 0,
+        "GBP": 0,
+        "MYR": 0,
+        "USD": 0
+      },
+      "suggested_actions": {
+        "AUD": "Small staged purchases; no need to rush",
+        "JPY": "Start or continue gradual buying",
+        "EUR": "Start or continue gradual buying",
+        "CHF": "Wait for a better rate unless funds are needed",
+        "GBP": "Wait for a better rate unless funds are needed",
+        "MYR": "Wait for a better rate unless funds are needed",
+        "USD": "Wait for a better rate unless funds are needed"
+      },
+      "decision_confidence_labels": {
+        "AUD": "Medium",
+        "JPY": "High",
+        "EUR": "High",
+        "CHF": "Medium",
+        "GBP": "High",
+        "MYR": "High",
+        "USD": "High"
+      },
+      "buy_urgency_labels": {
+        "AUD": "Low",
+        "JPY": "Moderate",
+        "EUR": "Moderate",
+        "CHF": "Very low",
+        "GBP": "Low",
+        "MYR": "Low",
+        "USD": "Moderate"
+      },
+      "forward_outlook_labels": {
+        "AUD": "Supports waiting",
+        "JPY": "Mixed / neutral",
+        "EUR": "Mixed / neutral",
+        "CHF": "Supports waiting",
+        "GBP": "Mixed / neutral",
+        "MYR": "Mixed / neutral",
+        "USD": "Mixed / neutral"
+      },
+      "rates_sgd": {
+        "AUD": 0.852002,
+        "JPY": 0.801916,
+        "EUR": 1.4064,
+        "CHF": 1.51177,
+        "GBP": 1.686533,
+        "MYR": 0.312728,
+        "USD": 1.292647
+      },
+      "buy_zone_upper_sgd": {
+        "AUD": 0.877834,
+        "JPY": 0.871618,
+        "EUR": 1.449,
+        "CHF": 1.49481,
+        "GBP": 1.697642,
+        "MYR": 0.301383,
+        "USD": 1.307658
+      },
+      "zone_status": {
+        "AUD": "Strong Historical Value",
+        "JPY": "Exceptional Historical Value",
+        "EUR": "Exceptional Historical Value",
+        "CHF": "Near Historical Fair Value",
+        "GBP": "Attractive Historical Value",
+        "MYR": "Above Historical Fair Value",
+        "USD": "Attractive Historical Value"
+      }
     }
   ]
 }
