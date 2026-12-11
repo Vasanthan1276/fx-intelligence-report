@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T06:42:40.903068+00:00",
+  "generated_at_utc": "2026-12-11T08:30:31.368804+00:00",
   "model_version": "2.2-phase2c-baseline",
   "note": "Official 2026 decision dates embedded for reliable daily event-risk scoring.",
   "sources": {
@@ -82,25 +82,25 @@
     },
     "JPY": {
       "next_policy_meeting_date": "2026-12-18",
-      "days_to_policy_meeting": 8,
-      "event_risk_label": "Elevated",
+      "days_to_policy_meeting": 7,
+      "event_risk_label": "High",
       "policy_calendar_source": "Bank of Japan MPM schedule"
     },
     "EUR": {
       "next_policy_meeting_date": "2026-12-17",
-      "days_to_policy_meeting": 7,
+      "days_to_policy_meeting": 6,
       "event_risk_label": "High",
       "policy_calendar_source": "ECB Governing Council calendar"
     },
     "CHF": {
-      "next_policy_meeting_date": "2026-12-10",
-      "days_to_policy_meeting": 0,
-      "event_risk_label": "Very high",
+      "next_policy_meeting_date": null,
+      "days_to_policy_meeting": null,
+      "event_risk_label": "Calendar rollover needed",
       "policy_calendar_source": "Swiss National Bank monetary policy assessment schedule"
     },
     "GBP": {
       "next_policy_meeting_date": "2026-12-17",
-      "days_to_policy_meeting": 7,
+      "days_to_policy_meeting": 6,
       "event_risk_label": "High",
       "policy_calendar_source": "Bank of England MPC calendar"
     },
