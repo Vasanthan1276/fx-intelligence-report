@@ -1,109 +1,129 @@
 {
-  "updated_at_utc": "2026-12-11T08:29:29.694537+00:00",
+  "updated_at_utc": "2026-12-12T08:39:37.542204+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-08T05:18:46.570078+00:00",
+      "fetched_at_utc": "2026-12-12T08:21:37.559357+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.manager-magazin.de/finanzen/boerse/bitcoin-droht-sturz-unter-50-000-dollar-kryptowaehrung-laut-experten-durch-ki-existenziell-bedroht-a-8a6f8bd5-2ef8-4c15-9038-5b8e1c7c7f33",
+            "url": "https://www.ghanamma.com/2026/12/09/cedi-depreciation-unlikely-to-trigger-christmas-price-hikes-guta/",
             "url_mobile": "",
-            "title": "Bitcoin droht Kurssturz unter 50 . 000 Dollar : Kryptow\u00e4hrung laut Experten durch KI  existenziell bedroht  ",
-            "seendate": "20261204T110000Z",
-            "socialimage": "https://cdn.prod.www.manager-magazin.de/images/ddfb8da0-a0d0-476e-a4e4-c94a5ff9144c_w1200_r1.778_fpx59_fpy66.jpg",
-            "domain": "manager-magazin.de",
+            "title": "Cedi depreciation unlikely to trigger Christmas price hikes \u2013 GUTA \u2013 Ghanamma . com",
+            "seendate": "20261209T063000Z",
+            "socialimage": "",
+            "domain": "ghanamma.com",
+            "language": "English",
+            "sourcecountry": "Ghana"
+          },
+          {
+            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-3-paise-to-9261-against-us-dollar-in-early-trade/article71794142.ece",
+            "url_mobile": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-3-paise-to-9261-against-us-dollar-in-early-trade/article71794142.ece/amp/",
+            "title": "Rupee rises 3 paise to 92 . 61 against US dollar in early trade",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://bl-i.thgim.com/public/todays-paper/tp-news/6y9t0n/article71793267.ece/alternates/LANDSCAPE_1200/Weekly-Rupee-ViGONGTF7EU.4.jpg.jpg",
+            "domain": "thehindubusinessline.com",
+            "language": "English",
+            "sourcecountry": "India"
+          },
+          {
+            "url": "https://www.ghanamma.com/2026/12/09/bog-rules-out-planned-fx-intermediation-in-december-but-stands-ready-to-curb-volatility/",
+            "url_mobile": "",
+            "title": "BoG rules out planned FX intermediation in December but stands ready to curb volatility \u2013 Ghanamma . com",
+            "seendate": "20261209T063000Z",
+            "socialimage": "",
+            "domain": "ghanamma.com",
+            "language": "English",
+            "sourcecountry": "Ghana"
+          },
+          {
+            "url": "https://en.dailypakistan.com.pk/09-Dec-2026/today-currency-exchange-rates-in-pakistan-us-dollar-euro-pound-dirham-and-riyal-december-9-2026",
+            "url_mobile": "",
+            "title": "Today Currency Exchange Rates in Pakistan \u2013 US Dollar , Euro , Pound , Dirham and Riyal",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/09/currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-21-september-2024-news-251016.jpg",
+            "domain": "en.dailypakistan.com.pk",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70334936-dax-laesst-nach-anleger-warten-auf-fed-zinsentscheid-003.htm",
+            "url_mobile": "",
+            "title": "Dax l\u00e4sst nach - Anleger warten auf Fed - Zinsentscheid",
+            "seendate": "20261208T171500Z",
+            "socialimage": "https://www.finanznachrichten.de/content/g/fb.png",
+            "domain": "finanznachrichten.de",
             "language": "German",
             "sourcecountry": "Germany"
           },
           {
-            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/korean-won-advances-to-2-year-high-defying-dollar-strength",
+            "url": "https://www.hna.de/wirtschaft/bitcoin-absturz-auf-40-000-us-dollar-ist-das-schlimmste-ueberstanden-zr-94629906.html",
             "url_mobile": "",
-            "title": "Korean won advances to 2 - year high , defying dollar strength",
-            "seendate": "20261204T061500Z",
-            "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/05/6744621e-south-korea-won-reuters.jpg",
-            "domain": "freemalaysiatoday.com",
-            "language": "English",
-            "sourcecountry": "Malaysia"
-          },
-          {
-            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-weakens-against-dollar-despite-chinese-central-banks-strongest-midpoint-in-over-four-years/articleshow/136442492.cms",
-            "url_mobile": "https://m.economictimes.com/markets/us-stocks/news/yuan-weakens-against-dollar-despite-chinese-central-banks-strongest-midpoint-in-over-four-years/amp_articleshow/136442492.cms",
-            "title": "Yuan weakens against dollar despite Chinese central bank strongest midpoint in over four years",
-            "seendate": "20261204T063000Z",
-            "socialimage": "https://img.etimg.com/thumb/msid-136442594,width-1200,height-900,imgsize-177628,overlay-etmarkets/articleshow.jpg",
-            "domain": "economictimes.indiatimes.com",
-            "language": "English",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.businesstoday.in/markets/stocks/story/silver-etfs-tumble-over-as-strong-dollar-ai-concerns-weigh-on-precious-metals-571337-2026-12-04",
-            "url_mobile": "https://www.businesstoday.in/amp/markets/stocks/story/silver-etfs-tumble-over-as-strong-dollar-ai-concerns-weigh-on-precious-metals-571337-2026-12-04",
-            "title": "Silver ETFs tumble over 4 % as strong dollar , AI concerns weigh on precious metals",
-            "seendate": "20261204T110000Z",
-            "socialimage": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b1299c7ba9ee-silver-witnessed-a-sharper-correction--plunging-59-to-432-per-ounce-earlier-in-the-session-04452750-16x9.png",
-            "domain": "businesstoday.in",
-            "language": "English",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.businesstoday.in/markets/story/gold-silver-prices-fall-us-jobs-data-to-decide-bullions-next-big-move-571185-2026-12-04",
-            "url_mobile": "https://www.businesstoday.in/amp/markets/story/gold-silver-prices-fall-us-jobs-data-to-decide-bullions-next-big-move-571185-2026-12-04",
-            "title": "Gold , silver prices fall ! US jobs data to decide bullion next big move",
-            "seendate": "20261204T063000Z",
-            "socialimage": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b124313c5907-the-gold-silver-ratio-has-also-declined-from-8965-to-8050--compared-with-its-historical-average-of-043530632-16x9.png",
-            "domain": "businesstoday.in",
-            "language": "English",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-falls-along-stocks-after-crypto-driven-haven-rally",
-            "url_mobile": "",
-            "title": "Gold falls along with stocks after crypto - driven haven rally",
-            "seendate": "20261204T063000Z",
-            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/fd13ce66d5b20e4482e83074430400d14504754564c45d304e6b887e477d3607?t=og&f=webp",
-            "domain": "businesstimes.com.sg",
-            "language": "English",
-            "sourcecountry": "Singapore"
-          },
-          {
-            "url": "https://www.prnewswire.com/news-releases/rain-expandiert-nach-europa-und-bietet-seine-dienste-uber-eine-globale-plattform-in-mehr-als-100-landern-an-302957894.html",
-            "url_mobile": "",
-            "title": "Rain expandiert nach Europa und bietet seine Dienste \u00fcber eine globale Plattform in mehr als 100 L\u00e4ndern an",
-            "seendate": "20261204T110000Z",
-            "socialimage": "https://mmx.prnewswire.com/media/MS2046927/Rain-Image.jpg?id=OA3112642&p=facebook",
-            "domain": "prnewswire.com",
-            "language": "German",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
-            "url_mobile": "",
-            "title": "India hikes rates sharply as inflation risks mount",
-            "seendate": "20261205T213000Z",
-            "socialimage": "",
-            "domain": "thedailystar.net",
-            "language": "English",
-            "sourcecountry": "Bangladesh"
-          },
-          {
-            "url": "https://www.merkur.de/boulevard/prinzessin-kate-traegt-collier-von-prinzessin-margaret-in-windsor-94624717.html",
-            "url_mobile": "",
-            "title": "Prinzessin Kate tr\u00e4gt Collier von Prinzessin Margarets Hochzeit",
-            "seendate": "20261205T211500Z",
-            "socialimage": "",
-            "domain": "merkur.de",
+            "title": "Bitcoin - Absturz auf 40 . 000 US - Dollar \u2013 Ist das Schlimmste \u00fcberstanden ? ",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://www.hna.de/asset/bitcoin-rot-beleuchtet-ag1evbe5rrnpwnui1sw0obt.webp",
+            "domain": "hna.de",
             "language": "German",
             "sourcecountry": "Germany"
           },
           {
-            "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sk-hynix-samsung-electronics-gain-over-4-asian-stocks-rise-korea-rallies-bitcoin-sinks",
+            "url": "https://www.n-tv.de/ratgeber/Wohin-mit-25-000-Euro-im-Dezember-id31631315.html",
             "url_mobile": "",
-            "title": "SK Hynix , Samsung Electronics gain over 4 %; Asian stocks rise as Korea rallies , Bitcoin sinks",
-            "seendate": "20261204T053000Z",
-            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/28f4c8a6ca87cfea4e48b18d607c67f17af616ce5070a6649abfd6ecfcd60f2b?t=og&f=webp",
-            "domain": "businesstimes.com.sg",
+            "title": "Aktien , Anleihen , Gold ?: Wohin mit 25 . 000 Euro im Dezember ? ",
+            "seendate": "20261210T150000Z",
+            "socialimage": "https://www.n-tv.de/img/31619485/1796905945/Img_16_9/1200/608234528.jpg",
+            "domain": "n-tv.de",
+            "language": "German",
+            "sourcecountry": "Germany"
+          },
+          {
+            "url": "https://www.kreiszeitung.de/wirtschaft/bitcoin-absturz-auf-40-000-us-dollar-ist-das-schlimmste-ueberstanden-zr-94629906.html",
+            "url_mobile": "",
+            "title": "Bitcoin - Absturz auf 40 . 000 US - Dollar \u2013 Ist das Schlimmste \u00fcberstanden ? ",
+            "seendate": "20261209T063000Z",
+            "socialimage": "",
+            "domain": "kreiszeitung.de",
+            "language": "German",
+            "sourcecountry": "Germany"
+          },
+          {
+            "url": "https://www.pakistantimes.com/gta-6-players-describe-seeing-everyday-life-in-game-terms-after-long-sessions-18221/",
+            "url_mobile": "",
+            "title": "GTA 6 players describe seeing everyday life in game terms after long sessions",
+            "seendate": "20261209T234500Z",
+            "socialimage": "https://media.pakistantimes.com/2026/12/gaming-perception-everyday-life.webp",
+            "domain": "pakistantimes.com",
             "language": "English",
-            "sourcecountry": "Singapore"
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "http://www.businessghana.com/site/news/business/361213/CIDAN-Market-Research-for-the-WE-03-12-26",
+            "url_mobile": "",
+            "title": "CIDAN Market Research for the WE 03 - 12 - 26",
+            "seendate": "20261209T234500Z",
+            "socialimage": "http://www.businessghana.com/cms/img/news/2026-12-09-125309cidan.jpg",
+            "domain": "businessghana.com",
+            "language": "English",
+            "sourcecountry": "Ghana"
+          },
+          {
+            "url": "https://www.riotimesonline.com/global-economy-briefing-december-9-2026/",
+            "url_mobile": "",
+            "title": "Fed Rate Rise Looms as Wall Street Rallies | Global Economy , Dec 9",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://www.riotimesonline.com/wp-content/uploads/2026/12/gc_207414144.jpg",
+            "domain": "riotimesonline.com",
+            "language": "English",
+            "sourcecountry": "Brazil"
+          },
+          {
+            "url": "https://www.riotimesonline.com/brazils-financial-morning-call-for-wednesday-december-9-2026/",
+            "url_mobile": "",
+            "title": "Brazil Stocks Face Rate Decision After Six Falls",
+            "seendate": "20261209T063000Z",
+            "socialimage": "https://www.riotimesonline.com/wp-content/uploads/2026/12/gc_532392590.jpg",
+            "domain": "riotimesonline.com",
+            "language": "English",
+            "sourcecountry": "Brazil"
           }
         ]
       }
@@ -236,7 +256,7 @@
       }
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:federalreserve.gov": {
-      "fetched_at_utc": "2026-12-11T08:12:07.276971+00:00",
+      "fetched_at_utc": "2026-12-12T08:24:34.357383+00:00",
       "payload": {}
     },
     "96h|\"Japanese yen\" (forex OR currency OR \"exchange rate\")": {
@@ -267,28 +287,28 @@
       }
     },
     "96h|\"Bank of Japan\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-10T06:26:56.502597+00:00",
+      "fetched_at_utc": "2026-12-12T08:25:47.261161+00:00",
       "payload": {
         "articles": [
           {
-            "url": "http://inews24.com/view/2034373",
-            "url_mobile": "http://m.inews24.com/v/2034373",
-            "title": " [ \uc18d\ubcf4 ]  \uc77c\ubcf8\uc740\ud589 , \uae30\uc900\uae08\ub9ac 1 . 5 % \ub85c \uc778\uc0c1 \ubc29\uce68  ",
-            "seendate": "20261206T160000Z",
-            "socialimage": "https://image.inews24.com/v1/5d7d6741f72f71.jpg",
-            "domain": "inews24.com",
-            "language": "Korean",
-            "sourcecountry": ""
+            "url": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
+            "url_mobile": "",
+            "title": "Major central banks keep hiking rates , but next year could see some cuts",
+            "seendate": "20261210T150000Z",
+            "socialimage": "https://hermes.media.transform.aol.com/d38ec2d7d3fdf0f85a3231198d12cac9f998f122/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/10/60cd7274-a965-371f-9358-2255a6199d54/f4d093c7-29a2-4a1e-8af0-ee456d1cab61.jpg",
+            "domain": "aol.com",
+            "language": "English",
+            "sourcecountry": "United States"
           },
           {
-            "url": "https://internationalbanker.com/finance/the-economic-cost-of-bringing-inflation-back-to-target/",
-            "url_mobile": "",
-            "title": "The Economic Cost of Bringing Inflation Back to Target",
-            "seendate": "20261207T114500Z",
-            "socialimage": "https://internationalbanker.com/wp-content/uploads/2026/12/Furnace-e1796642705508.jpg",
-            "domain": "internationalbanker.com",
-            "language": "English",
-            "sourcecountry": "China"
+            "url": "https://www.etoday.co.kr/news/view/2659961",
+            "url_mobile": "https://m.etoday.co.kr/news/view/2659961",
+            "title": " [ \uc8fc\uac04\uc99d\uc2dc\uc804\ub9dd ] \u7f8e \u00b7 \u4e2d \uc815\uc0c1\ud68c\ub2f4 \u00b7 PPI \uc8fc\ubaa9 \u2026 \ub2e4\uc74c\uc8fc \ucf54\uc2a4\ud53c 5000~5900\uc120 \uc804\ub9dd  ",
+            "seendate": "20261212T013000Z",
+            "socialimage": "https://img.etoday.co.kr/pto_db/2026/12/20261211162806_2432325_1199_669.png",
+            "domain": "etoday.co.kr",
+            "language": "Korean",
+            "sourcecountry": "South Korea"
           }
         ]
       }
@@ -311,7 +331,7 @@
       }
     },
     "96h|(sterling OR \"British pound\") (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-11T08:19:43.959761+00:00",
+      "fetched_at_utc": "2026-12-12T08:30:06.917898+00:00",
       "payload": {
         "articles": [
           {
@@ -333,6 +353,26 @@
             "domain": "ejecutivos.es",
             "language": "Spanish",
             "sourcecountry": "Spain"
+          },
+          {
+            "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+            "url_mobile": "",
+            "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+            "seendate": "20261212T013000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/5e9048d/05167be7-991f-4c9c-90f1-9cda9360200c/3/Wall-st-pic-600x315.jpg",
+            "domain": "newyorktelegraph.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "http://www.bostonstar.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+            "url_mobile": "",
+            "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+            "seendate": "20261212T013000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/5e9048d/05167be7-991f-4c9c-90f1-9cda9360200c/3/Wall-st-pic-600x315.jpg",
+            "domain": "bostonstar.com",
+            "language": "English",
+            "sourcecountry": "United States"
           }
         ]
       }
@@ -342,7 +382,7 @@
       "payload": {}
     },
     "96h|\"Australian dollar\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-11T08:23:05.336975+00:00",
+      "fetched_at_utc": "2026-12-12T08:33:14.286668+00:00",
       "payload": {
         "articles": [
           {
@@ -364,12 +404,32 @@
             "domain": "expansion.com",
             "language": "Spanish",
             "sourcecountry": "Spain"
+          },
+          {
+            "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+            "url_mobile": "",
+            "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+            "seendate": "20261212T013000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/5e9048d/05167be7-991f-4c9c-90f1-9cda9360200c/3/Wall-st-pic-600x315.jpg",
+            "domain": "newyorktelegraph.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "http://www.bostonstar.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+            "url_mobile": "",
+            "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+            "seendate": "20261212T013000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/5e9048d/05167be7-991f-4c9c-90f1-9cda9360200c/3/Wall-st-pic-600x315.jpg",
+            "domain": "bostonstar.com",
+            "language": "English",
+            "sourcecountry": "United States"
           }
         ]
       }
     },
     "7d|(\"Australia inflation\" OR \"Australia jobs\" OR \"Australia GDP\")": {
-      "fetched_at_utc": "2026-12-11T08:25:22.660618+00:00",
+      "fetched_at_utc": "2026-12-12T08:33:42.422050+00:00",
       "payload": {
         "articles": [
           {
@@ -410,7 +470,7 @@
       "payload": {}
     },
     "96h|\"Malaysian ringgit\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-11T08:26:34.739591+00:00",
+      "fetched_at_utc": "2026-12-12T08:35:08.904157+00:00",
       "payload": {
         "articles": [
           {
@@ -458,7 +518,7 @@
       }
     },
     "96h|\"Swiss National Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-11T08:29:29.694519+00:00",
+      "fetched_at_utc": "2026-12-12T08:39:17.107325+00:00",
       "payload": {
         "articles": [
           {
@@ -485,11 +545,11 @@
       }
     },
     "7d|(\"Switzerland inflation\" OR \"Swiss growth\" OR \"Switzerland GDP\")": {
-      "fetched_at_utc": "2026-12-10T06:42:23.607212+00:00",
+      "fetched_at_utc": "2026-12-12T08:39:37.542188+00:00",
       "payload": {}
     },
     "96h|\"Bank of England\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-11T08:20:52.188958+00:00",
+      "fetched_at_utc": "2026-12-12T08:31:20.268931+00:00",
       "payload": {
         "articles": [
           {
@@ -501,36 +561,6 @@
             "domain": "aol.com",
             "language": "English",
             "sourcecountry": "United States"
-          },
-          {
-            "url": "https://internationalbanker.com/finance/the-economic-cost-of-bringing-inflation-back-to-target/",
-            "url_mobile": "",
-            "title": "The Economic Cost of Bringing Inflation Back to Target",
-            "seendate": "20261207T114500Z",
-            "socialimage": "https://internationalbanker.com/wp-content/uploads/2026/12/Furnace-e1796642705508.jpg",
-            "domain": "internationalbanker.com",
-            "language": "English",
-            "sourcecountry": "China"
-          },
-          {
-            "url": "https://www.aol.com/articles/ftse-100-near-record-highs-110401000.html",
-            "url_mobile": "",
-            "title": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
-            "seendate": "20261207T114500Z",
-            "socialimage": "https://hermes.media.transform.aol.com/75253cf8942a43cae41baa69a1367c912ee3e3c1/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/07/d92cf57d-a37a-3ba6-8505-7bc9e48f0e47/9c117cf0-6d95-430d-9959-5ee2e4796ab7.jpg",
-            "domain": "aol.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "https://www.infomoney.com.br/mercados/novo-pacote-fiscal-focus-pib-europa-071222026/",
-            "url_mobile": "https://www.infomoney.com.br/mercados/novo-pacote-fiscal-focus-pib-europa-071222026/amp/",
-            "title": "Novo pacote fiscal , Focus , PIB da Europa e outros destaques desta segunda - feira",
-            "seendate": "20261207T114500Z",
-            "socialimage": "https://www.infomoney.com.br/wp-content/uploads/2025/12/2025-12-19T194841Z_1_LYNXMPELBI18L_RTROPTP_4_BRAZIL.jpg",
-            "domain": "infomoney.com.br",
-            "language": "Portuguese",
-            "sourcecountry": "Brazil"
           },
           {
             "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
@@ -546,28 +576,18 @@
       }
     },
     "96h|\"Reserve Bank of Australia\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-10T06:35:55.363940+00:00",
+      "fetched_at_utc": "2026-12-12T08:33:27.822160+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.bendigoadvertiser.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
+            "url": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
             "url_mobile": "",
-            "title": "Stocks ease as caution prevails before Nvidia earnings",
-            "seendate": "20261207T114500Z",
-            "socialimage": "https://www.bendigoadvertiser.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f03c6922-b345-4170-ba74-f355ce8983f2.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-            "domain": "bendigoadvertiser.com.au",
+            "title": "Major central banks keep hiking rates , but next year could see some cuts",
+            "seendate": "20261210T150000Z",
+            "socialimage": "https://hermes.media.transform.aol.com/d38ec2d7d3fdf0f85a3231198d12cac9f998f122/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/10/60cd7274-a965-371f-9358-2255a6199d54/f4d093c7-29a2-4a1e-8af0-ee456d1cab61.jpg",
+            "domain": "aol.com",
             "language": "English",
-            "sourcecountry": "Australia"
-          },
-          {
-            "url": "https://www.bordermail.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
-            "url_mobile": "",
-            "title": "Stocks ease as caution prevails before Nvidia earnings",
-            "seendate": "20261207T114500Z",
-            "socialimage": "https://www.bordermail.com.au/images/transform/v1/crop/frm/silverstone-feed-data/f03c6922-b345-4170-ba74-f355ce8983f2.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-            "domain": "bordermail.com.au",
-            "language": "English",
-            "sourcecountry": "Australia"
+            "sourcecountry": "United States"
           },
           {
             "url": "https://www.energymatters.com.au/renewable-news/data-centre-waste-heat-australia-homes/",
@@ -587,7 +607,7 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:bankofengland.co.uk": {
-      "fetched_at_utc": "2026-12-08T05:30:49.803020+00:00",
+      "fetched_at_utc": "2026-12-12T08:32:37.101262+00:00",
       "payload": {}
     },
     "96h|\"Federal Reserve\" (rates OR inflation OR policy OR economy)": {
@@ -787,7 +807,7 @@
       "payload": {}
     },
     "7d|(\"Japan inflation\" OR \"Japan wages\" OR \"Japan GDP\")": {
-      "fetched_at_utc": "2026-12-10T06:27:36.800303+00:00",
+      "fetched_at_utc": "2026-12-12T08:26:26.373028+00:00",
       "payload": {
         "articles": [
           {
