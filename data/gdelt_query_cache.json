@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T08:06:15.486719+00:00",
+  "updated_at_utc": "2026-12-16T23:28:34.742889+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
       "fetched_at_utc": "2026-12-16T07:45:08.556647+00:00",
@@ -59,7 +59,7 @@
       }
     },
     "7d|(\"US inflation\" OR \"US jobs\" OR \"US GDP\")": {
-      "fetched_at_utc": "2026-12-16T07:46:56.228743+00:00",
+      "fetched_at_utc": "2026-12-16T23:13:17.860159+00:00",
       "payload": {
         "articles": [
           {
@@ -71,6 +71,16 @@
             "domain": "computerworld.com",
             "language": "English",
             "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.bursadabugun.com/haber/piyasalar-sokta-altinda-ruzgar-tersine-dondu-1971634.html",
+            "url_mobile": "https://m.bursadabugun.com/haber/amp-piyasalar-sokta-altinda-ruzgar-tersine-dondu-1971634.html",
+            "title": "Piyasalar \u015fokta : Alt\u0131nda r\u00fczgar tersine d\u00f6nd\u00fc ! ",
+            "seendate": "20261216T073000Z",
+            "socialimage": "https://images.bursadabugun.com/haber/2026/12/16/1971634-piyasalar-sokta-altinda-ruzgar-tersine-dondu-6b221fccb27d9.webp",
+            "domain": "bursadabugun.com",
+            "language": "Turkish",
+            "sourcecountry": "Turkey"
           },
           {
             "url": "https://www.haberler.com/haberler/altinda-ruzgar-tersine-dondu-20529578-haberi/",
@@ -171,30 +181,20 @@
             "domain": "eurasiareview.com",
             "language": "English",
             "sourcecountry": "United States"
-          },
-          {
-            "url": "https://mospravda.ru/2026/12/10/89206/",
-            "url_mobile": "",
-            "title": "\u0418\u0442\u043e\u0433\u0438 \u0433\u043e\u0434\u0430 \u0441 \u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440\u043e\u043c \u041f\u0443\u0442\u0438\u043d\u044b\u043c",
-            "seendate": "20261210T150000Z",
-            "socialimage": "https://a9c256d6-b32f-4ca4-ad8a-3aa16404c7ce.selstorage.ru/wp-content/uploads/2027/12/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82-%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BB%D1%8F%D1%86%D0%B8%D0%B8-_%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE-%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_-scaled.jpg",
-            "domain": "mospravda.ru",
-            "language": "Russian",
-            "sourcecountry": "Russia"
           }
         ]
       }
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:federalreserve.gov": {
-      "fetched_at_utc": "2026-12-16T07:47:30.795793+00:00",
+      "fetched_at_utc": "2026-12-16T23:13:51.910421+00:00",
       "payload": {}
     },
     "96h|\"Japanese yen\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-16T07:47:46.214889+00:00",
+      "fetched_at_utc": "2026-12-16T23:14:29.927018+00:00",
       "payload": {}
     },
     "96h|\"Bank of Japan\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-16T07:48:25.067511+00:00",
+      "fetched_at_utc": "2026-12-16T23:15:03.677501+00:00",
       "payload": {
         "articles": [
           {
@@ -241,7 +241,7 @@
       }
     },
     "7d|(\"euro area inflation\" OR \"euro area growth\" OR \"eurozone GDP\")": {
-      "fetched_at_utc": "2026-12-16T07:53:52.908989+00:00",
+      "fetched_at_utc": "2026-12-16T23:18:27.023816+00:00",
       "payload": {}
     },
     "96h|(sterling OR \"British pound\") (forex OR currency OR \"exchange rate\")": {
@@ -262,8 +262,21 @@
       }
     },
     "7d|(\"UK inflation\" OR \"UK wages\" OR \"UK GDP\")": {
-      "fetched_at_utc": "2026-12-15T13:06:34.571827+00:00",
-      "payload": {}
+      "fetched_at_utc": "2026-12-16T23:22:17.737524+00:00",
+      "payload": {
+        "articles": [
+          {
+            "url": "https://www.dailymail.com/news/article-16368585/Inflation-rate-Brits-household-finances-tighten-Christmas.html",
+            "url_mobile": "",
+            "title": "Inflation stays at 3 . 6 % as Brits see their household finances tighten again in run - up to Christmas",
+            "seendate": "20261216T073000Z",
+            "socialimage": "https://i.dailymail.com/1s/2026/12/16/06/113117201-0-image-m-10_1797404276809.jpg",
+            "domain": "dailymail.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          }
+        ]
+      }
     },
     "96h|\"Australian dollar\" (forex OR currency OR \"exchange rate\")": {
       "fetched_at_utc": "2026-12-15T13:07:26.690738+00:00",
@@ -315,7 +328,7 @@
       "payload": {}
     },
     "96h|\"Bank Negara Malaysia\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-15T13:11:13.788231+00:00",
+      "fetched_at_utc": "2026-12-16T23:27:23.081404+00:00",
       "payload": {}
     },
     "96h|\"Swiss franc\" (forex OR currency OR \"exchange rate\")": {
@@ -411,7 +424,7 @@
       }
     },
     "96h|\"Reserve Bank of Australia\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-15T13:07:46.314770+00:00",
+      "fetched_at_utc": "2026-12-16T23:23:53.844141+00:00",
       "payload": {}
     },
     "7d|(\"Malaysia inflation\" OR \"Malaysia growth\" OR \"Malaysia GDP\")": {
@@ -419,11 +432,11 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:bankofengland.co.uk": {
-      "fetched_at_utc": "2026-12-16T07:58:02.375648+00:00",
+      "fetched_at_utc": "2026-12-16T23:22:37.926860+00:00",
       "payload": {}
     },
     "96h|\"Federal Reserve\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-16T07:46:18.825910+00:00",
+      "fetched_at_utc": "2026-12-16T23:12:42.520927+00:00",
       "payload": {
         "articles": [
           {
@@ -477,6 +490,16 @@
             "sourcecountry": "United States"
           },
           {
+            "url": "http://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
+            "url_mobile": "",
+            "title": "Gold to recover to $4 , 100 in 2027 , silver to outperform and hit $50 \u2013 Commerzbank",
+            "seendate": "20261216T211500Z",
+            "socialimage": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/ebe93c34-8698-4e3e-9767-3cbcec306615.jpeg",
+            "domain": "kitco.com",
+            "language": "English",
+            "sourcecountry": "China"
+          },
+          {
             "url": "https://www.fnnews.com/news/202612161014273632",
             "url_mobile": "",
             "title": "\uae30\ub984\uac12 \ub0b4\ub824\ub3c4 \ubabb \uc26c\ub294 \u7f8e\uc5f0\uc900 \u2026 AI\uac00 \uadfc\uc6d0 \uc0dd\uc0b0\uc790\ubb3c\uac00 \ubc00\uc5b4\uc62c\ub838\ub2e4",
@@ -507,6 +530,26 @@
             "sourcecountry": "India"
           },
           {
+            "url": "https://news3lv.com/news/nation-world/falling-gas-prices-provide-a-lift-to-consumers-in-time-for-holiday-shopping-season-retail-sales-black-friday-cyber-monday-gas-prices-inflation-economy",
+            "url_mobile": "",
+            "title": "Falling gas prices provide a lift to consumers in time for holiday shopping season",
+            "seendate": "20261216T211500Z",
+            "socialimage": "https://news3lv.com/resources/media2/16x9/5000/1320/0x262/90/7090520b-884a-4d0d-90b9-ddbca7b470db-GettyImages2186811301.jpg",
+            "domain": "news3lv.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://fox11online.com/news/nation-world/falling-gas-prices-provide-a-lift-to-consumers-in-time-for-holiday-shopping-season-retail-sales-black-friday-cyber-monday-gas-prices-inflation-economy",
+            "url_mobile": "",
+            "title": "Falling gas prices provide a lift to consumers in time for holiday shopping season",
+            "seendate": "20261216T211500Z",
+            "socialimage": "https://fox11online.com/resources/media2/16x9/5000/1320/0x262/90/7090520b-884a-4d0d-90b9-ddbca7b470db-GettyImages2186811301.jpg",
+            "domain": "fox11online.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
             "url": "http://www.bangladeshsun.com/news/279500836/india-10-year-g-sec-yield-may-ease-to-71-by-december-end-675-7-by-march-2027-sbi",
             "url_mobile": "",
             "title": "India 10 - year G - sec yield may ease to 7 . 1 % by December - end , 6 . 75 - 7 % by March 2027 : SBI",
@@ -515,93 +558,113 @@
             "domain": "bangladeshsun.com",
             "language": "English",
             "sourcecountry": "Bangladesh"
-          },
-          {
-            "url": "https://www.fnnews.com/news/202612160929072363",
-            "url_mobile": "",
-            "title": "\ube44\ud2b8\ucf54\uc778 , 4 . 4\ub9cc\ub2ec\ub7ec\ub300\ub85c \ubc00\ub824 \u2026 \u7f8e \ubb3c\uac00 \uc555\ub825\uc5d0 \ud22c\uc2ec \uc704\ucd95 [ \ucf54\uc778\ube0c\ub9ac\ud551 ] ",
-            "seendate": "20261216T053000Z",
-            "socialimage": "https://image.fnnews.com/resource/media/image/2026/12/16/202612160928583697_e.jpg",
-            "domain": "fnnews.com",
-            "language": "Korean",
-            "sourcecountry": "South Korea"
-          },
-          {
-            "url": "https://www.ddaily.co.kr:443/page/view/2026121510593231239",
-            "url_mobile": "http://m.ddaily.co.kr",
-            "title": "  \u7f8e \uc7a5\ub2e8\uae30 \uad6d\ucc44\uae08\ub9ac \uc5ed\uc804\ub420 \uc218\ub3c4 \u2026 \uba54\ub9ac\uce20\uc99d\uad8c , \uacbd\uae30\uce68\uccb4 \u00b7 \uae30\uc5c5 \ubd80\uc2e4 \uacbd\uace0",
-            "seendate": "20261215T043000Z",
-            "socialimage": "https://www.ddaily.co.kr:443/photos/2026/12/15/2026121510574930753_l.jpg",
-            "domain": "ddaily.co.kr",
-            "language": "Korean",
-            "sourcecountry": "South Korea"
-          },
-          {
-            "url": "https://www.suryaa.com/telugu-news/business/eai-pettubadula-amdolanalu-amerikaa-vaddee-retla-bhaymto-aasiyaa-staak-maarketlu-kudelu",
-            "url_mobile": "https://www.suryaa.com/amp/business/eai-pettubadula-amdolanalu-amerikaa-vaddee-retla-bhaymto-aasiyaa-staak-maarketlu-kudelu",
-            "title": "\u0c0f\u0c10 \u0c2a\u0c46\u0c1f\u0c4d\u0c1f\u0c41\u0c2c\u0c21\u0c41\u0c32 \u0c06\u0c02\u0c26\u0c4b\u0c33\u0c28\u0c32\u0c41 \u0c05\u0c2e\u0c46\u0c30\u0c3f\u0c15\u0c3e \u0c35\u0c21\u0c4d\u0c21\u0c40 \u0c30\u0c47\u0c1f\u0c4d\u0c32 \u0c2d\u0c2f\u0c02\u0c24\u0c4b \u0c06\u0c38\u0c3f\u0c2f\u0c3e \u0c38\u0c4d\u0c1f\u0c3e\u0c15\u0c4d \u0c2e\u0c3e\u0c30\u0c4d\u0c15\u0c46\u0c1f\u0c4d\u0c32\u0c41 \u0c15\u0c41\u0c26\u0c47\u0c32\u0c41",
-            "seendate": "20261216T053000Z",
-            "socialimage": "https://suryaa.com/cms/postImages/2026-12-16/1797396902_8_16x9.jpg",
-            "domain": "suryaa.com",
-            "language": "Telugu",
-            "sourcecountry": "India"
           }
         ]
       }
     },
     "96h|\"European Central Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-10T06:29:22.551007+00:00",
+      "fetched_at_utc": "2026-12-16T23:17:23.587601+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://internationalbanker.com/finance/the-economic-cost-of-bringing-inflation-back-to-target/",
+            "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus",
             "url_mobile": "",
-            "title": "The Economic Cost of Bringing Inflation Back to Target",
-            "seendate": "20261207T114500Z",
-            "socialimage": "https://internationalbanker.com/wp-content/uploads/2026/12/Furnace-e1796642705508.jpg",
-            "domain": "internationalbanker.com",
+            "title": "Gold muted as rate hike bets weigh ; US inflation report in focus",
+            "seendate": "20261215T043000Z",
+            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/8a81b8c01359256fcc977a22a3e8c5e66098f6edcf37211ea3a9d712be1ad128?t=og&f=webp",
+            "domain": "businesstimes.com.sg",
             "language": "English",
-            "sourcecountry": "China"
+            "sourcecountry": "Singapore"
           },
           {
-            "url": "https://www.riotimesonline.com/global-economy-briefing-december-9-2026/",
-            "url_mobile": "",
-            "title": "Fed Rate Rise Looms as Wall Street Rallies | Global Economy , Dec 9",
-            "seendate": "20261209T063000Z",
-            "socialimage": "https://www.riotimesonline.com/wp-content/uploads/2026/12/gc_207414144.jpg",
-            "domain": "riotimesonline.com",
+            "url": "https://www.business-standard.com/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
+            "url_mobile": "https://www.business-standard.com/amp/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
+            "title": "Rising retail credit and weak wages pose risks to India economic rebound",
+            "seendate": "20261214T174500Z",
+            "socialimage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/17/thumb/fitandfill/1200X628/1794903231-5748.jpg",
+            "domain": "business-standard.com",
             "language": "English",
-            "sourcecountry": "Brazil"
+            "sourcecountry": "India"
           },
           {
-            "url": "http://www.schwaebische-post.de/welt/wirtschaft/fed-hebt-leitzins-im-kampf-gegen-inflation-abermals-an-zr-94631573.html",
+            "url": "https://www.albayan.ae/economy/business/world-economy/1571835",
             "url_mobile": "",
-            "title": "Fed hebt Leitzins im Kampf gegen Inflation abermals an",
-            "seendate": "20261209T234500Z",
+            "title": "\u0645\u0624\u0634\u0631 \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0628\u0623\u0639\u0644\u0649 \u0645\u0633\u062a\u0648\u0649 \u0641\u064a 21 \u0634\u0647\u0631\u0627\u064b",
+            "seendate": "20261214T174500Z",
+            "socialimage": "https://www.albayan.ae/assets/images/2026/12/14/5458099.jpg",
+            "domain": "albayan.ae",
+            "language": "Arabic",
+            "sourcecountry": "United Arab Emirates"
+          },
+          {
+            "url": "https://taz.de/Neuer-EZB-Chef-Pablo-Hernandez-de-Cos-Er-verfolgt-einen-anderen-Ansatz-als-Lagarde/!6239094/",
+            "url_mobile": "",
+            "title": "Neuer EZB - Chef Pablo Hern\u00e1ndez de Cos : Er verfolgt einen anderen Ansatz als Lagarde",
+            "seendate": "20261216T211500Z",
+            "socialimage": "https://taz.de/picture/8930328/1200/Lagarde-Nachfolge-EZB.jpeg",
+            "domain": "taz.de",
+            "language": "German",
+            "sourcecountry": "Germany"
+          },
+          {
+            "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70383277-roundup-aktien-europa-schluss-stagnation-warten-auf-zinssignale-der-ezb-016.htm",
+            "url_mobile": "",
+            "title": "ROUNDUP / Aktien Europa Schluss : Stagnation - Warten auf Zinssignale der EZB",
+            "seendate": "20261214T174500Z",
+            "socialimage": "https://www.finanznachrichten.de/chart-astrazeneca-plc-aktie-intraday-tradegate.png",
+            "domain": "finanznachrichten.de",
+            "language": "German",
+            "sourcecountry": "Germany"
+          },
+          {
+            "url": "http://www.fnp.de/verbraucher/eu-beschliesst-pflicht-zur-bargeld-annahme-in-geschaeften-digitaler-euro-zr-94635986.html",
+            "url_mobile": "",
+            "title": "EU einigt sich auf Pflicht zur Bargeldannahme in Gesch\u00e4ften",
+            "seendate": "20261213T164500Z",
             "socialimage": "",
-            "domain": "schwaebische-post.de",
+            "domain": "fnp.de",
             "language": "German",
             "sourcecountry": "Germany"
           },
           {
-            "url": "https://www.netzwelt.de/news/261881-trade-republic-startet-kostenloses-gemeinschaftskonto-25-prozent-zinsen-2-karten-wen-lohnt.html",
+            "url": "https://www.come-on.de/politik/neue-euro-banknoten-wie-viel-bargeld-sie-fuer-notfaelle-brauchen-zr-94641180.html",
             "url_mobile": "",
-            "title": "Trade Republic startet kostenloses Gemeinschaftskonto : 2 , 5 Prozent Zinsen und 2 Karten - f\u00fcr wen es sich lohnt",
-            "seendate": "20261208T171500Z",
-            "socialimage": "https://img.netzwelt.de/dw1600_dh900_sw1600_sh900_sx0_sy0_sr16x9_nu2/picture/original/2026/12/trade-republic-paare-wgs-gemeinsam-zahlen-sparen-investieren-481023.png",
-            "domain": "netzwelt.de",
+            "title": "Neue Euro - Banknoten : Wie viel Bargeld Sie f\u00fcr Notf\u00e4lle brauchen",
+            "seendate": "20261216T073000Z",
+            "socialimage": "https://www.come-on.de/asset/praesentation-des-neue-designs-fuer-euro-banknoten-der-europaeischen-zentralbank-gm4fb3faadq015i6hq8ekon.webp",
+            "domain": "come-on.de",
             "language": "German",
             "sourcecountry": "Germany"
           },
           {
-            "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/",
-            "url_mobile": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/?amp",
-            "title": "The jungle playbook : How the EU can adapt to survive \u2013 European Council on Foreign Relations",
-            "seendate": "20261208T171500Z",
-            "socialimage": "https://ecfr.eu/wp-content/uploads/2026/12/238617480-scaled.jpg",
-            "domain": "ecfr.eu",
+            "url": "https://www.investor.bg/a/516-politika/440913-2026-ta-se-ochertava-kato-osobeno-protivorechiva-godina-za-frantsiya",
+            "url_mobile": "",
+            "title": "2026 - \u0442\u0430 \u0441\u0435 \u043e\u0447\u0435\u0440\u0442\u0430\u0432\u0430 \u043a\u0430\u0442\u043e \u043e\u0441\u043e\u0431\u0435\u043d\u043e \u043f\u0440\u043e\u0442\u0438\u0432\u043e\u0440\u0435\u0447\u0438\u0432\u0430 \u0433\u043e\u0434\u0438\u043d\u0430 \u0437\u0430 \u0424\u0440\u0430\u043d\u0446\u0438\u044f",
+            "seendate": "20261213T164500Z",
+            "socialimage": "https://www.investor.bg/media/files/resized/article/1280x720/d79/81527466e4f4187331a619c9886f0d79-448023401.jpg",
+            "domain": "investor.bg",
+            "language": "Bulgarian",
+            "sourcecountry": "Bulgaria"
+          },
+          {
+            "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
+            "url_mobile": "",
+            "title": "Asian stocks near three - week low amid AI worries",
+            "seendate": "20261215T043000Z",
+            "socialimage": "https://www.dailyliberal.com.au/images/transform/v1/crop/frm/silverstone-feed-data/1e013dcb-26f6-48e0-a0c6-646399c9d702.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
+            "domain": "dailyliberal.com.au",
             "language": "English",
-            "sourcecountry": "Russia"
+            "sourcecountry": "Australia"
+          },
+          {
+            "url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
+            "url_mobile": "",
+            "title": "Will 2027 Be the year of the global Euro ? ",
+            "seendate": "20261213T030000Z",
+            "socialimage": "https://www.interest.co.nz/sites/default/files/2026-12/euro-sculpture.jpg",
+            "domain": "interest.co.nz",
+            "language": "English",
+            "sourcecountry": "New Zealand"
           }
         ]
       }
@@ -615,28 +678,15 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:financialmarkets.bnm.gov.my": {
-      "fetched_at_utc": "2026-12-16T08:04:54.675934+00:00",
+      "fetched_at_utc": "2026-12-16T23:28:34.742862+00:00",
       "payload": {}
     },
     "7d|(\"Japan inflation\" OR \"Japan wages\" OR \"Japan GDP\")": {
-      "fetched_at_utc": "2026-12-12T08:26:26.373028+00:00",
-      "payload": {
-        "articles": [
-          {
-            "url": "https://www.segye.com:443/newsView/20261130503756",
-            "url_mobile": "https://m.segye.com/ampView/20261130503756",
-            "title": "  \ub728\ub048\ud558\uace0 \uce7c\uce7c\ud55c  \uad6d\ubb3c\uc5d0 \ucd94\uc704 \uc2f9 \u2026 \ub3d9\ud0dc\ucc0c\uac1c \ud55c \uadf8\ub987 \uc5b4\ub54c\uc694 [ FOOD+ ] ",
-            "seendate": "20261206T041500Z",
-            "socialimage": "https://www.segye.com/content/image/2026/11/30/20261130512350.jpg",
-            "domain": "segye.com",
-            "language": "Korean",
-            "sourcecountry": "South Korea"
-          }
-        ]
-      }
+      "fetched_at_utc": "2026-12-16T23:15:24.254115+00:00",
+      "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:boj.or.jp": {
-      "fetched_at_utc": "2026-10-29T21:25:55.510818+00:00",
+      "fetched_at_utc": "2026-12-16T23:15:48.913626+00:00",
       "payload": {}
     }
   }
