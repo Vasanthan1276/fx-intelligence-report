@@ -1,10 +1,40 @@
 {
-  "updated_at_utc": "2026-12-16T23:28:34.742889+00:00",
+  "updated_at_utc": "2026-12-17T21:02:51.458816+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-16T07:45:08.556647+00:00",
+      "fetched_at_utc": "2026-12-17T20:42:49.796901+00:00",
       "payload": {
         "articles": [
+          {
+            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821017.ece",
+            "url_mobile": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821017.ece/amp/",
+            "title": "Rupee falls by 11 paise to 92 . 10 against US dollar in early trade",
+            "seendate": "20261216T073000Z",
+            "socialimage": "https://bl-i.thgim.com/public/incoming/p45av4/article71821028.ece/alternates/LANDSCAPE_1200/iStock-908401242%203.jpg",
+            "domain": "thehindubusinessline.com",
+            "language": "English",
+            "sourcecountry": "India"
+          },
+          {
+            "url": "https://www.boerse-online.de/dpa-afx/devisen-eurokurs-geraet-staerker-unter-druck-573558.html",
+            "url_mobile": "",
+            "title": "B\u00d6RSE ONLINE : B\u00f6rsennachrichten & Aktienanalysen",
+            "seendate": "20261216T211500Z",
+            "socialimage": "",
+            "domain": "boerse-online.de",
+            "language": "German",
+            "sourcecountry": "Germany"
+          },
+          {
+            "url": "https://www.ghanamma.com/2026/12/16/cedi-depreciation-to-push-up-petrol-lpg-prices-despite-lower-global-product-costs-7/",
+            "url_mobile": "",
+            "title": "Cedi depreciation to push up petrol , LPG prices despite lower global product costs \u2013 Ghanamma . com",
+            "seendate": "20261216T073000Z",
+            "socialimage": "",
+            "domain": "ghanamma.com",
+            "language": "English",
+            "sourcecountry": "Ghana"
+          },
           {
             "url": "https://pmnewsnigeria.com/2026/12/15/naira-struggles-as-dollar-hits-%E2%82%A61534-on-black-market/",
             "url_mobile": "",
@@ -34,6 +64,16 @@
             "domain": "nextbigfuture.com",
             "language": "English",
             "sourcecountry": "China"
+          },
+          {
+            "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/dolardaki-ralli-kuresel-piyasalarda-dot-com-krizi-korkusunu-tetikledi-7723569",
+            "url_mobile": "",
+            "title": "Dolardaki ralli k\u00fcresel piyasalarda dot - com krizi korkusunu tetikledi",
+            "seendate": "20261217T100000Z",
+            "socialimage": "https://image.milimaj.com/i/milliyet/75/0x0/6b23a869f90bdab6f5c470a7.jpg",
+            "domain": "uzmanpara.milliyet.com.tr",
+            "language": "Turkish",
+            "sourcecountry": "Turkey"
           },
           {
             "url": "https://www.riotimesonline.com/circle-usdc-brazil-office-central-bank-licence-tax-warning/",
@@ -190,7 +230,7 @@
       "payload": {}
     },
     "96h|\"Japanese yen\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-16T23:14:29.927018+00:00",
+      "fetched_at_utc": "2026-12-17T20:46:35.366944+00:00",
       "payload": {}
     },
     "96h|\"Bank of Japan\" (rates OR inflation OR policy OR economy)": {
@@ -279,7 +319,7 @@
       }
     },
     "96h|\"Australian dollar\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-15T13:07:26.690738+00:00",
+      "fetched_at_utc": "2026-12-17T20:54:18.175274+00:00",
       "payload": {
         "articles": [
           {
@@ -291,44 +331,24 @@
             "domain": "afr.com",
             "language": "English",
             "sourcecountry": "Australia"
-          },
-          {
-            "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
-            "url_mobile": "",
-            "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
-            "seendate": "20261212T013000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/5e9048d/05167be7-991f-4c9c-90f1-9cda9360200c/3/Wall-st-pic-600x315.jpg",
-            "domain": "newyorktelegraph.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "http://www.bostonstar.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
-            "url_mobile": "",
-            "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
-            "seendate": "20261212T013000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/5e9048d/05167be7-991f-4c9c-90f1-9cda9360200c/3/Wall-st-pic-600x315.jpg",
-            "domain": "bostonstar.com",
-            "language": "English",
-            "sourcecountry": "United States"
           }
         ]
       }
     },
     "7d|(\"Australia inflation\" OR \"Australia jobs\" OR \"Australia GDP\")": {
-      "fetched_at_utc": "2026-12-16T08:00:05.728054+00:00",
+      "fetched_at_utc": "2026-12-17T20:55:48.800918+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:rba.gov.au": {
-      "fetched_at_utc": "2026-12-15T13:09:09.521565+00:00",
+      "fetched_at_utc": "2026-12-17T20:56:47.611327+00:00",
       "payload": {}
     },
     "96h|\"Malaysian ringgit\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-16T08:02:05.605015+00:00",
+      "fetched_at_utc": "2026-12-17T20:57:53.196321+00:00",
       "payload": {}
     },
     "96h|\"Bank Negara Malaysia\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-16T23:27:23.081404+00:00",
+      "fetched_at_utc": "2026-12-17T20:58:22.780007+00:00",
       "payload": {}
     },
     "96h|\"Swiss franc\" (forex OR currency OR \"exchange rate\")": {
@@ -359,7 +379,7 @@
       }
     },
     "96h|\"Swiss National Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-16T08:06:15.486701+00:00",
+      "fetched_at_utc": "2026-12-17T21:02:51.458800+00:00",
       "payload": {}
     },
     "7d|(\"Switzerland inflation\" OR \"Swiss growth\" OR \"Switzerland GDP\")": {
@@ -436,7 +456,7 @@
       "payload": {}
     },
     "96h|\"Federal Reserve\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-16T23:12:42.520927+00:00",
+      "fetched_at_utc": "2026-12-17T20:43:28.390779+00:00",
       "payload": {
         "articles": [
           {
@@ -468,6 +488,16 @@
             "domain": "spokesman.com",
             "language": "English",
             "sourcecountry": "United States"
+          },
+          {
+            "url": "https://tribune.com.pk/story/2645922/rupee-holds-firm-as-12b-lands-in-sbp",
+            "url_mobile": "",
+            "title": "Rupee holds firm as $1 . 2b lands in SBP",
+            "seendate": "20261217T100000Z",
+            "socialimage": "https://i.tribune.com.pk/media/images/755992-Money-1409471569/755992-Money-1409471569-640x480.webp",
+            "domain": "tribune.com.pk",
+            "language": "English",
+            "sourcecountry": "Pakistan"
           },
           {
             "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
@@ -548,24 +578,24 @@
             "domain": "fox11online.com",
             "language": "English",
             "sourcecountry": "United States"
-          },
-          {
-            "url": "http://www.bangladeshsun.com/news/279500836/india-10-year-g-sec-yield-may-ease-to-71-by-december-end-675-7-by-march-2027-sbi",
-            "url_mobile": "",
-            "title": "India 10 - year G - sec yield may ease to 7 . 1 % by December - end , 6 . 75 - 7 % by March 2027 : SBI",
-            "seendate": "20261213T164500Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/64e8d26/3363b832-b6b9-4917-8bfb-09741edf2b2d/0/ANI-20261213035445-600x315.jpg",
-            "domain": "bangladeshsun.com",
-            "language": "English",
-            "sourcecountry": "Bangladesh"
           }
         ]
       }
     },
     "96h|\"European Central Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-16T23:17:23.587601+00:00",
+      "fetched_at_utc": "2026-12-17T20:50:58.012983+00:00",
       "payload": {
         "articles": [
+          {
+            "url": "https://www.morningstar.com/news/dow-jones/202612171722/norways-central-bank-holds-key-interest-rate-keeps-options-open-for-further-hikes",
+            "url_mobile": "",
+            "title": "Norway Central Bank Holds Key Interest Rate , Keeps Options Open for Further Hikes",
+            "seendate": "20261217T100000Z",
+            "socialimage": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png",
+            "domain": "morningstar.com",
+            "language": "English",
+            "sourcecountry": "China"
+          },
           {
             "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus",
             "url_mobile": "",
@@ -597,12 +627,52 @@
             "sourcecountry": "United Arab Emirates"
           },
           {
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
+            "url_mobile": "",
+            "title": "Asian stocks rally as AI trades roar back , central banks loom",
+            "seendate": "20261217T100000Z",
+            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4266913.png",
+            "domain": "thestar.com.my",
+            "language": "English",
+            "sourcecountry": "Malaysia"
+          },
+          {
+            "url": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html",
+            "url_mobile": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html/amp",
+            "title": "Gold Silver Price : MCX \u092a\u0930 2 \u0939\u092b\u094d\u0924\u0947 \u0915\u0947 \u0928\u093f\u091a\u0932\u0947 \u0938\u094d\u0924\u0930 \u0938\u0947 \u0938\u094b\u0928\u0947 - \u091a\u093e\u0902\u0926\u0940 \u092e\u0947\u0902 \u0909\u091b\u093e\u0932 , \u0915\u094d\u092f\u093e \u0906\u0917\u0947 \u092d\u0940 \u092c\u0928\u0940 \u0930\u0939\u0947\u0917\u0940 \u0924\u0947\u091c\u0940",
+            "seendate": "20261217T100000Z",
+            "socialimage": "https://images.moneycontrol.com/static-hindinews/2026/12/goldnew.jpg",
+            "domain": "hindi.moneycontrol.com",
+            "language": "Hindi",
+            "sourcecountry": "India"
+          },
+          {
             "url": "https://taz.de/Neuer-EZB-Chef-Pablo-Hernandez-de-Cos-Er-verfolgt-einen-anderen-Ansatz-als-Lagarde/!6239094/",
             "url_mobile": "",
             "title": "Neuer EZB - Chef Pablo Hern\u00e1ndez de Cos : Er verfolgt einen anderen Ansatz als Lagarde",
             "seendate": "20261216T211500Z",
             "socialimage": "https://taz.de/picture/8930328/1200/Lagarde-Nachfolge-EZB.jpeg",
             "domain": "taz.de",
+            "language": "German",
+            "sourcecountry": "Germany"
+          },
+          {
+            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+            "url_mobile": "",
+            "title": "Marktbericht : Gute Vorgaben f\u00fcr den DAX von der Wall Street",
+            "seendate": "20261217T100000Z",
+            "socialimage": "https://images.tagesschau.de/image/61468022-1c6c-4b32-9f9b-7ac157e174af/AAABoh1_IqI/AAABnSSvrFg/16x9-big/anthropic-156.jpg",
+            "domain": "tagesschau.de",
+            "language": "German",
+            "sourcecountry": "Germany"
+          },
+          {
+            "url": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-erholt-vor-ezb-entscheid-technologie-aktien-sehr-fest-16122397",
+            "url_mobile": "",
+            "title": "M\u00c4RKTE EUROPA / Erholt vor EZB - Entscheid - Technologie - Aktien sehr fest",
+            "seendate": "20261217T100000Z",
+            "socialimage": "",
+            "domain": "finanzen.net",
             "language": "German",
             "sourcecountry": "Germany"
           },
@@ -617,16 +687,6 @@
             "sourcecountry": "Germany"
           },
           {
-            "url": "http://www.fnp.de/verbraucher/eu-beschliesst-pflicht-zur-bargeld-annahme-in-geschaeften-digitaler-euro-zr-94635986.html",
-            "url_mobile": "",
-            "title": "EU einigt sich auf Pflicht zur Bargeldannahme in Gesch\u00e4ften",
-            "seendate": "20261213T164500Z",
-            "socialimage": "",
-            "domain": "fnp.de",
-            "language": "German",
-            "sourcecountry": "Germany"
-          },
-          {
             "url": "https://www.come-on.de/politik/neue-euro-banknoten-wie-viel-bargeld-sie-fuer-notfaelle-brauchen-zr-94641180.html",
             "url_mobile": "",
             "title": "Neue Euro - Banknoten : Wie viel Bargeld Sie f\u00fcr Notf\u00e4lle brauchen",
@@ -637,16 +697,6 @@
             "sourcecountry": "Germany"
           },
           {
-            "url": "https://www.investor.bg/a/516-politika/440913-2026-ta-se-ochertava-kato-osobeno-protivorechiva-godina-za-frantsiya",
-            "url_mobile": "",
-            "title": "2026 - \u0442\u0430 \u0441\u0435 \u043e\u0447\u0435\u0440\u0442\u0430\u0432\u0430 \u043a\u0430\u0442\u043e \u043e\u0441\u043e\u0431\u0435\u043d\u043e \u043f\u0440\u043e\u0442\u0438\u0432\u043e\u0440\u0435\u0447\u0438\u0432\u0430 \u0433\u043e\u0434\u0438\u043d\u0430 \u0437\u0430 \u0424\u0440\u0430\u043d\u0446\u0438\u044f",
-            "seendate": "20261213T164500Z",
-            "socialimage": "https://www.investor.bg/media/files/resized/article/1280x720/d79/81527466e4f4187331a619c9886f0d79-448023401.jpg",
-            "domain": "investor.bg",
-            "language": "Bulgarian",
-            "sourcecountry": "Bulgaria"
-          },
-          {
             "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
             "url_mobile": "",
             "title": "Asian stocks near three - week low amid AI worries",
@@ -655,16 +705,6 @@
             "domain": "dailyliberal.com.au",
             "language": "English",
             "sourcecountry": "Australia"
-          },
-          {
-            "url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
-            "url_mobile": "",
-            "title": "Will 2027 Be the year of the global Euro ? ",
-            "seendate": "20261213T030000Z",
-            "socialimage": "https://www.interest.co.nz/sites/default/files/2026-12/euro-sculpture.jpg",
-            "domain": "interest.co.nz",
-            "language": "English",
-            "sourcecountry": "New Zealand"
           }
         ]
       }
@@ -678,7 +718,7 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:financialmarkets.bnm.gov.my": {
-      "fetched_at_utc": "2026-12-16T23:28:34.742862+00:00",
+      "fetched_at_utc": "2026-12-17T21:00:24.528202+00:00",
       "payload": {}
     },
     "7d|(\"Japan inflation\" OR \"Japan wages\" OR \"Japan GDP\")": {
@@ -686,7 +726,7 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:boj.or.jp": {
-      "fetched_at_utc": "2026-12-16T23:15:48.913626+00:00",
+      "fetched_at_utc": "2026-12-17T20:49:42.159157+00:00",
       "payload": {}
     }
   }
