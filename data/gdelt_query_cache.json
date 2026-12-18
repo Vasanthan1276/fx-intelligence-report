@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-17T21:02:51.458816+00:00",
+  "updated_at_utc": "2026-12-18T21:03:03.438543+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-17T20:42:49.796901+00:00",
+      "fetched_at_utc": "2026-12-18T20:44:27.017149+00:00",
       "payload": {
         "articles": [
           {
@@ -74,26 +74,6 @@
             "domain": "uzmanpara.milliyet.com.tr",
             "language": "Turkish",
             "sourcecountry": "Turkey"
-          },
-          {
-            "url": "https://www.riotimesonline.com/circle-usdc-brazil-office-central-bank-licence-tax-warning/",
-            "url_mobile": "",
-            "title": "Stablecoin Issuer Circle Plans Brazil Office",
-            "seendate": "20261214T174500Z",
-            "socialimage": "https://www.riotimesonline.com/wp-content/uploads/2026/12/itaim-bibi-sao-paulo-office-towers.jpg",
-            "domain": "riotimesonline.com",
-            "language": "English",
-            "sourcecountry": "Brazil"
-          },
-          {
-            "url": "https://www.riotimesonline.com/chile-economists-urge-central-bank-rate-hold-4-5-percent-december-2026/",
-            "url_mobile": "",
-            "title": "Chile Economists Urge December Rate Hold",
-            "seendate": "20261214T174500Z",
-            "socialimage": "https://www.riotimesonline.com/wp-content/uploads/2026/12/etmday-2027-parque-bicentenario-vitacura-santiago-skyline.jpg",
-            "domain": "riotimesonline.com",
-            "language": "English",
-            "sourcecountry": "Brazil"
           }
         ]
       }
@@ -234,9 +214,19 @@
       "payload": {}
     },
     "96h|\"Bank of Japan\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-16T23:15:03.677501+00:00",
+      "fetched_at_utc": "2026-12-18T20:48:42.373485+00:00",
       "payload": {
         "articles": [
+          {
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
+            "url_mobile": "",
+            "title": "Asian stocks rally as AI trades roar back , central banks loom",
+            "seendate": "20261217T100000Z",
+            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4266913.png",
+            "domain": "thestar.com.my",
+            "language": "English",
+            "sourcecountry": "Malaysia"
+          },
           {
             "url": "https://econotimes.com/SBI-Kbank-Agree-to-Test-Stablecoin-Transfers-as-BOJ-Meeting-Nears-1786594",
             "url_mobile": "",
@@ -245,26 +235,6 @@
             "socialimage": "https://f1.econotimes.com/article-media/articles/dd4cb173f5a3599eddcfdd391747f8f3e9cb82c2171c1cb1f2e29f454fac42a8.webp",
             "domain": "econotimes.com",
             "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another",
-            "url_mobile": "",
-            "title": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another",
-            "seendate": "20261213T030000Z",
-            "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/9516-10-image-106.png?h=b2b66c32&itok=o8M_FO1R",
-            "domain": "zerohedge.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "https://it.euronews.com/2026/12/14/euro-in-calo-contro-dollaro-sterlina-e-yen-mentre-i-debiti-pesano-sullue",
-            "url_mobile": "",
-            "title": "Euro in calo contro dollaro , sterlina e yen mentre i debiti pesano sullUe",
-            "seendate": "20261214T174500Z",
-            "socialimage": "https://images.euronews.com/articles/stories/10/03/35/65/1200x675_cmsv2_331c69ad-df1f-57e0-9d55-4d5fae1b8fda-10033565.jpg",
-            "domain": "it.euronews.com",
-            "language": "Italian",
             "sourcecountry": "United States"
           },
           {
@@ -285,18 +255,28 @@
       "payload": {}
     },
     "96h|(sterling OR \"British pound\") (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-16T07:55:51.786059+00:00",
+      "fetched_at_utc": "2026-12-18T20:52:32.808663+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.vozpopuli.com/internacional/los-nuevos-billetes-de-euro-tendran-motivos-de-aves-y-rios-y-comenzaran-a-circular-a-partir-de-2030.html",
-            "url_mobile": "https://www.vozpopuli.com/amp/internacional/los-nuevos-billetes-de-euro-tendran-motivos-de-aves-y-rios-y-comenzaran-a-circular-a-partir-de-2030.html",
-            "title": "Los nuevos billetes de euro tendr\u00e1n motivos de  Aves y R\u00edo y comenzar\u00e1n a circular a partir de 2030",
-            "seendate": "20261214T174500Z",
-            "socialimage": "https://cdn.vozpopuli.com/cdn/posts/4245249/imagen-nuevos-billetes-euro-2908727-1200-700.jpg",
-            "domain": "vozpopuli.com",
-            "language": "Spanish",
-            "sourcecountry": "Spain"
+            "url": "https://www.teleborsa.it/News/2026/12/17/analisi-tecnica-eur-gbp-del-16-12-2026-45_TLB-AUTO.html",
+            "url_mobile": "https://www.teleborsa.it/AMP/News/2026/12/17/analisi-tecnica-eur-gbp-del-16-12-2026-45_TLB-AUTO.html",
+            "title": "Analisi Tecnica : EUR / GBP del 16 / 12 / 2026",
+            "seendate": "20261217T100000Z",
+            "socialimage": "https://images.teleborsa.it/t/stabile/116995.t.W600.H340.M4.jpg",
+            "domain": "teleborsa.it",
+            "language": "Italian",
+            "sourcecountry": "Italy"
+          },
+          {
+            "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/dolardaki-ralli-kuresel-piyasalarda-dot-com-krizi-korkusunu-tetikledi-7723569",
+            "url_mobile": "",
+            "title": "Dolardaki ralli k\u00fcresel piyasalarda dot - com krizi korkusunu tetikledi",
+            "seendate": "20261217T100000Z",
+            "socialimage": "https://image.milimaj.com/i/milliyet/75/0x0/6b23a869f90bdab6f5c470a7.jpg",
+            "domain": "uzmanpara.milliyet.com.tr",
+            "language": "Turkish",
+            "sourcecountry": "Turkey"
           }
         ]
       }
@@ -319,7 +299,7 @@
       }
     },
     "96h|\"Australian dollar\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-17T20:54:18.175274+00:00",
+      "fetched_at_utc": "2026-12-18T20:54:15.986847+00:00",
       "payload": {
         "articles": [
           {
@@ -336,7 +316,7 @@
       }
     },
     "7d|(\"Australia inflation\" OR \"Australia jobs\" OR \"Australia GDP\")": {
-      "fetched_at_utc": "2026-12-17T20:55:48.800918+00:00",
+      "fetched_at_utc": "2026-12-18T20:55:33.444983+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:rba.gov.au": {
@@ -379,11 +359,11 @@
       }
     },
     "96h|\"Swiss National Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-17T21:02:51.458800+00:00",
+      "fetched_at_utc": "2026-12-18T21:02:21.478501+00:00",
       "payload": {}
     },
     "7d|(\"Switzerland inflation\" OR \"Swiss growth\" OR \"Switzerland GDP\")": {
-      "fetched_at_utc": "2026-12-15T13:15:28.890134+00:00",
+      "fetched_at_utc": "2026-12-18T21:03:03.438520+00:00",
       "payload": {}
     },
     "96h|\"Bank of England\" (rates OR inflation OR policy OR economy)": {
@@ -448,7 +428,7 @@
       "payload": {}
     },
     "7d|(\"Malaysia inflation\" OR \"Malaysia growth\" OR \"Malaysia GDP\")": {
-      "fetched_at_utc": "2026-12-16T08:04:15.037180+00:00",
+      "fetched_at_utc": "2026-12-18T20:59:01.567396+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:bankofengland.co.uk": {
@@ -456,7 +436,7 @@
       "payload": {}
     },
     "96h|\"Federal Reserve\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-17T20:43:28.390779+00:00",
+      "fetched_at_utc": "2026-12-18T20:44:42.678530+00:00",
       "payload": {
         "articles": [
           {
@@ -550,16 +530,6 @@
             "sourcecountry": "United States"
           },
           {
-            "url": "https://www.business-standard.com/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
-            "url_mobile": "https://www.business-standard.com/amp/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
-            "title": "Rising retail credit and weak wages pose risks to India economic rebound",
-            "seendate": "20261214T174500Z",
-            "socialimage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/17/thumb/fitandfill/1200X628/1794903231-5748.jpg",
-            "domain": "business-standard.com",
-            "language": "English",
-            "sourcecountry": "India"
-          },
-          {
             "url": "https://news3lv.com/news/nation-world/falling-gas-prices-provide-a-lift-to-consumers-in-time-for-holiday-shopping-season-retail-sales-black-friday-cyber-monday-gas-prices-inflation-economy",
             "url_mobile": "",
             "title": "Falling gas prices provide a lift to consumers in time for holiday shopping season",
@@ -578,6 +548,16 @@
             "domain": "fox11online.com",
             "language": "English",
             "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.fnnews.com/news/202612160929072363",
+            "url_mobile": "",
+            "title": "\ube44\ud2b8\ucf54\uc778 , 4 . 4\ub9cc\ub2ec\ub7ec\ub300\ub85c \ubc00\ub824 \u2026 \u7f8e \ubb3c\uac00 \uc555\ub825\uc5d0 \ud22c\uc2ec \uc704\ucd95 [ \ucf54\uc778\ube0c\ub9ac\ud551 ] ",
+            "seendate": "20261216T053000Z",
+            "socialimage": "https://image.fnnews.com/resource/media/image/2026/12/16/202612160928583697_e.jpg",
+            "domain": "fnnews.com",
+            "language": "Korean",
+            "sourcecountry": "South Korea"
           }
         ]
       }
@@ -722,7 +702,7 @@
       "payload": {}
     },
     "7d|(\"Japan inflation\" OR \"Japan wages\" OR \"Japan GDP\")": {
-      "fetched_at_utc": "2026-12-16T23:15:24.254115+00:00",
+      "fetched_at_utc": "2026-12-18T20:49:17.231303+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:boj.or.jp": {
