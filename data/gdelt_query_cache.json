@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T21:03:03.438543+00:00",
+  "updated_at_utc": "2026-12-21T23:29:05.004643+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
       "fetched_at_utc": "2026-12-18T20:44:27.017149+00:00",
@@ -210,42 +210,52 @@
       "payload": {}
     },
     "96h|\"Japanese yen\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-17T20:46:35.366944+00:00",
+      "fetched_at_utc": "2026-12-21T23:15:54.403748+00:00",
       "payload": {}
     },
     "96h|\"Bank of Japan\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-18T20:48:42.373485+00:00",
+      "fetched_at_utc": "2026-12-21T23:16:29.261470+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
+            "url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982",
             "url_mobile": "",
-            "title": "Asian stocks rally as AI trades roar back , central banks loom",
-            "seendate": "20261217T100000Z",
-            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4266913.png",
-            "domain": "thestar.com.my",
+            "title": "Forex Today 21 / 12 : Dollar Holds Near 21 - Month High",
+            "seendate": "20261221T131500Z",
+            "socialimage": "",
+            "domain": "dailyforex.com",
             "language": "English",
-            "sourcecountry": "Malaysia"
+            "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://econotimes.com/SBI-Kbank-Agree-to-Test-Stablecoin-Transfers-as-BOJ-Meeting-Nears-1786594",
+            "url": "https://ameblo.jp/chainatrade/entry-12987702024.html",
+            "url_mobile": "http://m.ameba.jp/m/blogArticle.do?guid=ON =chainatrade d=12987702024",
+            "title": " \u3010 \u91d1\u5229\u4e0a\u6607 \u3011 12\u6708\u304b\u3089\u5909\u308f\u308b\u4f4f\u5b85\u30ed\u30fc\u30f3 \u77e5\u3063\u3066\u304a\u304f\u3079\u304d3\u3064\u306e\u30dd\u30a4\u30f3\u30c8",
+            "seendate": "20261220T121500Z",
+            "socialimage": "https://stat.ameba.jp/user_images/20261217/06/chainatrade/19/85/j/o1792134415852548835.jpg?cax=1280-720",
+            "domain": "ameblo.jp",
+            "language": "Japanese",
+            "sourcecountry": "Japan"
+          },
+          {
+            "url": "https://www.2news.com/news/national/us-futures-climb-following-last-weeks-blistering-pace/article_21b12ce6-ed68-5378-b53b-6b530e558e21.html",
             "url_mobile": "",
-            "title": "SBI , Kbank Agree to Test Stablecoin Transfers as BOJ Meeting Nears",
-            "seendate": "20261215T033000Z",
-            "socialimage": "https://f1.econotimes.com/article-media/articles/dd4cb173f5a3599eddcfdd391747f8f3e9cb82c2171c1cb1f2e29f454fac42a8.webp",
-            "domain": "econotimes.com",
+            "title": "US futures climb following last week blistering pace",
+            "seendate": "20261221T131500Z",
+            "socialimage": "https://bloximages.newyork1.vip.townnews.com/2news.com/content/tncms/assets/v3/editorial/1/14/1144104d-2e2b-5104-8063-8e54231c941e/6b28b7779c1c8.image.jpg?crop=1763%2C926%2C0%2C124",
+            "domain": "2news.com",
+            "language": "English",
+            "sourcecountry": ""
+          },
+          {
+            "url": "http://www.reflector.com/news/national/us-futures-climb-following-last-weeks-blistering-pace/article_e39ffa9d-9412-59df-a2e3-0e1ff7a52a4d.html",
+            "url_mobile": "",
+            "title": "US futures climb following last week blistering pace",
+            "seendate": "20261221T131500Z",
+            "socialimage": "https://bloximages.newyork1.vip.townnews.com/reflector.com/content/tncms/assets/v3/editorial/4/53/4533da0a-170a-5007-9c02-13fce1609008/6b28ba2512b40.image.jpg?crop=1763%2C926%2C0%2C124",
+            "domain": "reflector.com",
             "language": "English",
             "sourcecountry": "United States"
-          },
-          {
-            "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
-            "url_mobile": "",
-            "title": "Asian stocks near three - week low amid AI worries",
-            "seendate": "20261215T043000Z",
-            "socialimage": "https://www.dailyliberal.com.au/images/transform/v1/crop/frm/silverstone-feed-data/1e013dcb-26f6-48e0-a0c6-646399c9d702.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-            "domain": "dailyliberal.com.au",
-            "language": "English",
-            "sourcecountry": "Australia"
           }
         ]
       }
@@ -255,28 +265,18 @@
       "payload": {}
     },
     "96h|(sterling OR \"British pound\") (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-18T20:52:32.808663+00:00",
+      "fetched_at_utc": "2026-12-21T23:19:29.273782+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.teleborsa.it/News/2026/12/17/analisi-tecnica-eur-gbp-del-16-12-2026-45_TLB-AUTO.html",
-            "url_mobile": "https://www.teleborsa.it/AMP/News/2026/12/17/analisi-tecnica-eur-gbp-del-16-12-2026-45_TLB-AUTO.html",
-            "title": "Analisi Tecnica : EUR / GBP del 16 / 12 / 2026",
-            "seendate": "20261217T100000Z",
-            "socialimage": "https://images.teleborsa.it/t/stabile/116995.t.W600.H340.M4.jpg",
-            "domain": "teleborsa.it",
-            "language": "Italian",
-            "sourcecountry": "Italy"
-          },
-          {
-            "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/dolardaki-ralli-kuresel-piyasalarda-dot-com-krizi-korkusunu-tetikledi-7723569",
+            "url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982",
             "url_mobile": "",
-            "title": "Dolardaki ralli k\u00fcresel piyasalarda dot - com krizi korkusunu tetikledi",
-            "seendate": "20261217T100000Z",
-            "socialimage": "https://image.milimaj.com/i/milliyet/75/0x0/6b23a869f90bdab6f5c470a7.jpg",
-            "domain": "uzmanpara.milliyet.com.tr",
-            "language": "Turkish",
-            "sourcecountry": "Turkey"
+            "title": "Forex Today 21 / 12 : Dollar Holds Near 21 - Month High",
+            "seendate": "20261221T131500Z",
+            "socialimage": "",
+            "domain": "dailyforex.com",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
           }
         ]
       }
@@ -316,11 +316,11 @@
       }
     },
     "7d|(\"Australia inflation\" OR \"Australia jobs\" OR \"Australia GDP\")": {
-      "fetched_at_utc": "2026-12-18T20:55:33.444983+00:00",
+      "fetched_at_utc": "2026-12-21T23:21:36.642441+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:rba.gov.au": {
-      "fetched_at_utc": "2026-12-17T20:56:47.611327+00:00",
+      "fetched_at_utc": "2026-12-21T23:21:54.762524+00:00",
       "payload": {}
     },
     "96h|\"Malaysian ringgit\" (forex OR currency OR \"exchange rate\")": {
@@ -359,7 +359,7 @@
       }
     },
     "96h|\"Swiss National Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-18T21:02:21.478501+00:00",
+      "fetched_at_utc": "2026-12-21T23:27:09.459715+00:00",
       "payload": {}
     },
     "7d|(\"Switzerland inflation\" OR \"Swiss growth\" OR \"Switzerland GDP\")": {
@@ -367,68 +367,28 @@
       "payload": {}
     },
     "96h|\"Bank of England\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-15T13:05:27.171532+00:00",
+      "fetched_at_utc": "2026-12-21T23:19:45.089131+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus",
+            "url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982",
             "url_mobile": "",
-            "title": "Gold muted as rate hike bets weigh ; US inflation report in focus",
-            "seendate": "20261215T043000Z",
-            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/8a81b8c01359256fcc977a22a3e8c5e66098f6edcf37211ea3a9d712be1ad128?t=og&f=webp",
-            "domain": "businesstimes.com.sg",
+            "title": "Forex Today 21 / 12 : Dollar Holds Near 21 - Month High",
+            "seendate": "20261221T131500Z",
+            "socialimage": "",
+            "domain": "dailyforex.com",
             "language": "English",
-            "sourcecountry": "Singapore"
-          },
-          {
-            "url": "https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another",
-            "url_mobile": "",
-            "title": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another",
-            "seendate": "20261213T030000Z",
-            "socialimage": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/9516-10-image-106.png?h=b2b66c32&itok=o8M_FO1R",
-            "domain": "zerohedge.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "https://it.euronews.com/2026/12/14/euro-in-calo-contro-dollaro-sterlina-e-yen-mentre-i-debiti-pesano-sullue",
-            "url_mobile": "",
-            "title": "Euro in calo contro dollaro , sterlina e yen mentre i debiti pesano sullUe",
-            "seendate": "20261214T174500Z",
-            "socialimage": "https://images.euronews.com/articles/stories/10/03/35/65/1200x675_cmsv2_331c69ad-df1f-57e0-9d55-4d5fae1b8fda-10033565.jpg",
-            "domain": "it.euronews.com",
-            "language": "Italian",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
-            "url_mobile": "",
-            "title": "Asian stocks near three - week low amid AI worries",
-            "seendate": "20261215T043000Z",
-            "socialimage": "https://www.dailyliberal.com.au/images/transform/v1/crop/frm/silverstone-feed-data/1e013dcb-26f6-48e0-a0c6-646399c9d702.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-            "domain": "dailyliberal.com.au",
-            "language": "English",
-            "sourcecountry": "Australia"
-          },
-          {
-            "url": "https://buenosairesherald.com/politics/milei-to-meet-andy-burnham-in-g20-summit-amid-tensions-over-malvinas",
-            "url_mobile": "https://buenosairesherald.com/politics/milei-to-meet-andy-burnham-in-g20-summit-amid-tensions-over-malvinas/amp/",
-            "title": "Milei to meet Andy Burnham in G20 summit amid tensions over Malvinas",
-            "seendate": "20261214T174500Z",
-            "socialimage": "https://buenosairesherald.com/wp-content/uploads/2026/12/Andy-Burnham-Javier-Milei.jpg",
-            "domain": "buenosairesherald.com",
-            "language": "English",
-            "sourcecountry": "Argentina"
+            "sourcecountry": "United Kingdom"
           }
         ]
       }
     },
     "96h|\"Reserve Bank of Australia\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-16T23:23:53.844141+00:00",
+      "fetched_at_utc": "2026-12-21T23:21:20.851021+00:00",
       "payload": {}
     },
     "7d|(\"Malaysia inflation\" OR \"Malaysia growth\" OR \"Malaysia GDP\")": {
-      "fetched_at_utc": "2026-12-18T20:59:01.567396+00:00",
+      "fetched_at_utc": "2026-12-21T23:24:44.099041+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:bankofengland.co.uk": {
@@ -563,128 +523,28 @@
       }
     },
     "96h|\"European Central Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-17T20:50:58.012983+00:00",
+      "fetched_at_utc": "2026-12-21T23:18:55.491654+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.morningstar.com/news/dow-jones/202612171722/norways-central-bank-holds-key-interest-rate-keeps-options-open-for-further-hikes",
+            "url": "https://naslovi.net/2026-12-20/nin/rate-stambenih-kredita-mogle-bi-da-porastu-i-do-40-evra-mesecno-evo-ko-ce-najvise-biti-pogodjen/42765813",
             "url_mobile": "",
-            "title": "Norway Central Bank Holds Key Interest Rate , Keeps Options Open for Further Hikes",
-            "seendate": "20261217T100000Z",
-            "socialimage": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png",
-            "domain": "morningstar.com",
+            "title": "Rate stambenih kredita mogle bi da porastu i do 40 evra mese\u010dno , evo ko \u0107e najvi\u0161e biti pogo\u0111en",
+            "seendate": "20261220T121500Z",
+            "socialimage": "https://www.nin.rs/data/images/2026-07-22/122218_exclusive-sales-weekend-190622-ringier-foto-milan-ilic095_og.JPG",
+            "domain": "naslovi.net",
+            "language": "Serbian",
+            "sourcecountry": "Serbia"
+          },
+          {
+            "url": "https://www.ft.lk/columns/Uncontrolled-super-technology-Arthur-C-Clarke-s-warning-in-1968-creating-real-threat-in-2026/4-801812",
+            "url_mobile": "",
+            "title": "Uncontrolled super technology : Arthur C . Clarke warning in 1968 creating real threat in 2026",
+            "seendate": "20261221T061500Z",
+            "socialimage": "https://bmkltsly13vb.compat.objectstorage.ap-mumbai-1.oraclecloud.com/cdn.ft.lk/assets/uploads/image_24cff10e05.jpg",
+            "domain": "ft.lk",
             "language": "English",
-            "sourcecountry": "China"
-          },
-          {
-            "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus",
-            "url_mobile": "",
-            "title": "Gold muted as rate hike bets weigh ; US inflation report in focus",
-            "seendate": "20261215T043000Z",
-            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/8a81b8c01359256fcc977a22a3e8c5e66098f6edcf37211ea3a9d712be1ad128?t=og&f=webp",
-            "domain": "businesstimes.com.sg",
-            "language": "English",
-            "sourcecountry": "Singapore"
-          },
-          {
-            "url": "https://www.business-standard.com/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
-            "url_mobile": "https://www.business-standard.com/amp/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
-            "title": "Rising retail credit and weak wages pose risks to India economic rebound",
-            "seendate": "20261214T174500Z",
-            "socialimage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/17/thumb/fitandfill/1200X628/1794903231-5748.jpg",
-            "domain": "business-standard.com",
-            "language": "English",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.albayan.ae/economy/business/world-economy/1571835",
-            "url_mobile": "",
-            "title": "\u0645\u0624\u0634\u0631 \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0628\u0623\u0639\u0644\u0649 \u0645\u0633\u062a\u0648\u0649 \u0641\u064a 21 \u0634\u0647\u0631\u0627\u064b",
-            "seendate": "20261214T174500Z",
-            "socialimage": "https://www.albayan.ae/assets/images/2026/12/14/5458099.jpg",
-            "domain": "albayan.ae",
-            "language": "Arabic",
-            "sourcecountry": "United Arab Emirates"
-          },
-          {
-            "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
-            "url_mobile": "",
-            "title": "Asian stocks rally as AI trades roar back , central banks loom",
-            "seendate": "20261217T100000Z",
-            "socialimage": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4266913.png",
-            "domain": "thestar.com.my",
-            "language": "English",
-            "sourcecountry": "Malaysia"
-          },
-          {
-            "url": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html",
-            "url_mobile": "https://hindi.moneycontrol.com/news/your-money/gold-and-silver-prices-gold-and-silver-rebound-from-2-week-lows-on-mcx-will-the-upward-trend-continu-2488646.html/amp",
-            "title": "Gold Silver Price : MCX \u092a\u0930 2 \u0939\u092b\u094d\u0924\u0947 \u0915\u0947 \u0928\u093f\u091a\u0932\u0947 \u0938\u094d\u0924\u0930 \u0938\u0947 \u0938\u094b\u0928\u0947 - \u091a\u093e\u0902\u0926\u0940 \u092e\u0947\u0902 \u0909\u091b\u093e\u0932 , \u0915\u094d\u092f\u093e \u0906\u0917\u0947 \u092d\u0940 \u092c\u0928\u0940 \u0930\u0939\u0947\u0917\u0940 \u0924\u0947\u091c\u0940",
-            "seendate": "20261217T100000Z",
-            "socialimage": "https://images.moneycontrol.com/static-hindinews/2026/12/goldnew.jpg",
-            "domain": "hindi.moneycontrol.com",
-            "language": "Hindi",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://taz.de/Neuer-EZB-Chef-Pablo-Hernandez-de-Cos-Er-verfolgt-einen-anderen-Ansatz-als-Lagarde/!6239094/",
-            "url_mobile": "",
-            "title": "Neuer EZB - Chef Pablo Hern\u00e1ndez de Cos : Er verfolgt einen anderen Ansatz als Lagarde",
-            "seendate": "20261216T211500Z",
-            "socialimage": "https://taz.de/picture/8930328/1200/Lagarde-Nachfolge-EZB.jpeg",
-            "domain": "taz.de",
-            "language": "German",
-            "sourcecountry": "Germany"
-          },
-          {
-            "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
-            "url_mobile": "",
-            "title": "Marktbericht : Gute Vorgaben f\u00fcr den DAX von der Wall Street",
-            "seendate": "20261217T100000Z",
-            "socialimage": "https://images.tagesschau.de/image/61468022-1c6c-4b32-9f9b-7ac157e174af/AAABoh1_IqI/AAABnSSvrFg/16x9-big/anthropic-156.jpg",
-            "domain": "tagesschau.de",
-            "language": "German",
-            "sourcecountry": "Germany"
-          },
-          {
-            "url": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-erholt-vor-ezb-entscheid-technologie-aktien-sehr-fest-16122397",
-            "url_mobile": "",
-            "title": "M\u00c4RKTE EUROPA / Erholt vor EZB - Entscheid - Technologie - Aktien sehr fest",
-            "seendate": "20261217T100000Z",
-            "socialimage": "",
-            "domain": "finanzen.net",
-            "language": "German",
-            "sourcecountry": "Germany"
-          },
-          {
-            "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70383277-roundup-aktien-europa-schluss-stagnation-warten-auf-zinssignale-der-ezb-016.htm",
-            "url_mobile": "",
-            "title": "ROUNDUP / Aktien Europa Schluss : Stagnation - Warten auf Zinssignale der EZB",
-            "seendate": "20261214T174500Z",
-            "socialimage": "https://www.finanznachrichten.de/chart-astrazeneca-plc-aktie-intraday-tradegate.png",
-            "domain": "finanznachrichten.de",
-            "language": "German",
-            "sourcecountry": "Germany"
-          },
-          {
-            "url": "https://www.come-on.de/politik/neue-euro-banknoten-wie-viel-bargeld-sie-fuer-notfaelle-brauchen-zr-94641180.html",
-            "url_mobile": "",
-            "title": "Neue Euro - Banknoten : Wie viel Bargeld Sie f\u00fcr Notf\u00e4lle brauchen",
-            "seendate": "20261216T073000Z",
-            "socialimage": "https://www.come-on.de/asset/praesentation-des-neue-designs-fuer-euro-banknoten-der-europaeischen-zentralbank-gm4fb3faadq015i6hq8ekon.webp",
-            "domain": "come-on.de",
-            "language": "German",
-            "sourcecountry": "Germany"
-          },
-          {
-            "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
-            "url_mobile": "",
-            "title": "Asian stocks near three - week low amid AI worries",
-            "seendate": "20261215T043000Z",
-            "socialimage": "https://www.dailyliberal.com.au/images/transform/v1/crop/frm/silverstone-feed-data/1e013dcb-26f6-48e0-a0c6-646399c9d702.jpg/r0_90_800_510_w1200_h630_fmax.jpg",
-            "domain": "dailyliberal.com.au",
-            "language": "English",
-            "sourcecountry": "Australia"
+            "sourcecountry": "Sri Lanka"
           }
         ]
       }
@@ -694,7 +554,7 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:snb.ch": {
-      "fetched_at_utc": "2026-12-10T06:42:40.776598+00:00",
+      "fetched_at_utc": "2026-12-21T23:29:05.004619+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:financialmarkets.bnm.gov.my": {
@@ -702,8 +562,21 @@
       "payload": {}
     },
     "7d|(\"Japan inflation\" OR \"Japan wages\" OR \"Japan GDP\")": {
-      "fetched_at_utc": "2026-12-18T20:49:17.231303+00:00",
-      "payload": {}
+      "fetched_at_utc": "2026-12-21T23:17:34.090677+00:00",
+      "payload": {
+        "articles": [
+          {
+            "url": "https://news.ustv.com.tw/newsdetail/20261221A089",
+            "url_mobile": "",
+            "title": "\u65e5\u9280\u5347\u606f\u96e3\u6551\u532f ! \u65e5\u5713\u76e4\u4f4e\u63a2162\u903c40\u5e74\u4f4e\u9ede | \u91d1\u878d",
+            "seendate": "20261221T131500Z",
+            "socialimage": "https://cdn.ustv.com.tw/new_newsimg/20261221/A089/20261221A089_180806.jpg",
+            "domain": "news.ustv.com.tw",
+            "language": "Chinese",
+            "sourcecountry": "Taiwan"
+          }
+        ]
+      }
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:boj.or.jp": {
       "fetched_at_utc": "2026-12-17T20:49:42.159157+00:00",
