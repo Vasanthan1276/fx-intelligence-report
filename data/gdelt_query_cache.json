@@ -1,79 +1,129 @@
 {
-  "updated_at_utc": "2026-12-21T23:29:05.004643+00:00",
+  "updated_at_utc": "2026-12-22T21:56:56.698720+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-18T20:44:27.017149+00:00",
+      "fetched_at_utc": "2026-12-22T21:38:45.886401+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821017.ece",
-            "url_mobile": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821017.ece/amp/",
-            "title": "Rupee falls by 11 paise to 92 . 10 against US dollar in early trade",
-            "seendate": "20261216T073000Z",
-            "socialimage": "https://bl-i.thgim.com/public/incoming/p45av4/article71821028.ece/alternates/LANDSCAPE_1200/iStock-908401242%203.jpg",
-            "domain": "thehindubusinessline.com",
+            "url": "https://economictimes.indiatimes.com/nri/invest/rupees-recent-rebound-could-give-international-travellers-a-rs-25000-breather/articleshow/136911676.cms",
+            "url_mobile": "https://m.economictimes.com/nri/invest/rupees-recent-rebound-could-give-international-travellers-a-rs-25000-breather/amp_articleshow/136911676.cms",
+            "title": "Rupee recent rebound could give international travellers a Rs 25 , 000 breather",
+            "seendate": "20261221T061500Z",
+            "socialimage": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-229102,resizemode-75,msid-136911676/nri/invest/rupees-recent-rebound-could-give-international-travellers-a-rs-25000-breather.jpg",
+            "domain": "economictimes.indiatimes.com",
             "language": "English",
             "sourcecountry": "India"
           },
           {
-            "url": "https://www.boerse-online.de/dpa-afx/devisen-eurokurs-geraet-staerker-unter-druck-573558.html",
+            "url": "https://www.finanzen.ch/nachrichten/devisen/eurokurs-gemeinschaftswahrung-gewinnt-vor-weihnachten-etwas-an-boden-1036848956",
             "url_mobile": "",
-            "title": "B\u00d6RSE ONLINE : B\u00f6rsennachrichten & Aktienanalysen",
-            "seendate": "20261216T211500Z",
-            "socialimage": "",
-            "domain": "boerse-online.de",
+            "title": "Eurokurs : Gemeinschaftsw\u00e4hrung gewinnt vor Weihnachten etwas an Boden",
+            "seendate": "20261221T131500Z",
+            "socialimage": "https://images.finanzen.ch/images/content/blob/own-20-1795727327364-bze9tcrb8-660x303__GZ2uANJbmMeR_660x303.jpg",
+            "domain": "finanzen.ch",
             "language": "German",
-            "sourcecountry": "Germany"
+            "sourcecountry": "Switzerland"
           },
           {
-            "url": "https://www.ghanamma.com/2026/12/16/cedi-depreciation-to-push-up-petrol-lpg-prices-despite-lower-global-product-costs-7/",
+            "url": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html",
+            "url_mobile": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html/amp",
+            "title": "Currency Check | Rupee opens marginally lower at 92 . 43 per dollar ; Asian peers mixed",
+            "seendate": "20261222T040000Z",
+            "socialimage": "https://images.moneycontrol.com/static-mcnews/2026/08/20260824104219_rupeertr1.jpg",
+            "domain": "moneycontrol.com",
+            "language": "English",
+            "sourcecountry": "India"
+          },
+          {
+            "url": "https://www.businesstimes.com.sg/international/asean/will-south-east-asias-currencies-find-relief-2027-after-bruising-year-under-greenbacks-heat",
             "url_mobile": "",
-            "title": "Cedi depreciation to push up petrol , LPG prices despite lower global product costs \u2013 Ghanamma . com",
-            "seendate": "20261216T073000Z",
+            "title": "Will South - east Asia currencies find relief in 2027 after bruising year under greenback heat ? ",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/442475958e7e58c65818a6580011dd11548a2d06734154d8d3c516561557d60b?t=og&f=webp",
+            "domain": "businesstimes.com.sg",
+            "language": "English",
+            "sourcecountry": "Singapore"
+          },
+          {
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/ringgit-opens-higher-against-us-dollar-on-sustained-demand",
+            "url_mobile": "",
+            "title": "Ringgit opens higher against US dollar on sustained demand",
+            "seendate": "20261222T040000Z",
+            "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/14ac9f2a-ringgit.webp",
+            "domain": "freemalaysiatoday.com",
+            "language": "English",
+            "sourcecountry": "Malaysia"
+          },
+          {
+            "url": "http://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
+            "url_mobile": "",
+            "title": "Analysis : Stuck at the top : Indonesia inflexible airfares - Academia",
+            "seendate": "20261219T010000Z",
+            "socialimage": "https://img.jakpost.net/c/2026/12/18/2026_12_18_182735_1797587630._large.jpg",
+            "domain": "thejakartapost.com",
+            "language": "English",
+            "sourcecountry": "Indonesia"
+          },
+          {
+            "url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982",
+            "url_mobile": "",
+            "title": "Forex Today 21 / 12 : Dollar Holds Near 21 - Month High",
+            "seendate": "20261221T131500Z",
             "socialimage": "",
-            "domain": "ghanamma.com",
+            "domain": "dailyforex.com",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
+          },
+          {
+            "url": "https://thestatesmanonline.com/purc-increases-electricity-and-water-tariffs-for-early-2027/",
+            "url_mobile": "",
+            "title": "PURC increases electricity and water tariffs for early 2027 \u2013 The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+            "seendate": "20261222T181500Z",
+            "socialimage": "https://thestatesmanonline.com/wp-content/uploads/2026/12/1-491.jpg",
+            "domain": "thestatesmanonline.com",
             "language": "English",
             "sourcecountry": "Ghana"
           },
           {
-            "url": "https://pmnewsnigeria.com/2026/12/15/naira-struggles-as-dollar-hits-%E2%82%A61534-on-black-market/",
+            "url": "https://www.makeuseof.com/i-set-windows-firewall-to-block-every-app-heres-what-broke/",
             "url_mobile": "",
-            "title": "Naira struggles as dollar hits \u20a61 , 534 on black market",
-            "seendate": "20261215T114500Z",
-            "socialimage": "https://cdn.pmnewsnigeria.com/wp-content/uploads/2026/07/IMG_20260728_114135.jpg",
-            "domain": "pmnewsnigeria.com",
+            "title": "I set Windows Firewall to block every app from the internet by default , and here what broke",
+            "seendate": "20261222T040000Z",
+            "socialimage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-firewall-block-outbound-apps-hero.jpg?&fit=crop",
+            "domain": "makeuseof.com",
             "language": "English",
-            "sourcecountry": "Nigeria"
+            "sourcecountry": "United States"
           },
           {
-            "url": "https://www.business-standard.com/markets/news/rupee-hits-9-month-high-opens-at-92-dollar-after-india-us-trade-deal-126121500205_1.html",
-            "url_mobile": "https://www.business-standard.com/amp/markets/news/rupee-hits-9-month-high-opens-at-92-dollar-after-india-us-trade-deal-126121500205_1.html",
-            "title": "Rupee opens 19 paise stronger against greenback after India - US trade deal",
-            "seendate": "20261215T043000Z",
-            "socialimage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/20/thumb/fitandfill/1200X628/1795198169-3004.jpg",
-            "domain": "business-standard.com",
-            "language": "English",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
+            "url": "https://www.finanzen.net/nachricht/zertifikate/werbung-wallet-hacks-quanten-alarm-kursrutsch-was-anleger-jetzt-ueber-bitcoin-etps-wissen-sollten-16127194",
             "url_mobile": "",
-            "title": "TSMC , Taiwan Bull Case For 2032 \u2013 NextBigFuture . com",
-            "seendate": "20261216T053000Z",
+            "title": "Wallet - Hacks , Quanten - Alarm , Kursrutsch : Was Anleger jetzt \u00fcber Bitcoin - ETPs wissen sollten",
+            "seendate": "20261222T063000Z",
             "socialimage": "",
-            "domain": "nextbigfuture.com",
-            "language": "English",
-            "sourcecountry": "China"
+            "domain": "finanzen.net",
+            "language": "German",
+            "sourcecountry": "Germany"
           },
           {
-            "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/dolardaki-ralli-kuresel-piyasalarda-dot-com-krizi-korkusunu-tetikledi-7723569",
+            "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70434964-pressespiegel-unternehmen-mercedes-diehl-tk-elevator-openai-deutz-sparkasse-gelsenkirchen-015.htm",
             "url_mobile": "",
-            "title": "Dolardaki ralli k\u00fcresel piyasalarda dot - com krizi korkusunu tetikledi",
-            "seendate": "20261217T100000Z",
-            "socialimage": "https://image.milimaj.com/i/milliyet/75/0x0/6b23a869f90bdab6f5c470a7.jpg",
-            "domain": "uzmanpara.milliyet.com.tr",
-            "language": "Turkish",
-            "sourcecountry": "Turkey"
+            "title": "PRESSESPIEGEL / Unternehmen : MERCEDES , DIEHL / TK ELEVATOR , OPENAI , DEUTZ , SPARKASSE GELSENKIRCHEN",
+            "seendate": "20261221T061500Z",
+            "socialimage": "https://www.finanznachrichten.de/chart-deutz-ag-aktie-intraday-xetra.png",
+            "domain": "finanznachrichten.de",
+            "language": "German",
+            "sourcecountry": "Germany"
+          },
+          {
+            "url": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us/",
+            "url_mobile": "",
+            "title": "European stocks close higher as AI and chip stocks move lower in the US",
+            "seendate": "20261222T181500Z",
+            "socialimage": "https://investinglive.com/cms/media/Processed/Categories/featured/Europe%20stocks%20higher%20US%20lower-featured-1797959333-featured-1797959420.jpg?&format=webp",
+            "domain": "investinglive.com",
+            "language": "English",
+            "sourcecountry": ""
           }
         ]
       }
@@ -316,7 +366,7 @@
       }
     },
     "7d|(\"Australia inflation\" OR \"Australia jobs\" OR \"Australia GDP\")": {
-      "fetched_at_utc": "2026-12-21T23:21:36.642441+00:00",
+      "fetched_at_utc": "2026-12-22T21:48:45.583901+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:rba.gov.au": {
@@ -367,7 +417,7 @@
       "payload": {}
     },
     "96h|\"Bank of England\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-21T23:19:45.089131+00:00",
+      "fetched_at_utc": "2026-12-22T21:46:11.168731+00:00",
       "payload": {
         "articles": [
           {
@@ -379,6 +429,26 @@
             "domain": "dailyforex.com",
             "language": "English",
             "sourcecountry": "United Kingdom"
+          },
+          {
+            "url": "https://www.aol.co.uk/articles/barclays-sees-return-tracker-mortgage-000100000.html",
+            "url_mobile": "",
+            "title": "Barclays sees  return  of the tracker mortgage in 2026",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://hermes.media.static.aol.com/media/2026/12/22/06e6b200-e38a-3a84-80b6-67bcccfcaa0f/be8da68b-d675-4542-9953-6c4dd14e770e.jpg",
+            "domain": "aol.co.uk",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
+          },
+          {
+            "url": "https://www.thenationalnews.com/news/uk/2026/12/22/uk-sanctions-push-second-iranian-bank-to-brink-of-collapse/",
+            "url_mobile": "",
+            "title": "UK sanctions push second Iranian bank to brink of collapse",
+            "seendate": "20261222T181500Z",
+            "socialimage": "https://www.thenationalnews.com/resizer/v2/OFJIJ33HZJC3TMFE2HMZ7S2R7E.jpg?auth=9e0c34bf0fdf79e1e400c7837b78aaa2ce2ed4d0f076b76a15a1b1a5da6062ff&focal=3509%2C1842",
+            "domain": "thenationalnews.com",
+            "language": "English",
+            "sourcecountry": ""
           }
         ]
       }
@@ -396,128 +466,128 @@
       "payload": {}
     },
     "96h|\"Federal Reserve\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-18T20:44:42.678530+00:00",
+      "fetched_at_utc": "2026-12-22T21:39:24.301729+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.fnnews.com/news/202612161108365109",
+            "url": "https://n.yam.com/Article/20261222826083",
             "url_mobile": "",
-            "title": "\u7f8e\ub274\uc695 \uc5f0\uc740 \ucd1d\uc7ac  AI\u767c \ubb3c\uac00 \uc555\ubc15 \uc9c0\uc18d \u2026 \ub0b4\ub144 \ucd94\uac00 \uae34\ucd95 \uc9c0\uc9c0",
-            "seendate": "20261216T053000Z",
-            "socialimage": "https://image.fnnews.com/resource/media/image/2026/12/16/202612161108217117_e.jpg",
-            "domain": "fnnews.com",
+            "title": "\u806f\u6e96\u67031\u6708\u5347\u606f\u6a5f\u7387\u7834\u516b\u6210 \u7f8e\u5143\u6f32\u52e2\u9031\u4e00\u66ab\u6b47\u5fae\u8dcc",
+            "seendate": "20261221T233000Z",
+            "socialimage": "https://ni.yam.com/20261222/d07ec9ab-06e4-4bb7-b643-52ade529f726-4b878341b39b8fb2.webp",
+            "domain": "n.yam.com",
+            "language": "Chinese",
+            "sourcecountry": "Taiwan"
+          },
+          {
+            "url": "https://www.newspim.com/news/view/20261222000036",
+            "url_mobile": "https://m.newspim.com/news/view/20261222000036",
+            "title": " [ \uae08 / \uc720\uac00 ] \uc911\ub3d9 \uacf5\uaca9 \uc8fc\uc2dc\ud558\uba70 \uc720\uac00 \uc0c1\uc2b9 \u2026 \u7f8e \uae08\ub9ac \uc778\uc0c1 \uc804\ub9dd\uc5d0 \uae08\uac12 3\uc8fc \ub9cc\uc5d0 \ucd5c\uc800",
+            "seendate": "20261221T231500Z",
+            "socialimage": "https://img.newspim.com/news/2026/12/22/2612220548096400_468_tc.jpg",
+            "domain": "newspim.com",
             "language": "Korean",
             "sourcecountry": "South Korea"
           },
           {
-            "url": "https://www.suryaa.com/telugu-news/business/janavarilone-phed-chivari-vaddee-retu-pempu-goldman-shaaks-amchanaa-maarpu",
-            "url_mobile": "https://www.suryaa.com/amp/business/janavarilone-phed-chivari-vaddee-retu-pempu-goldman-shaaks-amchanaa-maarpu",
-            "title": "\u0c1c\u0c28\u0c35\u0c30\u0c3f\u0c32\u0c4b\u0c28\u0c47 \u0c2b\u0c46\u0c21\u0c4d \u0c1a\u0c3f\u0c35\u0c30\u0c3f \u0c35\u0c21\u0c4d\u0c21\u0c40 \u0c30\u0c47\u0c1f\u0c41 \u0c2a\u0c46\u0c02\u0c2a\u0c41 \u0c17\u0c4b\u0c32\u0c4d\u0c21\u0c4d\u200c\u0c2e\u0c28\u0c4d \u0c36\u0c3e\u0c15\u0c4d\u0c38\u0c4d \u0c05\u0c02\u0c1a\u0c28\u0c3e \u0c2e\u0c3e\u0c30\u0c4d\u0c2a\u0c41",
-            "seendate": "20261216T053000Z",
-            "socialimage": "https://suryaa.com/cms/postImages/2026-12-16/1797397559_15_16x9.jpg",
-            "domain": "suryaa.com",
-            "language": "Telugu",
-            "sourcecountry": "India"
+            "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
+            "url_mobile": "",
+            "title": "Gold rises on softer greenback ahead of key US inflation data",
+            "seendate": "20261221T061500Z",
+            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/3b690a6594aefc71a098c8ebe6182c829634d21efb93790f22e5ad731bc82050?t=og&f=webp",
+            "domain": "businesstimes.com.sg",
+            "language": "English",
+            "sourcecountry": "Singapore"
           },
           {
-            "url": "https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/",
+            "url": "https://www.fool.com/investing/2026/12/22/fed-rate-hikes-could-rattle-stocks-in-2027-heres-what-history-says-investors-should-do/?source=iedfolrf0000001",
             "url_mobile": "",
-            "title": "Underlying U . S . producer prices rise as energy shock lingers",
-            "seendate": "20261216T053000Z",
-            "socialimage": "https://thumb.spokesman.com/IofTkRvIiPEWwvfpauA37tSv1r4=/2400x1260/smart/media.spokesman.com/photos/2026/12/15/67f6bba815ad8.hires.jpg",
-            "domain": "spokesman.com",
+            "title": "Fed Rate Hikes Could Rattle Stocks in 2027 . Here What History Says Investors Should Do . ",
+            "seendate": "20261222T181500Z",
+            "socialimage": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/d9e9eebd71f9634c897f2f680e51b76ff298a917-2047x1365.jpg",
+            "domain": "fool.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "https://tribune.com.pk/story/2645922/rupee-holds-firm-as-12b-lands-in-sbp",
+            "url": "https://www.bostonherald.com/2026/12/22/us-consumer-confidence-inflaction-jobs/",
             "url_mobile": "",
-            "title": "Rupee holds firm as $1 . 2b lands in SBP",
-            "seendate": "20261217T100000Z",
-            "socialimage": "https://i.tribune.com.pk/media/images/755992-Money-1409471569/755992-Money-1409471569-640x480.webp",
-            "domain": "tribune.com.pk",
-            "language": "English",
-            "sourcecountry": "Pakistan"
-          },
-          {
-            "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
-            "url_mobile": "https://www.businesstoday.in/amp/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
-            "title": "Gold , silver slide as Fed rate hike bets hit bullion ; 82 % odds of January hike",
-            "seendate": "20261216T053000Z",
-            "socialimage": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b22112ee70b4-on-the-mcx--gold-could-test-1-24-500-1-25-000-per-10-grams-before-recovering-towards-1-26-500-1-161853790-16x9.png",
-            "domain": "businesstoday.in",
-            "language": "English",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.thepoultrysite.com/news/2026/12/cobank-expects-us-economic-growth-to-slow-in-2027",
-            "url_mobile": "",
-            "title": "CoBank expects US economic growth to slow in 2027",
-            "seendate": "20261216T053000Z",
-            "socialimage": "https://cdn1.globalagmedia.com/Markets/market-bear-bull.jpg",
-            "domain": "thepoultrysite.com",
+            "title": "U . S . consumer confidence dips in December",
+            "seendate": "20261222T181500Z",
+            "socialimage": "https://www.bostonherald.com/wp-content/uploads/2026/12/Holiday_Shopping_72944-1.jpg",
+            "domain": "bostonherald.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "http://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
+            "url": "https://biz.heraldcorp.com/article/10976838",
             "url_mobile": "",
-            "title": "Gold to recover to $4 , 100 in 2027 , silver to outperform and hit $50 \u2013 Commerzbank",
-            "seendate": "20261216T211500Z",
-            "socialimage": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/ebe93c34-8698-4e3e-9767-3cbcec306615.jpeg",
-            "domain": "kitco.com",
-            "language": "English",
-            "sourcecountry": "China"
-          },
-          {
-            "url": "https://www.fnnews.com/news/202612161014273632",
-            "url_mobile": "",
-            "title": "\uae30\ub984\uac12 \ub0b4\ub824\ub3c4 \ubabb \uc26c\ub294 \u7f8e\uc5f0\uc900 \u2026 AI\uac00 \uadfc\uc6d0 \uc0dd\uc0b0\uc790\ubb3c\uac00 \ubc00\uc5b4\uc62c\ub838\ub2e4",
-            "seendate": "20261216T053000Z",
-            "socialimage": "https://image.fnnews.com/resource/media/image/2026/12/16/202612161014143875_e.jpg",
-            "domain": "fnnews.com",
+            "title": "\uae08\ud22c\ud611  \ub0b4\ub144 1\uc6d4 \ucc44\uad8c\uc2dc\uc7a5 \uc2ec\ub9ac \ud638\uc804 \u2026 \uc720\uac00 \ud558\ub77d \u00b7 \ubb3c\uac00 \uc548\uc815 \uae30\ub300",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.5a17aa939f8d437ea40705fb93098f34_P1.png",
+            "domain": "biz.heraldcorp.com",
             "language": "Korean",
             "sourcecountry": "South Korea"
           },
           {
-            "url": "https://econotimes.com/Gold-Falls-as-Dollar-Strength-and-Rate-Expectations-Pressure-Bullion-1787196",
+            "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-loss-rally-crude-oil-revives-inflation-risks",
             "url_mobile": "",
-            "title": "Gold Falls as Dollar Strength and Rate Expectations Pressure Bullion",
-            "seendate": "20261216T053000Z",
-            "socialimage": "https://f1.econotimes.com/article-media/articles/a319711cdecdcc2a303e37daee7b8e3f8539167c8d246d254ab3b4c8ec10e1c6.webp",
-            "domain": "econotimes.com",
+            "title": "Gold holds loss as crude rally revives inflation risks",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/f4a3f41fee3bb069697e83291dee7f6c78f2febd199eb4a693cf579d6a6f6520?t=og&f=webp",
+            "domain": "businesstimes.com.sg",
+            "language": "English",
+            "sourcecountry": "Singapore"
+          },
+          {
+            "url": "https://wgiram.iheart.com/content/2026-12-22-consumer-confidence-drops-amid-inflation-concerns/",
+            "url_mobile": "",
+            "title": "Consumer Confidence Drops Amid Inflation Concerns",
+            "seendate": "20261222T181500Z",
+            "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b2ab61f47389917c1c395b3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+            "domain": "wgiram.iheart.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "https://news3lv.com/news/nation-world/falling-gas-prices-provide-a-lift-to-consumers-in-time-for-holiday-shopping-season-retail-sales-black-friday-cyber-monday-gas-prices-inflation-economy",
+            "url": "https://650keni.iheart.com/content/2026-12-22-consumer-confidence-drops-amid-inflation-concerns/",
             "url_mobile": "",
-            "title": "Falling gas prices provide a lift to consumers in time for holiday shopping season",
-            "seendate": "20261216T211500Z",
-            "socialimage": "https://news3lv.com/resources/media2/16x9/5000/1320/0x262/90/7090520b-884a-4d0d-90b9-ddbca7b470db-GettyImages2186811301.jpg",
-            "domain": "news3lv.com",
+            "title": "Consumer Confidence Drops Amid Inflation Concerns",
+            "seendate": "20261222T181500Z",
+            "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b2ab61f47389917c1c395b3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+            "domain": "650keni.iheart.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "https://fox11online.com/news/nation-world/falling-gas-prices-provide-a-lift-to-consumers-in-time-for-holiday-shopping-season-retail-sales-black-friday-cyber-monday-gas-prices-inflation-economy",
+            "url": "https://wsyr.iheart.com/content/2026-12-22-consumer-confidence-drops-amid-inflation-concerns/",
             "url_mobile": "",
-            "title": "Falling gas prices provide a lift to consumers in time for holiday shopping season",
-            "seendate": "20261216T211500Z",
-            "socialimage": "https://fox11online.com/resources/media2/16x9/5000/1320/0x262/90/7090520b-884a-4d0d-90b9-ddbca7b470db-GettyImages2186811301.jpg",
-            "domain": "fox11online.com",
+            "title": "Consumer Confidence Drops Amid Inflation Concerns",
+            "seendate": "20261222T181500Z",
+            "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b2ab61f47389917c1c395b3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+            "domain": "wsyr.iheart.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "https://www.fnnews.com/news/202612160929072363",
+            "url": "https://kwhn.iheart.com/content/2026-12-22-consumer-confidence-drops-amid-inflation-concerns/",
             "url_mobile": "",
-            "title": "\ube44\ud2b8\ucf54\uc778 , 4 . 4\ub9cc\ub2ec\ub7ec\ub300\ub85c \ubc00\ub824 \u2026 \u7f8e \ubb3c\uac00 \uc555\ub825\uc5d0 \ud22c\uc2ec \uc704\ucd95 [ \ucf54\uc778\ube0c\ub9ac\ud551 ] ",
-            "seendate": "20261216T053000Z",
-            "socialimage": "https://image.fnnews.com/resource/media/image/2026/12/16/202612160928583697_e.jpg",
-            "domain": "fnnews.com",
-            "language": "Korean",
-            "sourcecountry": "South Korea"
+            "title": "Consumer Confidence Drops Amid Inflation Concerns",
+            "seendate": "20261222T181500Z",
+            "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b2ab61f47389917c1c395b3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+            "domain": "kwhn.iheart.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://wjno.iheart.com/content/2026-12-22-consumer-confidence-drops-amid-inflation-concerns/",
+            "url_mobile": "",
+            "title": "Consumer Confidence Drops Amid Inflation Concerns",
+            "seendate": "20261222T181500Z",
+            "socialimage": "https://i.iheart.com/v3/re/assets.getty/6b2ab61f47389917c1c395b3?ops=gravity(%22north%22),fit(1200,675),quality(65)",
+            "domain": "wjno.iheart.com",
+            "language": "English",
+            "sourcecountry": "United States"
           }
         ]
       }
@@ -554,7 +624,7 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:snb.ch": {
-      "fetched_at_utc": "2026-12-21T23:29:05.004619+00:00",
+      "fetched_at_utc": "2026-12-22T21:56:56.698702+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:financialmarkets.bnm.gov.my": {
@@ -562,7 +632,7 @@
       "payload": {}
     },
     "7d|(\"Japan inflation\" OR \"Japan wages\" OR \"Japan GDP\")": {
-      "fetched_at_utc": "2026-12-21T23:17:34.090677+00:00",
+      "fetched_at_utc": "2026-12-22T21:42:49.682882+00:00",
       "payload": {
         "articles": [
           {

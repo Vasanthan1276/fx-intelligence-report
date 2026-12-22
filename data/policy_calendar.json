@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T23:29:05.095024+00:00",
+  "generated_at_utc": "2026-12-22T21:56:56.804550+00:00",
   "model_version": "2.2-phase2c-baseline",
   "note": "Official 2026 decision dates embedded for reliable daily event-risk scoring.",
   "sources": {
@@ -74,17 +74,17 @@
     ]
   },
   "next_events": {
-    "AUD": {
-      "next_policy_meeting_date": null,
-      "days_to_policy_meeting": null,
-      "event_risk_label": "Calendar rollover needed",
-      "policy_calendar_source": "Reserve Bank of Australia board schedule"
-    },
     "EUR": {
       "next_policy_meeting_date": null,
       "days_to_policy_meeting": null,
       "event_risk_label": "Calendar rollover needed",
       "policy_calendar_source": "ECB Governing Council calendar"
+    },
+    "AUD": {
+      "next_policy_meeting_date": null,
+      "days_to_policy_meeting": null,
+      "event_risk_label": "Calendar rollover needed",
+      "policy_calendar_source": "Reserve Bank of Australia board schedule"
     },
     "GBP": {
       "next_policy_meeting_date": null,
