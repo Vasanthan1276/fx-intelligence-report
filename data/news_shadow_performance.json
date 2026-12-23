@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T21:56:58.121371+00:00",
+  "generated_at_utc": "2026-12-23T21:47:55.709575+00:00",
   "phase": "Phase 3A.3 direction-semantics shadow mode",
   "app_release": "3.3-phase3a3-direction-semantics",
   "horizons_trading_days": [
@@ -15,10 +15,10 @@
   "definition": "Pair-aware, relevance-filtered shadow news signals are evaluated separately and never change the frozen Phase 2C recommendation. Only Strong/Adequate coverage that passes the minimum-evidence gate can become a directional call; accuracy excludes future moves inside the neutral band.",
   "overall": {
     "1": {
-      "directional_calls": 24,
+      "directional_calls": 25,
       "correct": 6,
       "incorrect": 5,
-      "neutral_move": 13,
+      "neutral_move": 14,
       "directional_accuracy_pct": 54.5
     },
     "5": {
@@ -39,10 +39,10 @@
   "by_currency": {
     "USD": {
       "1": {
-        "directional_calls": 9,
+        "directional_calls": 10,
         "correct": 4,
         "incorrect": 0,
-        "neutral_move": 5,
+        "neutral_move": 6,
         "directional_accuracy_pct": 100.0
       },
       "5": {
@@ -1207,6 +1207,20 @@
       "future_rate_sgd": 1.300941,
       "rate_change_pct": 0.741,
       "outcome": "correct"
+    },
+    {
+      "run_date_sgt": "2026-12-23",
+      "market_date": "2026-12-22",
+      "future_date": "2026-12-23",
+      "currency": "USD",
+      "horizon_trading_days": 1,
+      "shadow_score": 3.68,
+      "shadow_confidence_pct": 69,
+      "predicted_direction": "strengthen",
+      "entry_rate_sgd": 1.301123,
+      "future_rate_sgd": 1.30118,
+      "rate_change_pct": 0.004,
+      "outcome": "neutral_move"
     }
   ]
 }

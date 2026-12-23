@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T21:56:56.698720+00:00",
+  "updated_at_utc": "2026-12-23T21:45:36.845617+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
       "fetched_at_utc": "2026-12-22T21:38:45.886401+00:00",
@@ -260,8 +260,131 @@
       "payload": {}
     },
     "96h|\"Japanese yen\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-21T23:15:54.403748+00:00",
-      "payload": {}
+      "fetched_at_utc": "2026-12-23T21:32:17.422783+00:00",
+      "payload": {
+        "articles": [
+          {
+            "url": "https://www.tarunmitra.in/business/rupee-rises-against-dollar-as-indian-currency-weakens-against-pound/article-177798",
+            "url_mobile": "",
+            "title": "\u0921\u0949\u0932\u0930 \u0915\u0947 \u092e\u0941\u0915\u093e\u092c\u0932\u0947 \u0930\u0941\u092a\u092f\u093e \u0915\u092e\u091c\u094b\u0930 , \u092a\u093e\u0909\u0902\u0921 \u0915\u0947 \u0938\u093e\u092e\u0928\u0947 \u092d\u093e\u0930\u0924\u0940\u092f \u092e\u0941\u0926\u094d\u0930\u093e \u092e\u0947\u0902 \u0924\u0947\u091c\u0940",
+            "seendate": "20261222T063000Z",
+            "socialimage": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/75c26f2dbc52090a17b44892ff229532_399869024.jpg",
+            "domain": "tarunmitra.in",
+            "language": "Hindi",
+            "sourcecountry": "India"
+          },
+          {
+            "url": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html",
+            "url_mobile": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html/amp",
+            "title": "Currency Check | Rupee opens marginally lower at 92 . 43 per dollar ; Asian peers mixed",
+            "seendate": "20261222T040000Z",
+            "socialimage": "https://images.moneycontrol.com/static-mcnews/2026/08/20260824104219_rupeertr1.jpg",
+            "domain": "moneycontrol.com",
+            "language": "English",
+            "sourcecountry": "India"
+          },
+          {
+            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/ringgit-opens-higher-against-us-dollar-on-sustained-demand",
+            "url_mobile": "",
+            "title": "Ringgit opens higher against US dollar on sustained demand",
+            "seendate": "20261222T040000Z",
+            "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/14ac9f2a-ringgit.webp",
+            "domain": "freemalaysiatoday.com",
+            "language": "English",
+            "sourcecountry": "Malaysia"
+          },
+          {
+            "url": "https://jo24.net/article/586794",
+            "url_mobile": "",
+            "title": "\u062c\u0648 24 : \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u064a\u062d\u0627\u0641\u0638 \u0639\u0644\u0649 \u0642\u0648\u062a\u0647 \u0642\u0628\u064a\u0644 \u0635\u062f\u0648\u0631 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u0636\u062e\u0645 \u0627\u0644\u0623\u0645\u064a\u0631\u0643\u064a\u0629",
+            "seendate": "20261222T063000Z",
+            "socialimage": "https://media.jo24.net/7241696f-68ed-404b-89ac-18b4115bedc5.webp?v=1797917041958",
+            "domain": "jo24.net",
+            "language": "Arabic",
+            "sourcecountry": "Jordan"
+          },
+          {
+            "url": "http://www.dallassun.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T233000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "dallassun.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "http://www.africaleader.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T233000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "africaleader.com",
+            "language": "English",
+            "sourcecountry": "South Africa"
+          },
+          {
+            "url": "http://www.ohiostandard.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T231500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "ohiostandard.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "http://www.pittsburghstar.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T231500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "pittsburghstar.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "http://www.mainemirror.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T231500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "mainemirror.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "http://www.myanmarnews.net/news/279517465/nasdaq-climbs-129-points-monday-in-hesitant-start-to-new-week",
+            "url_mobile": "",
+            "title": "Nasdaq climbs 129 points Monday in hesitant start to new week",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "myanmarnews.net",
+            "language": "English",
+            "sourcecountry": "Myanmar"
+          },
+          {
+            "url": "http://www.philippinetimes.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "philippinetimes.com",
+            "language": "English",
+            "sourcecountry": "Philippines"
+          },
+          {
+            "url": "http://www.argentinastar.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "argentinastar.com",
+            "language": "English",
+            "sourcecountry": "Argentina"
+          }
+        ]
+      }
     },
     "96h|\"Bank of Japan\" (rates OR inflation OR policy OR economy)": {
       "fetched_at_utc": "2026-12-21T23:16:29.261470+00:00",
@@ -366,11 +489,11 @@
       }
     },
     "7d|(\"Australia inflation\" OR \"Australia jobs\" OR \"Australia GDP\")": {
-      "fetched_at_utc": "2026-12-22T21:48:45.583901+00:00",
+      "fetched_at_utc": "2026-12-23T21:40:48.585814+00:00",
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:rba.gov.au": {
-      "fetched_at_utc": "2026-12-21T23:21:54.762524+00:00",
+      "fetched_at_utc": "2026-12-23T21:41:54.956016+00:00",
       "payload": {}
     },
     "96h|\"Malaysian ringgit\" (forex OR currency OR \"exchange rate\")": {
@@ -378,38 +501,138 @@
       "payload": {}
     },
     "96h|\"Bank Negara Malaysia\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-17T20:58:22.780007+00:00",
+      "fetched_at_utc": "2026-12-23T21:43:14.836469+00:00",
       "payload": {}
     },
     "96h|\"Swiss franc\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-11T08:28:32.315240+00:00",
+      "fetched_at_utc": "2026-12-23T21:45:17.454366+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://en.dailypakistan.com.pk/09-Dec-2026/today-currency-exchange-rates-in-pakistan-us-dollar-euro-pound-dirham-and-riyal-december-9-2026",
+            "url": "http://www.dallassun.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
             "url_mobile": "",
-            "title": "Today Currency Exchange Rates in Pakistan \u2013 US Dollar , Euro , Pound , Dirham and Riyal",
-            "seendate": "20261209T063000Z",
-            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/09/currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-21-september-2024-news-251016.jpg",
-            "domain": "en.dailypakistan.com.pk",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T233000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "dallassun.com",
             "language": "English",
-            "sourcecountry": "Pakistan"
+            "sourcecountry": "United States"
           },
           {
-            "url": "https://www.investor.bg/a/538-pazari/440581-zasedaniyata-na-tsentralnite-banki-v-shveytsariya-i-sasht-shte-badat-vav-fokusa-na-pazarite",
+            "url": "http://www.africaleader.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
             "url_mobile": "",
-            "title": "\u0417\u0430\u0441\u0435\u0434\u0430\u043d\u0438\u044f\u0442\u0430 \u043d\u0430 \u0446\u0435\u043d\u0442\u0440\u0430\u043b\u043d\u0438\u0442\u0435 \u0431\u0430\u043d\u043a\u0438 \u0432 \u0428\u0432\u0435\u0439\u0446\u0430\u0440\u0438\u044f \u0438 \u0421\u0410\u0429 \u0449\u0435 \u0431\u044a\u0434\u0430\u0442 \u0432\u044a\u0432 \u0444\u043e\u043a\u0443\u0441\u0430 \u043d\u0430 \u043f\u0430\u0437\u0430\u0440\u0438\u0442\u0435",
-            "seendate": "20261207T114500Z",
-            "socialimage": "https://www.investor.bg/media/files/resized/article/1280x720/e86/76860977a239c4dfaa465f08f76b4e86-477568043.jpg",
-            "domain": "investor.bg",
-            "language": "Bulgarian",
-            "sourcecountry": "Bulgaria"
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T233000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "africaleader.com",
+            "language": "English",
+            "sourcecountry": "South Africa"
+          },
+          {
+            "url": "http://www.ohiostandard.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T231500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "ohiostandard.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "http://www.pittsburghstar.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T231500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "pittsburghstar.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "http://www.mainemirror.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T231500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "mainemirror.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "http://www.myanmarnews.net/news/279517465/nasdaq-climbs-129-points-monday-in-hesitant-start-to-new-week",
+            "url_mobile": "",
+            "title": "Nasdaq climbs 129 points Monday in hesitant start to new week",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "myanmarnews.net",
+            "language": "English",
+            "sourcecountry": "Myanmar"
+          },
+          {
+            "url": "http://www.philippinetimes.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "philippinetimes.com",
+            "language": "English",
+            "sourcecountry": "Philippines"
+          },
+          {
+            "url": "http://www.argentinastar.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "argentinastar.com",
+            "language": "English",
+            "sourcecountry": "Argentina"
+          },
+          {
+            "url": "http://www.japanherald.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T233000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "japanherald.com",
+            "language": "English",
+            "sourcecountry": "Japan"
+          },
+          {
+            "url": "http://www.newyorktelegraph.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261221T233000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "newyorktelegraph.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "http://www.northkoreatimes.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "northkoreatimes.com",
+            "language": "English",
+            "sourcecountry": "North Korea"
+          },
+          {
+            "url": "http://www.austinglobe.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
+            "url_mobile": "",
+            "title": "U . S . stock markets kick off new week with moderate gains",
+            "seendate": "20261222T011500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
+            "domain": "austinglobe.com",
+            "language": "English",
+            "sourcecountry": "United States"
           }
         ]
       }
     },
     "96h|\"Swiss National Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-21T23:27:09.459715+00:00",
+      "fetched_at_utc": "2026-12-23T21:45:36.845594+00:00",
       "payload": {}
     },
     "7d|(\"Switzerland inflation\" OR \"Swiss growth\" OR \"Switzerland GDP\")": {
@@ -454,8 +677,41 @@
       }
     },
     "96h|\"Reserve Bank of Australia\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-21T23:21:20.851021+00:00",
-      "payload": {}
+      "fetched_at_utc": "2026-12-23T21:40:27.022742+00:00",
+      "payload": {
+        "articles": [
+          {
+            "url": "https://seekingalpha.com/news/4685546-rba-minutes-flag-inflation-above-3-until-late-2027-signal-restrictive-rates",
+            "url_mobile": "",
+            "title": "RBA minutes flag inflation above 3 % until late 2027 , signal restrictive",
+            "seendate": "20261222T063000Z",
+            "socialimage": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/950975006/image_950975006.jpg?io=getty-c-og",
+            "domain": "seekingalpha.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://seekingalpha.com/news/4685545-asia-equities-mostly-lower-as-investors-weigh-rba-minutes-china-growth-upgrade-us-pce-eyed",
+            "url_mobile": "",
+            "title": "Asia equities mostly lower as investors weigh RBA minutes , US PCE eyed",
+            "seendate": "20261222T063000Z",
+            "socialimage": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/943292690/image_943292690.jpg?io=getty-c-og",
+            "domain": "seekingalpha.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://investinglive.com/commodities/gold-forecast-to-average-4-500-by-late-2027-as-ing-bets-on-a-fed-turn/",
+            "url_mobile": "",
+            "title": "Gold forecast to average $4 , 500 by late 2027 as ING bets on a Fed turn",
+            "seendate": "20261221T231500Z",
+            "socialimage": "https://investinglive.com/cms/media/Processed/Categories/featured/ing-gold-price-forecast-4500-2027-1200x900-featured-1797892372.jpg?&format=webp",
+            "domain": "investinglive.com",
+            "language": "English",
+            "sourcecountry": ""
+          }
+        ]
+      }
     },
     "7d|(\"Malaysia inflation\" OR \"Malaysia growth\" OR \"Malaysia GDP\")": {
       "fetched_at_utc": "2026-12-21T23:24:44.099041+00:00",
@@ -628,11 +884,11 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:financialmarkets.bnm.gov.my": {
-      "fetched_at_utc": "2026-12-17T21:00:24.528202+00:00",
+      "fetched_at_utc": "2026-12-23T21:44:31.969677+00:00",
       "payload": {}
     },
     "7d|(\"Japan inflation\" OR \"Japan wages\" OR \"Japan GDP\")": {
-      "fetched_at_utc": "2026-12-22T21:42:49.682882+00:00",
+      "fetched_at_utc": "2026-12-23T21:34:39.198838+00:00",
       "payload": {
         "articles": [
           {
