@@ -246,7 +246,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
 .classic-layout .review-nav a[href="#quick-review"]{display:none}
 @media(max-width:680px){.review-panel{padding:14px}.review-nav{gap:6px}.review-nav a{padding:8px;font-size:.78rem}#old-dashboard-link{margin-left:0}.status-panel:not([open]){min-width:0}}
 </style>
-<script>window.fxReviewConfig = {"marketDate": "2026-12-24", "snapshotAt": "2026-12-24T21:40:33.846271+00:00", "status": {"schema_version": 1, "state": "no_new_market_data", "run_context": "github_actions", "using_cached_snapshot": true, "last_attempt_at_utc": "2026-12-24T22:05:55.833784+00:00", "completed_at_utc": "2026-12-24T22:06:06.386220+00:00", "last_successful_check_at_utc": "2026-12-24T22:06:06.386235+00:00", "last_model_update_at_utc": "2026-12-24T21:40:33.846271+00:00", "market_date": "2026-12-24", "run_url": "https://github.com/Vasanthan1276/fx-intelligence-report/actions/runs/51675218649", "fx_fetch": {"checked_at_utc": "2026-12-24T22:05:57.220731+00:00", "sources": [{"name": "ECB Data Portal API", "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY+GBP+AUD+MYR+CHF+SGD.EUR.SP00.A", "status": "available", "attempts": [{"attempt": 1, "status": "received"}], "latest_observation": "2026-12-24"}], "selected_source": "ECB Data Portal API"}, "previous_failure": null}};</script>
+<script>window.fxReviewConfig = {"marketDate": "2026-12-24", "snapshotAt": "2026-12-25T21:47:32.504651+00:00", "status": {"schema_version": 1, "state": "updated", "run_context": "github_actions", "using_cached_snapshot": false, "last_attempt_at_utc": "2026-12-25T21:27:08.844406+00:00", "completed_at_utc": "2026-12-25T21:47:33.679677+00:00", "last_successful_check_at_utc": "2026-12-25T21:47:33.679685+00:00", "last_model_update_at_utc": "2026-12-25T21:47:32.504651+00:00", "market_date": "2026-12-24", "run_url": "https://github.com/Vasanthan1276/fx-intelligence-report/actions/runs/51850424784", "fx_fetch": {"checked_at_utc": "2026-12-25T21:27:09.360672+00:00", "sources": [{"name": "ECB Data Portal API", "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY+GBP+AUD+MYR+CHF+SGD.EUR.SP00.A", "status": "available", "attempts": [{"attempt": 1, "status": "received"}], "latest_observation": "2026-12-24"}], "selected_source": "ECB Data Portal API"}, "previous_failure": null}};</script>
 <script src="dashboard-health.js" defer></script>
 </head>
 <body>
@@ -258,7 +258,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
       <h1>V FX Intelligence</h1>
       <p class="subtitle">When to convert SGD into foreign currency. Review value, timing and evidence across seven currencies.</p>
       <p class="model-lock">Phase 2C baseline frozen · Phase 3A.3 shadow only · 0% news weight</p>
-      <p class="subtitle">Snapshot updated <strong id="snapshot-time">2026-12-24T21:40:33.846271+00:00 UTC</strong> · daily reference rates, not live quotes</p>
+      <p class="subtitle">Snapshot updated <strong id="snapshot-time">2026-12-25T21:47:32.504651+00:00 UTC</strong> · daily reference rates, not live quotes</p>
     </div>
     <details class="status-panel" id="source-details"><summary>Snapshot & source details</summary>
       <div><span>Market data</span><strong>2026-12-24</strong></div>
@@ -271,13 +271,13 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
       <div><span>Macro source</span><strong>IMF World Economic Outlook via DataMapper</strong></div>
       <div><span>Forward layer</span><strong>BIS + IMF + FX trend model</strong></div>
       <div><span>Event calendars</span><strong>Official 2026 central-bank schedules</strong></div>
-      <div><span>News/event shadow</span><strong>Pair-aware relevance-filtered GDELT + official central-bank communications (1/7 usable; 3 thin; 50 API calls; 0 cache hits; 33 rate-limit retries)</strong></div>
-      <div><span>Shadow run (SGT)</span><strong>2026-12-25</strong></div>
+      <div><span>News/event shadow</span><strong>Pair-aware relevance-filtered GDELT + official central-bank communications (0/7 usable; 4 thin; 58 API calls; 0 cache hits; 48 rate-limit retries)</strong></div>
+      <div><span>Shadow run (SGT)</span><strong>2026-12-26</strong></div>
       <div><span>Cross-check</span><strong>Yahoo Finance market snapshot (validation only)</strong></div>
     </details>
   </header>
 
-  <div id="freshness-banner" class="freshness-banner warning" role="status">Snapshot observation: 2026-12-24. Freshness needs JavaScript to evaluate against today's date. Last recorded update: no_new_market_data. Check source health and Actions.</div>
+  <div id="freshness-banner" class="freshness-banner warning" role="status">Snapshot observation: 2026-12-24. Freshness needs JavaScript to evaluate against today's date. Last recorded update: updated. Check source health and Actions.</div>
   <p id="workflow-check" class="workflow-check">Current GitHub job status not checked yet. <a href="https://github.com/Vasanthan1276/fx-intelligence-report/actions/workflows/update-fx.yml">View Actions</a></p>
   <section class="hero">
     <div class="hero-card">
@@ -291,7 +291,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
         <div>Buy urgency <strong>2.55/5 <span class="delta-badge delta-flat" title="Change vs 2026-12-23">• 0.00</span> · Low</strong></div>
         <div>Model/data quality <strong>65%</strong></div>
         <div>Signal agreement <strong>45%</strong></div>
-        <div>News/event shadow <strong>2.50/5 · Relevant coverage / insufficient directional evidence</strong></div>
+        <div>News/event shadow <strong>3.62/5 · Relevant coverage / insufficient directional evidence</strong></div>
       </div>
       <div class="daily-change-row"><span>Change vs 2026-12-23</span><strong>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-23">▼ 0.01</span> Forward <span class="delta-badge delta-flat" title="Change vs 2026-12-23">• 0.00</span> Urgency <span class="delta-badge delta-flat" title="Change vs 2026-12-23">• 0.00</span></strong></div>
       <p class="hero-copy">Historically attractive: current cost is in the cheapest 1% of the 5-year range.</p>
@@ -299,7 +299,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
       <p class="hero-macro">Forward view: Model-implied forward policy bias: Balanced / uncertain — after considering recent policy trend, IMF inflation and growth outlook. IMF inflation is projected lower next year, affecting future policy pressure.</p>
       <p class="hero-macro">Timing view: Forward policy bias is balanced / uncertain (model-implied, not futures-implied).</p>
       <details class="why-panel" open><summary>Why this action?</summary><p>Opportunity 3.88/5 combines market 4.38 at 85% and macro 1.08 at 15%. In the 3.50–3.99 band, urgency selects Patient Accumulate (&lt;2.50), Accumulate (2.50–3.99) or Accumulate Now (≥4.00). Recorded urgency: 2.55/5. Displayed components are rounded.</p></details>
-      <p class="hero-macro">Phase 3A.3 shadow: 2.50/5 · Relevant coverage / insufficient directional evidence · 42% headline confidence. This does not affect the action.</p>
+      <p class="hero-macro">Phase 3A.3 shadow: 3.62/5 · Relevant coverage / insufficient directional evidence · 42% headline confidence. This does not affect the action.</p>
     </div>
     <div class="hero-side">
       <h3>Recorded Phase 2C action</h3>
@@ -356,23 +356,23 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           </div>
 
           
-      <div class="shadow-box shadow-neutral">
+      <div class="shadow-box shadow-positive">
         <div class="shadow-head">
-          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.50/5 · Relevant coverage / insufficient directional evidence</strong></div>
+          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>3.62/5 · Relevant coverage / insufficient directional evidence</strong></div>
           <div class="shadow-pill">SHADOW ONLY</div>
         </div>
         <div class="coverage-row">
           <span>Coverage quality</span><strong class="coverage-badge coverage-thin">Thin</strong>
-          <small>0/2 media queries successful</small>
+          <small>1/2 media queries successful</small>
         </div>
         <div class="shadow-grid">
           <div><span>Headline confidence</span><strong>42%</strong></div>
-          <div><span>Directional relevant items</span><strong>0/5</strong></div>
+          <div><span>Directional relevant items</span><strong>1/6</strong></div>
           <div><span>Official relevant items</span><strong>5</strong></div>
-          <div><span>Media relevant items</span><strong>0</strong></div>
+          <div><span>Media relevant items</span><strong>1</strong></div>
         </div>
-        <div class="shadow-secondary">Relevance filter: <strong>5</strong> kept of <strong>5</strong> retrieved · rejected: <strong>0</strong> · Evidence gate: <strong>NOT MET</strong></div>
-        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>1</strong> · Agreement: <strong>—</strong></div>
+        <div class="shadow-secondary">Relevance filter: <strong>6</strong> kept of <strong>17</strong> retrieved · rejected: <strong>11</strong> · Evidence gate: <strong>NOT MET</strong></div>
+        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>1</strong> · Source diversity: <strong>2</strong> · Agreement: <strong>100%</strong></div>
         <div class="shadow-horizon"><strong>Event watch:</strong> Calendar rollover needed<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
         <ul class="shadow-headlines"><li><a href="https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html" target="_blank" rel="noopener noreferrer">Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)</a><span><b>Official</b> · ECB press releases and speeches · neutral · relevance 100/100 · official policy/macro/FX content, target central bank</span></li><li><a href="https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html" target="_blank" rel="noopener noreferrer">ECB wage tracker at 2.7% in 2027</a><span><b>Official</b> · ECB press releases and speeches · neutral · relevance 100/100 · official policy/macro/FX content, target central bank</span></li><li><a href="https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf" target="_blank" rel="noopener noreferrer">Philip R. Lane: The December 2026 monetary policy decision</a><span><b>Official</b> · ECB press releases and speeches · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html" target="_blank" rel="noopener noreferrer">Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&amp;A)</a><span><b>Official</b> · ECB press releases and speeches · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html" target="_blank" rel="noopener noreferrer">Monetary policy decisions</a><span><b>Official</b> · ECB press releases and speeches · neutral · relevance 96/100 · official policy/macro/FX content</span></li></ul>
       </div>
@@ -480,7 +480,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
         </div>
         <div class="coverage-row">
           <span>Coverage quality</span><strong class="coverage-badge coverage-thin">Thin</strong>
-          <small>2/2 media queries successful</small>
+          <small>0/2 media queries successful</small>
         </div>
         <div class="shadow-grid">
           <div><span>Headline confidence</span><strong>42%</strong></div>
@@ -488,7 +488,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           <div><span>Official relevant items</span><strong>4</strong></div>
           <div><span>Media relevant items</span><strong>0</strong></div>
         </div>
-        <div class="shadow-secondary">Relevance filter: <strong>4</strong> kept of <strong>19</strong> retrieved · rejected: <strong>15</strong> · Evidence gate: <strong>NOT MET</strong></div>
+        <div class="shadow-secondary">Relevance filter: <strong>4</strong> kept of <strong>4</strong> retrieved · rejected: <strong>0</strong> · Evidence gate: <strong>NOT MET</strong></div>
         <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>1</strong> · Agreement: <strong>—</strong></div>
         <div class="shadow-horizon"><strong>Event watch:</strong> Calendar rollover needed<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
         <ul class="shadow-headlines"><li><a href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026" target="_blank" rel="noopener noreferrer">Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes</a><span><b>Official</b> · Bank of England news · neutral · relevance 100/100 · official policy/macro/FX content, target central bank</span></li><li><a href="https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026" target="_blank" rel="noopener noreferrer">Transcript of the Governor&#x27;s pooled broadcast interview given on 17 December 2026</a><span><b>Official</b> · Bank of England news · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026" target="_blank" rel="noopener noreferrer">Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026</a><span><b>Official</b> · Bank of England news · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028" target="_blank" rel="noopener noreferrer">Monetary Policy Committee dates for 2028</a><span><b>Official</b> · Bank of England news · neutral · relevance 96/100 · official policy/macro/FX content</span></li></ul>
@@ -597,7 +597,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
         </div>
         <div class="coverage-row">
           <span>Coverage quality</span><strong class="coverage-badge coverage-unavailable">Unavailable</strong>
-          <small>3/4 media queries successful</small>
+          <small>2/4 media queries successful</small>
         </div>
         <div class="shadow-grid">
           <div><span>Headline confidence</span><strong>0%</strong></div>
@@ -707,25 +707,25 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           </div>
 
           
-      <div class="shadow-box shadow-neutral">
+      <div class="shadow-box shadow-positive">
         <div class="shadow-head">
-          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>2.50/5 · Relevant coverage / insufficient directional evidence</strong></div>
+          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>3.62/5 · Relevant coverage / insufficient directional evidence</strong></div>
           <div class="shadow-pill">SHADOW ONLY</div>
         </div>
         <div class="coverage-row">
           <span>Coverage quality</span><strong class="coverage-badge coverage-thin">Thin</strong>
-          <small>3/3 media queries successful</small>
+          <small>2/3 media queries successful</small>
         </div>
         <div class="shadow-grid">
           <div><span>Headline confidence</span><strong>42%</strong></div>
-          <div><span>Directional relevant items</span><strong>0/2</strong></div>
+          <div><span>Directional relevant items</span><strong>1/3</strong></div>
           <div><span>Official relevant items</span><strong>2</strong></div>
-          <div><span>Media relevant items</span><strong>0</strong></div>
+          <div><span>Media relevant items</span><strong>1</strong></div>
         </div>
-        <div class="shadow-secondary">Relevance filter: <strong>2</strong> kept of <strong>22</strong> retrieved · rejected: <strong>20</strong> · Evidence gate: <strong>NOT MET</strong></div>
-        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>0</strong> · Source diversity: <strong>1</strong> · Agreement: <strong>—</strong></div>
+        <div class="shadow-secondary">Relevance filter: <strong>3</strong> kept of <strong>12</strong> retrieved · rejected: <strong>7</strong> · Evidence gate: <strong>NOT MET</strong></div>
+        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>1</strong> · Source diversity: <strong>2</strong> · Agreement: <strong>100%</strong></div>
         <div class="shadow-horizon"><strong>Event watch:</strong> Calendar rollover needed<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
-        <ul class="shadow-headlines"><li><a href="http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf" target="_blank" rel="noopener noreferrer">Minutes of the Monetary Policy Meeting on October 29 and 30, 2026</a><span><b>Official</b> · Bank of Japan updates · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm" target="_blank" rel="noopener noreferrer">(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality</a><span><b>Official</b> · Bank of Japan updates · neutral · relevance 96/100 · official policy/macro/FX content</span></li></ul>
+        <ul class="shadow-headlines"><li><a href="http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf" target="_blank" rel="noopener noreferrer">Minutes of the Monetary Policy Meeting on October 29 and 30, 2026</a><span><b>Official</b> · Bank of Japan updates · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm" target="_blank" rel="noopener noreferrer">(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality</a><span><b>Official</b> · Bank of Japan updates · neutral · relevance 96/100 · official policy/macro/FX content</span></li><li><a href="http://www.zimbabwestar.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies" target="_blank" rel="noopener noreferrer">Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies</a><span><b>Media</b> · zimbabwestar.com · strengthening · relevance 78/100 · target-country macro</span></li></ul>
       </div>
     
 
@@ -831,7 +831,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
         </div>
         <div class="coverage-row">
           <span>Coverage quality</span><strong class="coverage-badge coverage-unavailable">Unavailable</strong>
-          <small>2/4 media queries successful</small>
+          <small>0/4 media queries successful</small>
         </div>
         <div class="shadow-grid">
           <div><span>Headline confidence</span><strong>0%</strong></div>
@@ -948,7 +948,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
         </div>
         <div class="coverage-row">
           <span>Coverage quality</span><strong class="coverage-badge coverage-unavailable">Unavailable</strong>
-          <small>3/4 media queries successful</small>
+          <small>2/4 media queries successful</small>
         </div>
         <div class="shadow-grid">
           <div><span>Headline confidence</span><strong>0%</strong></div>
@@ -1060,23 +1060,23 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           
       <div class="shadow-box shadow-positive">
         <div class="shadow-head">
-          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>3.68/5 · Strengthening bias</strong></div>
+          <div><span>Phase 3A.3 direction-semantics shadow intelligence</span><strong>3.75/5 · Relevant coverage / insufficient directional evidence</strong></div>
           <div class="shadow-pill">SHADOW ONLY</div>
         </div>
         <div class="coverage-row">
-          <span>Coverage quality</span><strong class="coverage-badge coverage-adequate">Adequate</strong>
-          <small>3/3 media queries successful</small>
+          <span>Coverage quality</span><strong class="coverage-badge coverage-thin">Thin</strong>
+          <small>3/4 media queries successful</small>
         </div>
         <div class="shadow-grid">
-          <div><span>Headline confidence</span><strong>69%</strong></div>
-          <div><span>Directional relevant items</span><strong>2/4</strong></div>
+          <div><span>Headline confidence</span><strong>42%</strong></div>
+          <div><span>Directional relevant items</span><strong>1/4</strong></div>
           <div><span>Official relevant items</span><strong>0</strong></div>
           <div><span>Media relevant items</span><strong>4</strong></div>
         </div>
-        <div class="shadow-secondary">Relevance filter: <strong>4</strong> kept of <strong>24</strong> retrieved · rejected: <strong>20</strong> · Evidence gate: <strong>PASSED</strong></div>
-        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>2</strong> · Source diversity: <strong>3</strong> · Agreement: <strong>100%</strong></div>
-        <div class="shadow-horizon"><strong>Event watch:</strong> Calendar rollover needed<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate passed; directional calls are eligible for shadow validation. This layer does <strong>not</strong> alter the recommendation.</div>
-        <ul class="shadow-headlines"><li><a href="https://www.fool.com/investing/2026/12/22/fed-rate-hikes-could-rattle-stocks-in-2027-heres-what-history-says-investors-should-do/?source=iedfolrf0000001" target="_blank" rel="noopener noreferrer">Fed Rate Hikes Could Rattle Stocks in 2027 . Here What History Says Investors Should Do .</a><span><b>Media</b> · fool.com · strengthening · relevance 92/100 · target central bank</span></li><li><a href="https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data" target="_blank" rel="noopener noreferrer">Gold rises on softer greenback ahead of key US inflation data</a><span><b>Media</b> · businesstimes.com.sg · strengthening · relevance 86/100 · target currency/economy named</span></li><li><a href="https://www.freemalaysiatoday.com/category/business/2026/12/22/ringgit-opens-higher-against-us-dollar-on-sustained-demand" target="_blank" rel="noopener noreferrer">Ringgit opens higher against US dollar on sustained demand</a><span><b>Media</b> · freemalaysiatoday.com · neutral · relevance 86/100 · target currency/economy named</span></li><li><a href="https://www.businesstimes.com.sg/international/asean/will-south-east-asias-currencies-find-relief-2027-after-bruising-year-under-greenbacks-heat" target="_blank" rel="noopener noreferrer">Will South - east Asia currencies find relief in 2027 after bruising year under greenback heat ?</a><span><b>Media</b> · businesstimes.com.sg · neutral · relevance 86/100 · target currency/economy named</span></li></ul>
+        <div class="shadow-secondary">Relevance filter: <strong>4</strong> kept of <strong>24</strong> retrieved · rejected: <strong>17</strong> · Evidence gate: <strong>NOT MET</strong></div>
+        <div class="shadow-secondary">Directional evidence: official <strong>0</strong> · media <strong>1</strong> · Source diversity: <strong>3</strong> · Agreement: <strong>100%</strong></div>
+        <div class="shadow-horizon"><strong>Event watch:</strong> Calendar rollover needed<br>Impact horizon: Short term (1–10 trading days). Minimum evidence gate not met; the displayed score remains observational only. This layer does <strong>not</strong> alter the recommendation.</div>
+        <ul class="shadow-headlines"><li><a href="https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data" target="_blank" rel="noopener noreferrer">Gold rises on softer greenback ahead of key US inflation data</a><span><b>Media</b> · businesstimes.com.sg · strengthening · relevance 86/100 · target currency/economy named</span></li><li><a href="https://www.freemalaysiatoday.com/category/business/2026/12/22/ringgit-opens-higher-against-us-dollar-on-sustained-demand" target="_blank" rel="noopener noreferrer">Ringgit opens higher against US dollar on sustained demand</a><span><b>Media</b> · freemalaysiatoday.com · neutral · relevance 86/100 · target currency/economy named</span></li><li><a href="https://www.businesstimes.com.sg/international/asean/will-south-east-asias-currencies-find-relief-2027-after-bruising-year-under-greenbacks-heat" target="_blank" rel="noopener noreferrer">Will South - east Asia currencies find relief in 2027 after bruising year under greenback heat ?</a><span><b>Media</b> · businesstimes.com.sg · neutral · relevance 86/100 · target currency/economy named</span></li><li><a href="http://www.irishsun.com/news/279521173/us-inflation-stands-at-38-in-november-as-consumer-spending-picks-up" target="_blank" rel="noopener noreferrer">US inflation stands at 3 . 8 % in November as consumer spending picks up</a><span><b>Media</b> · irishsun.com · neutral · relevance 78/100 · target-country macro</span></li></ul>
       </div>
     
 
@@ -1144,17 +1144,17 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
 
   <section class="review-panel" id="source-health"><h2>Source health & data gaps</h2>
       <p>Check context: <strong>github_actions</strong>. A local check is not a deployed workflow run.</p>
-      <p>Last attempt: <strong>2026-12-24T22:05:55.833784+00:00</strong> · Last successful FX check: <strong>2026-12-24T22:06:06.386235+00:00</strong></p>
-      <p>Model snapshot: <strong>2026-12-24T21:40:33.846271+00:00</strong> (UTC). Rechecking an unchanged ECB market date does not refresh macro or news inputs. All data below belongs to that snapshot.</p>
+      <p>Last attempt: <strong>2026-12-25T21:27:08.844406+00:00</strong> · Last successful FX check: <strong>2026-12-25T21:47:33.679685+00:00</strong></p>
+      <p>Model snapshot: <strong>2026-12-25T21:47:32.504651+00:00</strong> (UTC). Rechecking an unchanged ECB market date does not refresh macro or news inputs. All data below belongs to that snapshot.</p>
       <ul><li><strong>ECB Data Portal API</strong> — available; 1 attempt(s). 2026-12-24</li></ul>
       <p></p>
       <p>Source links: <a href="https://data.ecb.europa.eu/data/datasets/EXR">ECB rates</a> · <a href="https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip">ECB historical ZIP</a> · <a href="https://data.bis.org/topics/CBPOL">BIS policy</a> · <a href="https://www.imf.org/external/datamapper/">IMF forecasts</a> · <a href="https://github.com/Vasanthan1276/fx-intelligence-report/actions/workflows/update-fx.yml">Scheduled runs and logs</a></p>
-      <div class="table-panel"><table><thead><tr><th>Currency</th><th>FX observation</th><th>BIS observation</th><th>Macro gaps</th><th>Yahoo check</th><th>Shadow coverage / errors</th><th>Next policy event</th></tr></thead><tbody><tr><td>EUR</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Thin · ineligible<details><summary>2 reported source errors</summary><ul><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22euro%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&amp;mode=ArtList&amp;maxrecords=12&amp;</li><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22European+Central+Bank%22+%28rates+OR+inflation+OR+policy+OR+economy%29&amp;mode=ArtLis</li></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>GBP</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Thin · ineligible<details><summary>0 reported source errors</summary><ul></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>CHF</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Unavailable · ineligible<details><summary>1 reported source errors</summary><ul><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Swiss+National+Bank%22+%28rates+OR+inflation+OR+policy+OR+economy%29&amp;mode=ArtList&amp;</li></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>JPY</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Good</td><td>Thin · ineligible<details><summary>0 reported source errors</summary><ul></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>AUD</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Unavailable · ineligible<details><summary>2 reported source errors</summary><ul><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Australian+dollar%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&amp;mode=ArtList&amp;m</li><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Reserve+Bank+of+Australia%22+%28rates+OR+inflation+OR+policy+OR+economy%29&amp;mode=Ar</li></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>MYR</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Unavailable · ineligible<details><summary>1 reported source errors</summary><ul><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28inflation+OR+%22monetary+policy%22+OR+%22interest+rate%22+OR+economy%29+domainis%3</li></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>USD</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Adequate · eligible<details><summary>0 reported source errors</summary><ul></ul></details></td><td>Calendar rollover needed / unknown</td></tr></tbody></table></div>
+      <div class="table-panel"><table><thead><tr><th>Currency</th><th>FX observation</th><th>BIS observation</th><th>Macro gaps</th><th>Yahoo check</th><th>Shadow coverage / errors</th><th>Next policy event</th></tr></thead><tbody><tr><td>EUR</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Thin · ineligible<details><summary>1 reported source errors</summary><ul><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22euro%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&amp;mode=ArtList&amp;maxrecords=12&amp;</li></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>GBP</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Thin · ineligible<details><summary>2 reported source errors</summary><ul><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28sterling+OR+%22British+pound%22%29+%28forex+OR+currency+OR+%22exchange+rate%22%29&amp;</li><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Bank+of+England%22+%28rates+OR+inflation+OR+policy+OR+economy%29&amp;mode=ArtList&amp;maxr</li></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>CHF</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Unavailable · ineligible<details><summary>2 reported source errors</summary><ul><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Swiss+National+Bank%22+%28rates+OR+inflation+OR+policy+OR+economy%29&amp;mode=ArtList&amp;</li><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28inflation+OR+%22monetary+policy%22+OR+%22interest+rate%22+OR+economy%29+domainis%3</li></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>JPY</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Good</td><td>Thin · ineligible<details><summary>1 reported source errors</summary><ul><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Japanese+yen%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&amp;mode=ArtList&amp;maxrec</li></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>AUD</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Unavailable · ineligible<details><summary>3 reported source errors</summary><ul><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Australian+dollar%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&amp;mode=ArtList&amp;m</li><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Reserve+Bank+of+Australia%22+%28rates+OR+inflation+OR+policy+OR+economy%29&amp;mode=Ar</li><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Australia+inflation%22+OR+%22Australia+jobs%22+OR+%22Australia+GDP%22%29&amp;mode=A</li></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>MYR</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Unavailable · ineligible<details><summary>2 reported source errors</summary><ul><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Malaysia+inflation%22+OR+%22Malaysia+growth%22+OR+%22Malaysia+GDP%22%29&amp;mode=Ar</li><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28inflation+OR+%22monetary+policy%22+OR+%22interest+rate%22+OR+economy%29+domainis%3</li></ul></details></td><td>Calendar rollover needed / unknown</td></tr><tr><td>USD</td><td>2026-12-24</td><td>Unknown / not recorded</td><td>policy</td><td>Excellent</td><td>Thin · ineligible<details><summary>1 reported source errors</summary><ul><li>429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Federal+Reserve%22+%28rates+OR+inflation+OR+policy+OR+economy%29&amp;mode=ArtList&amp;maxr</li></ul></details></td><td>Calendar rollover needed / unknown</td></tr></tbody></table></div>
       <p>BIS is monthly; IMF values are forecasts for the displayed years, not daily observations. IMF release vintage and Yahoo quote time are not recorded in older snapshots, so their freshness cannot be independently established here. Headline confidence and model/data quality are not probabilities of success.</p>
     </section>
   <section class="review-panel" id="validation-audit"><h2>Validation diagnostics</h2>
       <p>Original performance statistics below are retained for continuity. This separate audit explicitly checks the logged shadow evidence flag, coverage, confidence and unique market dates. Counts may therefore differ.</p>
-      <h3>Phase 2C baseline</h3><p>113 logged days · 113 distinct market dates · 84 rows without an exact signal creation timestamp.</p><div class="table-panel"><table><thead><tr><th>Horizon</th><th>Matured</th><th>Pending</th><th>Evidence excluded</th><th>Neutral signal</th><th>Missing rate</th><th>Missing date</th><th>Duplicate</th></tr></thead><tbody><tr><td>1D</td><td>770</td><td>7</td><td>0</td><td>0</td><td>14</td><td>0</td><td>0</td></tr><tr><td>5D</td><td>742</td><td>35</td><td>0</td><td>0</td><td>14</td><td>0</td><td>0</td></tr><tr><td>10D</td><td>707</td><td>70</td><td>0</td><td>0</td><td>14</td><td>0</td><td>0</td></tr><tr><td>20D</td><td>644</td><td>133</td><td>0</td><td>0</td><td>14</td><td>0</td><td>0</td></tr></tbody></table></div><h3>Phase 3A.3 evidence-gated audit</h3><p>99 logged days · 99 distinct market dates · 70 rows without an exact signal creation timestamp.</p><div class="table-panel"><table><thead><tr><th>Horizon</th><th>Matured</th><th>Pending</th><th>Evidence excluded</th><th>Neutral signal</th><th>Missing rate</th><th>Missing date</th><th>Duplicate</th></tr></thead><tbody><tr><td>1D</td><td>25</td><td>1</td><td>654</td><td>13</td><td>0</td><td>0</td><td>0</td></tr><tr><td>5D</td><td>24</td><td>2</td><td>654</td><td>13</td><td>0</td><td>0</td><td>0</td></tr><tr><td>10D</td><td>24</td><td>2</td><td>654</td><td>13</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div>
+      <h3>Phase 2C baseline</h3><p>113 logged days · 113 distinct market dates · 84 rows without an exact signal creation timestamp.</p><div class="table-panel"><table><thead><tr><th>Horizon</th><th>Matured</th><th>Pending</th><th>Evidence excluded</th><th>Neutral signal</th><th>Missing rate</th><th>Missing date</th><th>Duplicate</th></tr></thead><tbody><tr><td>1D</td><td>770</td><td>7</td><td>0</td><td>0</td><td>14</td><td>0</td><td>0</td></tr><tr><td>5D</td><td>742</td><td>35</td><td>0</td><td>0</td><td>14</td><td>0</td><td>0</td></tr><tr><td>10D</td><td>707</td><td>70</td><td>0</td><td>0</td><td>14</td><td>0</td><td>0</td></tr><tr><td>20D</td><td>644</td><td>133</td><td>0</td><td>0</td><td>14</td><td>0</td><td>0</td></tr></tbody></table></div><h3>Phase 3A.3 evidence-gated audit</h3><p>100 logged days · 99 distinct market dates · 70 rows without an exact signal creation timestamp.</p><div class="table-panel"><table><thead><tr><th>Horizon</th><th>Matured</th><th>Pending</th><th>Evidence excluded</th><th>Neutral signal</th><th>Missing rate</th><th>Missing date</th><th>Duplicate</th></tr></thead><tbody><tr><td>1D</td><td>25</td><td>1</td><td>661</td><td>13</td><td>0</td><td>0</td><td>0</td></tr><tr><td>5D</td><td>24</td><td>2</td><td>661</td><td>13</td><td>0</td><td>0</td><td>0</td></tr><tr><td>10D</td><td>24</td><td>2</td><td>661</td><td>13</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div>
       <p>Accuracy uses decisive outcomes only; neutral moves are excluded from its denominator. Overlapping horizons and currency correlations mean observations are not independent. These are reference-rate comparisons, not a tradable return or proof of predictive value. Signal timestamps missing from older logs prevent a full audit of information available at the time. New logs record UTC creation times; historical timestamps are not backfilled.</p>
     </section>
   
@@ -1203,7 +1203,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           <td><div class="table-score score-good">3.88</div><span>Opportunity <span class="delta-badge delta-down" title="Change vs 2026-12-23">▼ 0.01</span></span></td>
           <td><div class="table-score urgency-normal">2.55</div><span>Low <span class="delta-badge delta-flat" title="Change vs 2026-12-23">• 0.00</span></span></td>
           <td>1.72<span>Supports waiting <span class="delta-badge delta-flat" title="Change vs 2026-12-23">• 0.00</span></span></td>
-          <td><div class="table-score shadow-neutral">2.50</div><span>Relevant coverage / insufficient directional evidence · shadow</span></td>
+          <td><div class="table-score shadow-positive">3.62</div><span>Relevant coverage / insufficient directional evidence · shadow</span></td>
           <td>4.38</td>
           <td>1.08<span>50% coverage</span></td>
           <td>2.19<span>Balanced / uncertain</span></td>
@@ -1263,7 +1263,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           <td><div class="table-score score-good">3.51</div><span>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-23">▲ 0.23</span></span></td>
           <td><div class="table-score urgency-normal">2.81</div><span>Moderate <span class="delta-badge delta-down" title="Change vs 2026-12-23">▼ 0.10</span></span></td>
           <td>2.23<span>Mixed / neutral <span class="delta-badge delta-down" title="Change vs 2026-12-23">▼ 0.22</span></span></td>
-          <td><div class="table-score shadow-neutral">2.50</div><span>Relevant coverage / insufficient directional evidence · shadow</span></td>
+          <td><div class="table-score shadow-positive">3.62</div><span>Relevant coverage / insufficient directional evidence · shadow</span></td>
           <td>3.91</td>
           <td>1.24<span>50% coverage</span></td>
           <td>2.74<span>Balanced / uncertain</span></td>
@@ -1323,7 +1323,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
           <td><div class="table-score score-neutral">2.32</div><span>Opportunity <span class="delta-badge delta-up" title="Change vs 2026-12-23">▲ 0.08</span></span></td>
           <td><div class="table-score urgency-normal">2.65</div><span>Low <span class="delta-badge delta-down" title="Change vs 2026-12-23">▼ 0.02</span></span></td>
           <td>2.49<span>Mixed / neutral <span class="delta-badge delta-down" title="Change vs 2026-12-23">▼ 0.04</span></span></td>
-          <td><div class="table-score shadow-positive">3.68</div><span>Strengthening bias · shadow</span></td>
+          <td><div class="table-score shadow-positive">3.75</div><span>Relevant coverage / insufficient directional evidence · shadow</span></td>
           <td>2.46</td>
           <td>1.50<span>50% coverage</span></td>
           <td>2.01<span>Balanced / uncertain</span></td>
@@ -1360,7 +1360,7 @@ footer{color:#6f859e;font-size:.76rem;text-align:center;margin-top:26px}
   </section>
 
   <div class="notice"><strong>Phase 3A.3 shadow mode:</strong> the frozen Phase 2C baseline remains the sole source of Opportunity, Forward Outlook, Buy Urgency, suggested tranche and recommendation. The shadow layer now applies a hard target-currency relevance gate, pair-aware cross-currency direction semantics, a stricter official-content gate, English-language filtering and context-aware classification before scoring. Coverage is Strong, Adequate, Thin or Unavailable, and a minimum-evidence rule must pass before a directional call is validated. The shadow layer is logged separately and evaluated after 1, 5 and 10 trading days before any future decision is made about giving it model weight.<br><br><strong>Limitations:</strong> scoring is still headline/summary heuristic analysis rather than full-text or LLM interpretation, but generic uses of words such as “easing” no longer count unless they refer to monetary policy. Explicit against/versus and ticker-pair relationships are interpreted from the target currency viewpoint, but the headline-only model may still miss nuance, conditional statements or more complex multi-asset relationships. “Headline confidence” measures data coverage, source diversity, official-source participation and directional agreement; it is not a probability that the currency will move as indicated. The existing Phase 2C policy bias remains model-implied rather than futures-implied, and retail FX rates may differ from ECB reference rates.</div>
-  <footer>Model snapshot: 2026-12-24T21:40:33.846271+00:00 UTC · Page rendered: 2026-12-24T22:06:06.508270+00:00 UTC</footer>
+  <footer>Model snapshot: 2026-12-25T21:47:32.504651+00:00 UTC · Page rendered: 2026-12-25T21:47:33.821400+00:00 UTC</footer>
 </div>
 
 <script>

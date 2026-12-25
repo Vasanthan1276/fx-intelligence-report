@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T21:40:33.846271+00:00",
+  "generated_at_utc": "2026-12-25T21:47:32.504651+00:00",
   "latest_market_date": "2026-12-24",
   "base_currency": "SGD",
   "model_version": "2.2-phase2c-baseline",
@@ -7,8 +7,8 @@
   "phase": "Phase 3A.3 \u2014 direction semantics & source-quality news/event intelligence in shadow mode",
   "baseline_frozen": true,
   "shadow_mode": true,
-  "news_run_date_sgt": "2026-12-25",
-  "news_event_source": "Pair-aware relevance-filtered GDELT + official central-bank communications (1/7 usable; 3 thin; 50 API calls; 0 cache hits; 33 rate-limit retries)",
+  "news_run_date_sgt": "2026-12-26",
+  "news_event_source": "Pair-aware relevance-filtered GDELT + official central-bank communications (0/7 usable; 4 thin; 58 API calls; 0 cache hits; 48 rate-limit retries)",
   "previous_score_date": "2026-12-23",
   "primary_source": "ECB Data Portal API",
   "policy_source": "BIS policy data unavailable for this run",
@@ -160,8 +160,8 @@
       "inflation_next_pct": 3.2,
       "inflation_vs_sgd_current_pp": 1.4,
       "inflation_vs_sgd_next_pp": 1.0,
-      "validation_rate_sgd": 1.3896,
-      "validation_difference_pct": 0.01,
+      "validation_rate_sgd": 1.3884,
+      "validation_difference_pct": 0.07,
       "validation_status": "Excellent",
       "drivers": [
         "Historically attractive: current cost is in the cheapest 1% of the 5-year range.",
@@ -195,21 +195,21 @@
         "status": "Thin",
         "coverage_quality": "Thin",
         "evidence_eligible": false,
-        "score": 2.5,
+        "score": 3.62,
         "label": "Relevant coverage / insufficient directional evidence",
         "confidence_pct": 42,
-        "article_count": 5,
-        "retrieved_article_count": 5,
-        "rejected_article_count": 0,
-        "directional_article_count": 0,
+        "article_count": 6,
+        "retrieved_article_count": 17,
+        "rejected_article_count": 11,
+        "directional_article_count": 1,
         "official_directional_count": 0,
-        "media_directional_count": 0,
+        "media_directional_count": 1,
         "official_article_count": 5,
-        "media_article_count": 0,
-        "source_diversity": 1,
-        "agreement_pct": null,
+        "media_article_count": 1,
+        "source_diversity": 2,
+        "agreement_pct": 100,
         "query_attempts": 2,
-        "query_successes": 0,
+        "query_successes": 1,
         "horizon": "Short term (1\u201310 trading days)",
         "articles": [
           {
@@ -307,8 +307,7 @@
         ],
         "official_feed_errors": [],
         "query_errors": [
-          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22euro%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&maxrecords=12&",
-          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22European+Central+Bank%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=ArtLis"
+          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22euro%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&maxrecords=12&"
         ],
         "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
         "next_policy_event": null,
@@ -418,8 +417,8 @@
       "inflation_next_pct": 2.8,
       "inflation_vs_sgd_current_pp": 1.0,
       "inflation_vs_sgd_next_pp": 0.6,
-      "validation_rate_sgd": 1.6588,
-      "validation_difference_pct": 0.05,
+      "validation_rate_sgd": 1.6606,
+      "validation_difference_pct": 0.06,
       "validation_status": "Excellent",
       "drivers": [
         "Historically attractive: current cost is in the cheapest 13% of the 5-year range.",
@@ -457,8 +456,8 @@
         "label": "Relevant coverage / insufficient directional evidence",
         "confidence_pct": 42,
         "article_count": 4,
-        "retrieved_article_count": 19,
-        "rejected_article_count": 15,
+        "retrieved_article_count": 4,
+        "rejected_article_count": 0,
         "directional_article_count": 0,
         "official_directional_count": 0,
         "media_directional_count": 0,
@@ -467,7 +466,7 @@
         "source_diversity": 1,
         "agreement_pct": null,
         "query_attempts": 2,
-        "query_successes": 2,
+        "query_successes": 0,
         "horizon": "Short term (1\u201310 trading days)",
         "articles": [
           {
@@ -545,7 +544,10 @@
           }
         ],
         "official_feed_errors": [],
-        "query_errors": [],
+        "query_errors": [
+          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28sterling+OR+%22British+pound%22%29+%28forex+OR+currency+OR+%22exchange+rate%22%29&",
+          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Bank+of+England%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=ArtList&maxr"
+        ],
         "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
         "next_policy_event": null,
         "days_to_policy_event": null,
@@ -654,8 +656,8 @@
       "inflation_next_pct": 0.8,
       "inflation_vs_sgd_current_pp": -1.6,
       "inflation_vs_sgd_next_pp": -1.4,
-      "validation_rate_sgd": 1.5048,
-      "validation_difference_pct": 0.17,
+      "validation_rate_sgd": 1.5062,
+      "validation_difference_pct": 0.27,
       "validation_status": "Excellent",
       "drivers": [
         "5-year valuation is mid-range at the 39th cost percentile.",
@@ -703,12 +705,13 @@
         "source_diversity": 0,
         "agreement_pct": null,
         "query_attempts": 4,
-        "query_successes": 3,
+        "query_successes": 2,
         "horizon": "Short term (1\u201310 trading days)",
         "articles": [],
         "official_feed_errors": [],
         "query_errors": [
-          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Swiss+National+Bank%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=ArtList&"
+          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Swiss+National+Bank%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=ArtList&",
+          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28inflation+OR+%22monetary+policy%22+OR+%22interest+rate%22+OR+economy%29+domainis%3"
         ],
         "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
         "next_policy_event": null,
@@ -853,21 +856,21 @@
         "status": "Thin",
         "coverage_quality": "Thin",
         "evidence_eligible": false,
-        "score": 2.5,
+        "score": 3.62,
         "label": "Relevant coverage / insufficient directional evidence",
         "confidence_pct": 42,
-        "article_count": 2,
-        "retrieved_article_count": 22,
-        "rejected_article_count": 20,
-        "directional_article_count": 0,
+        "article_count": 3,
+        "retrieved_article_count": 12,
+        "rejected_article_count": 7,
+        "directional_article_count": 1,
         "official_directional_count": 0,
-        "media_directional_count": 0,
+        "media_directional_count": 1,
         "official_article_count": 2,
-        "media_article_count": 0,
-        "source_diversity": 1,
-        "agreement_pct": null,
+        "media_article_count": 1,
+        "source_diversity": 2,
+        "agreement_pct": 100,
         "query_attempts": 3,
-        "query_successes": 3,
+        "query_successes": 2,
         "horizon": "Short term (1\u201310 trading days)",
         "articles": [
           {
@@ -905,10 +908,32 @@
             "relevance_reasons": [
               "official policy/macro/FX content"
             ]
+          },
+          {
+            "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
+            "url": "http://www.zimbabwestar.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+            "domain": "zimbabwestar.com",
+            "seen_utc": "2026-12-25T10:15:00+00:00",
+            "direction": "strengthening",
+            "headline_score": 3.62,
+            "weight": 0.884,
+            "signal_terms": [
+              "+rate hike"
+            ],
+            "source_type": "media",
+            "source_name": "zimbabwestar.com",
+            "official": false,
+            "query_tag": "plan-2:96h",
+            "relevance_score": 78,
+            "relevance_reasons": [
+              "target-country macro"
+            ]
           }
         ],
         "official_feed_errors": [],
-        "query_errors": [],
+        "query_errors": [
+          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Japanese+yen%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&maxrec"
+        ],
         "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
         "next_policy_event": null,
         "days_to_policy_event": null,
@@ -1017,8 +1042,8 @@
       "inflation_next_pct": 3.1,
       "inflation_vs_sgd_current_pp": 1.6,
       "inflation_vs_sgd_next_pp": 0.9,
-      "validation_rate_sgd": 0.8437,
-      "validation_difference_pct": 0.34,
+      "validation_rate_sgd": 0.8446,
+      "validation_difference_pct": 0.23,
       "validation_status": "Excellent",
       "drivers": [
         "Historically attractive: current cost is in the cheapest 14% of the 5-year range.",
@@ -1066,13 +1091,14 @@
         "source_diversity": 0,
         "agreement_pct": null,
         "query_attempts": 4,
-        "query_successes": 2,
+        "query_successes": 0,
         "horizon": "Short term (1\u201310 trading days)",
         "articles": [],
         "official_feed_errors": [],
         "query_errors": [
           "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Australian+dollar%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&m",
-          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Reserve+Bank+of+Australia%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=Ar"
+          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Reserve+Bank+of+Australia%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=Ar",
+          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Australia+inflation%22+OR+%22Australia+jobs%22+OR+%22Australia+GDP%22%29&mode=A"
         ],
         "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
         "next_policy_event": null,
@@ -1182,8 +1208,8 @@
       "inflation_next_pct": 1.9,
       "inflation_vs_sgd_current_pp": -0.1,
       "inflation_vs_sgd_next_pp": -0.3,
-      "validation_rate_sgd": 0.3117,
-      "validation_difference_pct": 0.21,
+      "validation_rate_sgd": 0.312,
+      "validation_difference_pct": 0.11,
       "validation_status": "Excellent",
       "drivers": [
         "5-year valuation is mid-range at the 68th cost percentile.",
@@ -1231,11 +1257,12 @@
         "source_diversity": 0,
         "agreement_pct": null,
         "query_attempts": 4,
-        "query_successes": 3,
+        "query_successes": 2,
         "horizon": "Short term (1\u201310 trading days)",
         "articles": [],
         "official_feed_errors": [],
         "query_errors": [
+          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Malaysia+inflation%22+OR+%22Malaysia+growth%22+OR+%22Malaysia+GDP%22%29&mode=Ar",
           "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28inflation+OR+%22monetary+policy%22+OR+%22interest+rate%22+OR+economy%29+domainis%3"
         ],
         "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
@@ -1346,8 +1373,8 @@
       "inflation_next_pct": 2.8,
       "inflation_vs_sgd_current_pp": 1.3,
       "inflation_vs_sgd_next_pp": 0.6,
-      "validation_rate_sgd": 1.29848,
-      "validation_difference_pct": 0.05,
+      "validation_rate_sgd": 1.2981,
+      "validation_difference_pct": 0.08,
       "validation_status": "Excellent",
       "drivers": [
         "5-year valuation is mid-range at the 32nd cost percentile.",
@@ -1378,46 +1405,26 @@
       },
       "previous_score_date": "2026-12-23",
       "shadow_news": {
-        "status": "Available",
-        "coverage_quality": "Adequate",
-        "evidence_eligible": true,
-        "score": 3.68,
-        "label": "Strengthening bias",
-        "confidence_pct": 69,
+        "status": "Thin",
+        "coverage_quality": "Thin",
+        "evidence_eligible": false,
+        "score": 3.75,
+        "label": "Relevant coverage / insufficient directional evidence",
+        "confidence_pct": 42,
         "article_count": 4,
         "retrieved_article_count": 24,
-        "rejected_article_count": 20,
-        "directional_article_count": 2,
+        "rejected_article_count": 17,
+        "directional_article_count": 1,
         "official_directional_count": 0,
-        "media_directional_count": 2,
+        "media_directional_count": 1,
         "official_article_count": 0,
         "media_article_count": 4,
         "source_diversity": 3,
         "agreement_pct": 100,
-        "query_attempts": 3,
+        "query_attempts": 4,
         "query_successes": 3,
         "horizon": "Short term (1\u201310 trading days)",
         "articles": [
-          {
-            "title": "Fed Rate Hikes Could Rattle Stocks in 2027 . Here What History Says Investors Should Do .",
-            "url": "https://www.fool.com/investing/2026/12/22/fed-rate-hikes-could-rattle-stocks-in-2027-heres-what-history-says-investors-should-do/?source=iedfolrf0000001",
-            "domain": "fool.com",
-            "seen_utc": "2026-12-22T18:15:00+00:00",
-            "direction": "strengthening",
-            "headline_score": 3.62,
-            "weight": 0.707,
-            "signal_terms": [
-              "+rate hike"
-            ],
-            "source_type": "media",
-            "source_name": "fool.com",
-            "official": false,
-            "query_tag": "plan-2:96h",
-            "relevance_score": 92,
-            "relevance_reasons": [
-              "target central bank"
-            ]
-          },
           {
             "title": "Gold rises on softer greenback ahead of key US inflation data",
             "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
@@ -1432,7 +1439,7 @@
             "source_type": "media",
             "source_name": "businesstimes.com.sg",
             "official": false,
-            "query_tag": "plan-2:96h",
+            "query_tag": "plan-3:7d",
             "relevance_score": 86,
             "relevance_reasons": [
               "target currency/economy named"
@@ -1445,7 +1452,7 @@
             "seen_utc": "2026-12-22T04:00:00+00:00",
             "direction": "neutral",
             "headline_score": 2.5,
-            "weight": 0.7,
+            "weight": 0.583,
             "signal_terms": [],
             "source_type": "media",
             "source_name": "freemalaysiatoday.com",
@@ -1463,7 +1470,7 @@
             "seen_utc": "2026-12-22T01:15:00+00:00",
             "direction": "neutral",
             "headline_score": 2.5,
-            "weight": 0.7,
+            "weight": 0.583,
             "signal_terms": [],
             "source_type": "media",
             "source_name": "businesstimes.com.sg",
@@ -1473,10 +1480,30 @@
             "relevance_reasons": [
               "target currency/economy named"
             ]
+          },
+          {
+            "title": "US inflation stands at 3 . 8 % in November as consumer spending picks up",
+            "url": "http://www.irishsun.com/news/279521173/us-inflation-stands-at-38-in-november-as-consumer-spending-picks-up",
+            "domain": "irishsun.com",
+            "seen_utc": "2026-12-23T21:15:00+00:00",
+            "direction": "neutral",
+            "headline_score": 2.5,
+            "weight": 0.689,
+            "signal_terms": [],
+            "source_type": "media",
+            "source_name": "irishsun.com",
+            "official": false,
+            "query_tag": "plan-3:7d",
+            "relevance_score": 78,
+            "relevance_reasons": [
+              "target-country macro"
+            ]
           }
         ],
         "official_feed_errors": [],
-        "query_errors": [],
+        "query_errors": [
+          "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Federal+Reserve%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=ArtList&maxr"
+        ],
         "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
         "next_policy_event": null,
         "days_to_policy_event": null,

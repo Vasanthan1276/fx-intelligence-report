@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-24T22:06:06.321372+00:00",
-  "snapshot_at_utc": "2026-12-24T21:40:33.846271+00:00",
+  "generated_at_utc": "2026-12-25T21:47:33.610104+00:00",
+  "snapshot_at_utc": "2026-12-25T21:47:32.504651+00:00",
   "note": "Diagnostic counts only. Original performance files and frozen model are unchanged. Horizon samples overlap and are not independent; no spread, fees or execution timing are modelled.",
   "baseline": {
     "logged_days": 113,
@@ -46,7 +46,7 @@
     }
   },
   "shadow": {
-    "logged_days": 99,
+    "logged_days": 100,
     "unique_market_dates": 99,
     "rows_without_observed_timestamp": 70,
     "horizons": {
@@ -55,7 +55,7 @@
         "pending": 1,
         "missing_entry": 0,
         "missing_market_date": 0,
-        "excluded_evidence": 654,
+        "excluded_evidence": 661,
         "excluded_neutral": 13,
         "duplicate": 0
       },
@@ -64,7 +64,7 @@
         "pending": 2,
         "missing_entry": 0,
         "missing_market_date": 0,
-        "excluded_evidence": 654,
+        "excluded_evidence": 661,
         "excluded_neutral": 13,
         "duplicate": 0
       },
@@ -73,7 +73,7 @@
         "pending": 2,
         "missing_entry": 0,
         "missing_market_date": 0,
-        "excluded_evidence": 654,
+        "excluded_evidence": 661,
         "excluded_neutral": 13,
         "duplicate": 0
       }
