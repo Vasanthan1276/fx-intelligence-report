@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-29T01:04:56.732262+00:00",
+  "updated_at_utc": "2026-12-29T22:38:11.229508+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-29T00:43:44.242439+00:00",
+      "fetched_at_utc": "2026-12-29T22:19:20.814178+00:00",
       "payload": {
         "articles": [
           {
@@ -14,6 +14,16 @@
             "domain": "english.kontan.co.id",
             "language": "English",
             "sourcecountry": "Indonesia"
+          },
+          {
+            "url": "https://www.thedailystar.net/business/economy/news/dollar-gains-despite-bb-selling-another-175m-4373061",
+            "url_mobile": "",
+            "title": "Dollar gains despite BB selling another $175m",
+            "seendate": "20261229T213000Z",
+            "socialimage": "",
+            "domain": "thedailystar.net",
+            "language": "English",
+            "sourcecountry": "Bangladesh"
           },
           {
             "url": "https://dailypioneer.com/business/rupee-falls-9-paise-93-10-against-us-dollar",
@@ -66,11 +76,31 @@
             "sourcecountry": "Romania"
           },
           {
+            "url": "https://www.stiripesurse.ro/euro-trades-at-ron-53491_3947926",
+            "url_mobile": "",
+            "title": "Euro trades at RON 5 . 3491",
+            "seendate": "20261229T141500Z",
+            "socialimage": "https://www.stiripesurse.ro/media/images/202505/1600x900/media-174661003228105400.webp",
+            "domain": "stiripesurse.ro",
+            "language": "English",
+            "sourcecountry": "Romania"
+          },
+          {
             "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollar-riyal-dirham-euro-28-december-2026/",
             "url_mobile": "",
             "title": "Currency exchange rates in Pakistan today : Dollar , Riyal , Dirham & Euro 28 December 2026",
             "seendate": "20261228T080000Z",
             "socialimage": "https://pakobserver.net/wp-content/uploads/2026/05/dollar-riyal-and-other-currency-exchange-rates-in-pakistan-today-26-may-2026-pakobserver-756848.jpg",
+            "domain": "pakobserver.net",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollar-riyal-dirham-euro-29-december-2026/",
+            "url_mobile": "",
+            "title": "Currency exchange rates in Pakistan today : Dollar , Riyal , Dirham & Euro 29 December 2026",
+            "seendate": "20261229T080000Z",
+            "socialimage": "https://pakobserver.net/wp-content/uploads/2025/02/pakistans-first-current-account-deficit-in-over-six-months-hits-420-million-pakobserver-665536.jpg",
             "domain": "pakobserver.net",
             "language": "English",
             "sourcecountry": "Pakistan"
@@ -94,36 +124,6 @@
             "domain": "dailyforex.com",
             "language": "English",
             "sourcecountry": "United Kingdom"
-          },
-          {
-            "url": "https://kenya-today.com/report-sao-tome-and-principe-leads-list-of-africas-ten-weakest-currencies-in-2026-48131/",
-            "url_mobile": "",
-            "title": "S\u00e3o Tom\u00e9 and Pr\u00edncipe leads list of Africa ten weakest currencies in 2026",
-            "seendate": "20261228T061500Z",
-            "socialimage": "https://kenya-today.com/_kt/responsive/156365aeba9596dedbb5a19068d82b17/1200.webp",
-            "domain": "kenya-today.com",
-            "language": "English",
-            "sourcecountry": "Kenya"
-          },
-          {
-            "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870239",
-            "url_mobile": "",
-            "title": "Stocks falter on chip woes ; attack on Cuba lifts dollar",
-            "seendate": "20261228T170000Z",
-            "socialimage": "https://img.taipeitimes.com/images/2026/12/29/P09-261229-321.jpg",
-            "domain": "taipeitimes.com",
-            "language": "English",
-            "sourcecountry": "Taiwan"
-          },
-          {
-            "url": "https://www.business-standard.com/finance/news/volatile-ride-ahead-but-rupee-set-to-navigate-with-more-resilience-in-2027-126122700304_1.html",
-            "url_mobile": "https://www.business-standard.com/amp/finance/news/volatile-ride-ahead-but-rupee-set-to-navigate-with-more-resilience-in-2027-126122700304_1.html",
-            "title": "Volatile ride ahead , but rupee set to navigate with more resilience in 2027",
-            "seendate": "20261227T101500Z",
-            "socialimage": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/28/thumb/fitandfill/1200X628/1793156014-5949.jpg",
-            "domain": "business-standard.com",
-            "language": "English",
-            "sourcecountry": "India"
           }
         ]
       }
@@ -387,95 +387,208 @@
       }
     },
     "96h|\"Bank of Japan\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-25T21:32:02.244597+00:00",
+      "fetched_at_utc": "2026-12-29T22:24:34.224746+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://jo24.net/article/586794",
+            "url": "https://mainichi.jp/articles/20261228/k00/00m/020/078000c",
             "url_mobile": "",
-            "title": "\u062c\u0648 24 : \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u064a\u062d\u0627\u0641\u0638 \u0639\u0644\u0649 \u0642\u0648\u062a\u0647 \u0642\u0628\u064a\u0644 \u0635\u062f\u0648\u0631 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u0636\u062e\u0645 \u0627\u0644\u0623\u0645\u064a\u0631\u0643\u064a\u0629",
-            "seendate": "20261222T063000Z",
-            "socialimage": "https://media.jo24.net/7241696f-68ed-404b-89ac-18b4115bedc5.webp?v=1797917041958",
-            "domain": "jo24.net",
-            "language": "Arabic",
-            "sourcecountry": "Jordan"
+            "title": "\u7c73\u6b27\u4e2d\u592e\u9280\u884c\u306e\u5229\u4e0a\u3052\u306b\u3088\u308b\u5186\u5b89\u3092\u61f8\u5ff5 \u65e5\u928012\u6708\u4f1a\u5408\u4e3b\u306a\u610f\u898b",
+            "seendate": "20261228T051500Z",
+            "socialimage": "https://cdn.mainichi.jp/vol1/2024/03/11/20240311k0000m020262000p/0c10.jpg?1",
+            "domain": "mainichi.jp",
+            "language": "Japanese",
+            "sourcecountry": "Japan"
           },
           {
-            "url": "https://alquds.com/ar/posts/532406-global-economy-survives-iran-war-hormuz-2026",
+            "url": "https://www.nippon.com/en/articles/-/59617",
             "url_mobile": "",
-            "title": "\u0635\u0645\u0648\u062f \u0627\u0644\u0627\u0642\u062a\u0635\u0627\u062f \u0627\u0644\u0639\u0627\u0644\u0645\u064a \u0641\u064a 2026 \u0631\u063a\u0645 \u0635\u062f\u0645\u0629 \u0627\u0644\u0637\u0627\u0642\u0629 \u0648\u0631\u0641\u0639 \u0627\u0644\u0641\u0627\u0626\u062f\u0629",
-            "seendate": "20261225T120000Z",
-            "socialimage": "https://cdn.alquds.com/uploads/22f352bba6194de5c2cba35edb2eb4b9.jpg",
-            "domain": "alquds.com",
-            "language": "Arabic",
-            "sourcecountry": "Israel"
+            "title": "BOJ Member Warned against Holding Off Rate Hike at Dec . Meeting",
+            "seendate": "20261228T071500Z",
+            "socialimage": "https://nippon.ismcdn.jp/mwimgs/e/8/1200wm/img_e80f2a0fa4a3224878c0a9313c59679b17327.jpg",
+            "domain": "nippon.com",
+            "language": "English",
+            "sourcecountry": "Japan"
           },
           {
-            "url": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
+            "url": "https://www.businesstimes.com.sg/opinion-features/can-asia-pull-another-great-escape",
+            "url_mobile": "",
+            "title": "Can Asia pull off another great escape ? ",
+            "seendate": "20261228T063000Z",
+            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/3c5e721a769ab7c9badd2c2b107f749c45c9135e97e405ddb89f11de00dfe114?t=og&f=webp",
+            "domain": "businesstimes.com.sg",
+            "language": "English",
+            "sourcecountry": "Singapore"
+          },
+          {
+            "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/30/2003870302",
+            "url_mobile": "",
+            "title": "EDITORIAL : AI trends driving monetary policy",
+            "seendate": "20261229T193000Z",
+            "socialimage": "",
+            "domain": "taipeitimes.com",
+            "language": "English",
+            "sourcecountry": "Taiwan"
+          },
+          {
+            "url": "https://it.euronews.com/2026/12/28/trump-attacca-la-fed-nemico-piu-grande-degli-usa-e-chiede-tagli-ai-tassi",
+            "url_mobile": "",
+            "title": "Trump attacca la Fed , nemico  pi\u00f9 grande  degli united states , e chiede tagli ai tassi",
+            "seendate": "20261228T111500Z",
+            "socialimage": "https://images.euronews.com/articles/stories/10/05/03/05/1200x675_cmsv2_590d51c4-9a7e-5b7f-936a-a99c79b0401c-10050305.jpg",
+            "domain": "it.euronews.com",
+            "language": "Italian",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://naharnet.com/stories/en/324640-world-shares-are-mixed-after-chip-stocks-sank-on-wall-street-while-brent-crude-falls-3",
             "url_mobile": "",
             "title": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 % ",
-            "seendate": "20261223T143000Z",
-            "socialimage": "https://www.sandiegouniontribune.com/wp-content/uploads/2024/06/Skyline_Fallback_Image_flat.jpg",
-            "domain": "sandiegouniontribune.com",
+            "seendate": "20261228T150000Z",
+            "socialimage": "http://images3.naharnet.com/images/278213/w140.jpg",
+            "domain": "naharnet.com",
+            "language": "English",
+            "sourcecountry": "Syria"
+          },
+          {
+            "url": "https://www.aol.com/articles/euro-set-worst-since-2015-015141000.html",
+            "url_mobile": "",
+            "title": "Euro set for worst year since 2015 ; yen on intervention watch",
+            "seendate": "20261228T023000Z",
+            "socialimage": "https://hermes.media.transform.aol.com/6b4391d87e63564afd37751383082c240bacaa87/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/28/c645f874-1d86-32bc-8117-9700ef70451b/9e2c7959-27b7-4b60-a6d4-dde625b34758.jpg",
+            "domain": "aol.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "https://www.newspim.com/news/view/20261222000057",
-            "url_mobile": "https://m.newspim.com/news/view/20261222000057",
-            "title": " [ \ucc44\uad8c / \uc678\ud658 ] \ub274\uc695 \uc99d\uc2dc \ubc18\ub4f1\uc5d0 10\ub144\ubb3c \uae08\ub9ac 5 % \ub3cc\ud30c \u2026 \ub2ec\ub7ec\ub294 \uc57d\uc138",
-            "seendate": "20261221T231500Z",
-            "socialimage": "https://img.newspim.com/news/2026/12/22/2612220717493510_t1.jpg",
-            "domain": "newspim.com",
-            "language": "Korean",
-            "sourcecountry": "South Korea"
-          },
-          {
-            "url": "http://www.zimbabwestar.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
-            "url_mobile": "",
-            "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
-            "seendate": "20261225T101500Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/818b4a2/7524d90a-1e42-4ac2-a6fc-2bd5ad9293ef/0/ANI-20261225054543-600x315.jpg",
-            "domain": "zimbabwestar.com",
+            "url": "https://dunyanews.tv/en/Business/990535-euro-set-for-worst-year-since-2015-yen-on-intervention-watch",
+            "url_mobile": "https://dunyanews.tv/amp/english/990535.php",
+            "title": "Euro set for worst year since 2015 ; yen on intervention watch",
+            "seendate": "20261228T070000Z",
+            "socialimage": "https://img.dunyanews.tv/news/2026/December/12-28-26/news_big_images/990535_88991938.jpg",
+            "domain": "dunyanews.tv",
             "language": "English",
-            "sourcecountry": "Zimbabwe"
+            "sourcecountry": "Pakistan"
           },
           {
-            "url": "http://www.afghanistannews.net/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+            "url": "https://www.teleborsa.it/News/2026/12/28/valute-il-dollaro-si-rafforza-in-un-contesto-incerto-53.html",
+            "url_mobile": "https://www.teleborsa.it/AMP/News/2026/12/28/valute-il-dollaro-si-rafforza-in-un-contesto-incerto-53.html",
+            "title": "Valute , il dollaro si rafforza in un contesto incerto",
+            "seendate": "20261228T131500Z",
+            "socialimage": "https://images.teleborsa.it/t/stabile/99667.t.W600.H340.M4.jpg",
+            "domain": "teleborsa.it",
+            "language": "Italian",
+            "sourcecountry": "Italy"
+          },
+          {
+            "url": "https://thepaper24-7.com/2026/12/trump-fed-most-dangerous-enemy/",
             "url_mobile": "",
-            "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
-            "seendate": "20261225T101500Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/818b4a2/7524d90a-1e42-4ac2-a6fc-2bd5ad9293ef/0/ANI-20261225054543-600x315.jpg",
-            "domain": "afghanistannews.net",
-            "language": "English",
-            "sourcecountry": "Afghanistan"
-          },
-          {
-            "url": "http://www.irishsun.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
-            "url_mobile": "",
-            "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
-            "seendate": "20261225T120000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/818b4a2/7524d90a-1e42-4ac2-a6fc-2bd5ad9293ef/0/ANI-20261225054543-600x315.jpg",
-            "domain": "irishsun.com",
-            "language": "English",
-            "sourcecountry": "Ireland"
-          },
-          {
-            "url": "https://www.insidermonkey.com/news/10-next-generation-stocks-to-buy-according-to-hedge-funds-1880270/",
-            "url_mobile": "https://www.insidermonkey.com/news/10-next-generation-stocks-to-buy-according-to-hedge-funds-1880270/?amp=1",
-            "title": "10 Next Generation Stocks to Buy According to Hedge Funds",
-            "seendate": "20261222T181500Z",
-            "socialimage": "https://d2gr5kl7dt2z3t.cloudfront.net/blog/wp-content/uploads/2023/12/08075032/AEF-insidermonkey-1702039830466.jpg",
-            "domain": "insidermonkey.com",
+            "title": "Trump Calls Federal Reserve the U . S .  Most Dangerous Enemy  ",
+            "seendate": "20261229T054500Z",
+            "socialimage": "https://thepaper24-7.com/wp-content/uploads/2026/12/donald-trump-speaking-to-reporters-before-boarding-air-force-one-1.jpg",
+            "domain": "thepaper24-7.com",
             "language": "English",
             "sourcecountry": "United States"
+          },
+          {
+            "url": "http://www.kitco.com/news/off-the-wire/2026-12-29/dollar-slips-thin-trading-fed-minutes-loom-0",
+            "url_mobile": "",
+            "title": "Dollar slips in thin trading as Fed minutes loom",
+            "seendate": "20261229T191500Z",
+            "socialimage": "https://images.kitco.com/img/extract_0_0_1279_720,width_1200,enlarge,format_jpeg/icms/a1b24c45-3549-4749-8ff8-49b0b966f967.webp",
+            "domain": "kitco.com",
+            "language": "English",
+            "sourcecountry": "China"
+          },
+          {
+            "url": "https://www.nikkei.com/article/DGXZQOUB291120Z21C26A2000000/",
+            "url_mobile": "",
+            "title": "\u7a3c\u304e\u3059\u304e\u6279\u5224\u3084\u30bd\u30cb\u30fc\u751f\u547d\u306e\u7d4c\u55b6 \uff65\uff65\uff65 2026\u5e74\u306e\u91d1\u878d\u3092\u77e5\u308b\u53d6\u6750\u30e1\u30e25\u9078",
+            "seendate": "20261229T213000Z",
+            "socialimage": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4100421029122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.57&fp-y=0.86&s=cc70f1b6e470ee4128bdde5f489d33c3",
+            "domain": "nikkei.com",
+            "language": "Japanese",
+            "sourcecountry": "Japan"
           }
         ]
       }
     },
     "7d|(\"euro area inflation\" OR \"euro area growth\" OR \"eurozone GDP\")": {
-      "fetched_at_utc": "2026-12-16T23:18:27.023816+00:00",
-      "payload": {}
+      "fetched_at_utc": "2026-12-29T22:26:09.763846+00:00",
+      "payload": {
+        "articles": [
+          {
+            "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+            "url_mobile": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.amp.html",
+            "title": "Europe Russian LNG Ban Arrives With Gas Storage at Five - Year Low",
+            "seendate": "20261229T010000Z",
+            "socialimage": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-28_fjypwda6ou.jpg",
+            "domain": "oilprice.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://investinglive.com/education/market-playbook-three-things-traders-should-do-before-the-first-trading-week-of-2027/",
+            "url_mobile": "",
+            "title": "Market playbook : Three things traders should do before the first trading week of 2027",
+            "seendate": "20261228T111500Z",
+            "socialimage": "https://investinglive.com/cms/media/images/TRADING%20DESK%20JOURNAL%20EDUCATION.jpg?&format=webp",
+            "domain": "investinglive.com",
+            "language": "English",
+            "sourcecountry": ""
+          },
+          {
+            "url": "http://www.afghanistannews.net/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+            "url_mobile": "",
+            "title": "Rising living costs weigh on holiday celebrations across Europe",
+            "seendate": "20261225T101500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/82ab4a9/1b76dd44-061c-423a-9d42-e9a3a9ea9ac1/0/XxjidwE000012-20261225-CBMFN0A001-600x315.jpg",
+            "domain": "afghanistannews.net",
+            "language": "English",
+            "sourcecountry": "Afghanistan"
+          },
+          {
+            "url": "http://www.zimbabwestar.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+            "url_mobile": "",
+            "title": "Rising living costs weigh on holiday celebrations across Europe",
+            "seendate": "20261225T101500Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/82ab4a9/1b76dd44-061c-423a-9d42-e9a3a9ea9ac1/0/XxjidwE000012-20261225-CBMFN0A001-600x315.jpg",
+            "domain": "zimbabwestar.com",
+            "language": "English",
+            "sourcecountry": "Zimbabwe"
+          },
+          {
+            "url": "http://www.japanherald.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+            "url_mobile": "",
+            "title": "Rising living costs weigh on holiday celebrations across Europe",
+            "seendate": "20261225T120000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/82ab4a9/1b76dd44-061c-423a-9d42-e9a3a9ea9ac1/0/XxjidwE000012-20261225-CBMFN0A001-600x315.jpg",
+            "domain": "japanherald.com",
+            "language": "English",
+            "sourcecountry": "Japan"
+          },
+          {
+            "url": "http://www.irishsun.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+            "url_mobile": "",
+            "title": "Rising living costs weigh on holiday celebrations across Europe",
+            "seendate": "20261225T120000Z",
+            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/82ab4a9/1b76dd44-061c-423a-9d42-e9a3a9ea9ac1/0/XxjidwE000012-20261225-CBMFN0A001-600x315.jpg",
+            "domain": "irishsun.com",
+            "language": "English",
+            "sourcecountry": "Ireland"
+          },
+          {
+            "url": "https://www.fixygen.ua/news/20261229/osnovni-ekonomichni-indikatori-ukrayini-ta-svitu-stanom-na-kinets-zhovtnya-2026-roku.html",
+            "url_mobile": "",
+            "title": "\u041e\u0441\u043d\u043e\u0432\u043d\u0456 \u0435\u043a\u043e\u043d\u043e\u043c\u0456\u0447\u043d\u0456 \u0456\u043d\u0434\u0438\u043a\u0430\u0442\u043e\u0440\u0438 \u0423\u043a\u0440\u0430\u0457\u043d\u0438 \u0442\u0430 \u0441\u0432\u0456\u0442\u0443 \u0441\u0442\u0430\u043d\u043e\u043c \u043d\u0430 \u043a\u0456\u043d\u0435\u0446\u044c \u0436\u043e\u0432\u0442\u043d\u044f 2026 \u0440\u043e\u043a\u0443",
+            "seendate": "20261229T191500Z",
+            "socialimage": "",
+            "domain": "fixygen.ua",
+            "language": "Ukrainian",
+            "sourcecountry": "Ukraine"
+          }
+        ]
+      }
     },
     "96h|(sterling OR \"British pound\") (forex OR currency OR \"exchange rate\")": {
       "fetched_at_utc": "2026-12-24T21:29:17.216435+00:00",
@@ -736,7 +849,7 @@
       }
     },
     "7d|(\"Australia inflation\" OR \"Australia jobs\" OR \"Australia GDP\")": {
-      "fetched_at_utc": "2026-12-29T00:56:05.355662+00:00",
+      "fetched_at_utc": "2026-12-29T22:32:28.715839+00:00",
       "payload": {
         "articles": [
           {
@@ -788,7 +901,7 @@
       "payload": {}
     },
     "96h|\"Swiss franc\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-29T01:02:03.438033+00:00",
+      "fetched_at_utc": "2026-12-29T22:36:49.677382+00:00",
       "payload": {
         "articles": [
           {
@@ -812,10 +925,30 @@
             "sourcecountry": "Ukraine"
           },
           {
+            "url": "https://econotimes.com/Dollar-Reaches-162-91-Yen-Its-Highest-Level-Since-Late-July-1790335",
+            "url_mobile": "",
+            "title": "Dollar Reaches 162 . 91 Yen , Its Highest Level Since Late July",
+            "seendate": "20261229T051500Z",
+            "socialimage": "https://f1.econotimes.com/article-media/articles/e989474fc6ea50d51b0e6f11dddc8710d792d7f52155f425e0bd00b9a680e689.webp",
+            "domain": "econotimes.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
             "url": "https://www.stiripesurse.ro/euro-trades-at-ron-53484_3947712",
             "url_mobile": "",
             "title": "Euro trades at RON 5 . 3484",
             "seendate": "20261228T161500Z",
+            "socialimage": "https://www.stiripesurse.ro/media/images/202505/1600x900/media-174661003228105400.webp",
+            "domain": "stiripesurse.ro",
+            "language": "English",
+            "sourcecountry": "Romania"
+          },
+          {
+            "url": "https://www.stiripesurse.ro/euro-trades-at-ron-53491_3947926",
+            "url_mobile": "",
+            "title": "Euro trades at RON 5 . 3491",
+            "seendate": "20261229T141500Z",
             "socialimage": "https://www.stiripesurse.ro/media/images/202505/1600x900/media-174661003228105400.webp",
             "domain": "stiripesurse.ro",
             "language": "English",
@@ -842,10 +975,30 @@
             "sourcecountry": "Croatia"
           },
           {
+            "url": "https://www.rsi.ch/info/economia/Verso-un-franco-forte-anche-nel-2027-soprattutto-contro-il-dollaro--4349851.html",
+            "url_mobile": "",
+            "title": "Verso un franco forte anche nel 2027 , soprattutto contro il dollaro",
+            "seendate": "20261229T120000Z",
+            "socialimage": "https://cleaver.cue.rsi.ch/public/incoming/4349857-jbseu2-keystone-highres-696551489.jpg/alternates/r16x9_1000/4349857-jbseu2-keystone-highres-696551489.jpg",
+            "domain": "rsi.ch",
+            "language": "Italian",
+            "sourcecountry": "Switzerland"
+          },
+          {
             "url": "https://en.dailypakistan.com.pk/28-Dec-2026/us-dollar-euro-and-pound-rates-in-pakistan-currency-market-update-28-december-2026",
             "url_mobile": "",
             "title": "US Dollar , Euro and Pound Rates in Pakistan : Currency Market Update",
             "seendate": "20261228T063000Z",
+            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/08/today-currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-26-august-2024-1724643528-6895.jpg",
+            "domain": "en.dailypakistan.com.pk",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "https://en.dailypakistan.com.pk/29-Dec-2026/us-dollar-euro-and-pound-rates-in-pakistan-currency-market-update-29-december-2026",
+            "url_mobile": "",
+            "title": "US Dollar , Euro and Pound Rates in Pakistan : Currency Market Update",
+            "seendate": "20261229T060000Z",
             "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/08/today-currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-26-august-2024-1724643528-6895.jpg",
             "domain": "en.dailypakistan.com.pk",
             "language": "English",
@@ -862,54 +1015,14 @@
             "sourcecountry": "Poland"
           },
           {
-            "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/invesco-tiene-la-crescita-cala-la-propensione-al-rischio-come-orientarsi-parola-al-mercato-2-nRC_27122026_1338_239133281.html",
+            "url": "https://bin.ua/news/finance/finances/350829-dolar-ssha-slabko-zminyuyetsya-do-osnovnix.html",
             "url_mobile": "",
-            "title": "Invesco : tiene la crescita , cala la propensione al rischio . Come orientarsi - PAROLA AL MERCATO - 2 - ",
-            "seendate": "20261227T144500Z",
-            "socialimage": "",
-            "domain": "borsaitaliana.it",
-            "language": "Italian",
-            "sourcecountry": "Italy"
-          },
-          {
-            "url": "https://ru.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027",
-            "url_mobile": "",
-            "title": "\u0424\u0438\u043d\u0430\u043d\u0441\u043e\u0432\u044b\u0435 \u0440\u044b\u043d\u043a\u0438 2026 \u0433\u043e\u0434\u0430 : \u043f\u043e\u0431\u0435\u0434\u0438\u0442\u0435\u043b\u0438 , \u043f\u0440\u043e\u0438\u0433\u0440\u0430\u0432\u0448\u0438\u0435 \u0438 \u0442\u0440\u0435\u043d\u0434\u044b 2027 - \u0433\u043e",
-            "seendate": "20261228T110000Z",
-            "socialimage": "https://images.euronews.com/articles/stories/10/03/87/90/1200x675_cmsv2_648b1e04-a443-5eb5-a490-4b3a5ac355d2-10038790.jpg",
-            "domain": "ru.euronews.com",
-            "language": "Russian",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "http://www.hongkongherald.com/news/279530479/wall-street-slides-on-trump-s-war-in-cuba",
-            "url_mobile": "",
-            "title": "Wall Street slides on Trump war in Cuba",
-            "seendate": "20261228T233000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/2ab3926/9c3cf611-0aa5-4174-9d1d-1c71c24eecba/3/US-markets-mixed-600x315.jpg",
-            "domain": "hongkongherald.com",
-            "language": "English",
-            "sourcecountry": "China"
-          },
-          {
-            "url": "http://www.caribbeanherald.com/news/279530479/wall-street-slides-on-trump-s-war-in-cuba",
-            "url_mobile": "",
-            "title": "Wall Street slides on Trump war in Cuba",
-            "seendate": "20261228T233000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/2ab3926/9c3cf611-0aa5-4174-9d1d-1c71c24eecba/3/US-markets-mixed-600x315.jpg",
-            "domain": "caribbeanherald.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "http://www.trinidadtimes.com/news/279530479/wall-street-slides-on-trump-s-war-in-cuba",
-            "url_mobile": "",
-            "title": "Wall Street slides on Trump war in Cuba",
-            "seendate": "20261228T230000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/2ab3926/9c3cf611-0aa5-4174-9d1d-1c71c24eecba/3/US-markets-mixed-600x315.jpg",
-            "domain": "trinidadtimes.com",
-            "language": "English",
-            "sourcecountry": "Trinidad and Tobago"
+            "title": "\u0414\u043e\u043b\u0430\u0440 \u0421\u0428\u0410 \u0441\u043b\u0430\u0431\u043a\u043e \u0437\u043c\u0456\u043d\u044e\u0454\u0442\u044c\u0441\u044f \u0434\u043e \u043e\u0441\u043d\u043e\u0432\u043d\u0438\u0445 \u0441\u0432\u0456\u0442\u043e\u0432\u0438\u0445 \u0432\u0430\u043b\u044e\u0442",
+            "seendate": "20261229T104500Z",
+            "socialimage": "https://bin.ua/uploads/posts/2026-12/1798537496_i490.jpg",
+            "domain": "bin.ua",
+            "language": "Ukrainian",
+            "sourcecountry": "Ukraine"
           }
         ]
       }
@@ -919,42 +1032,145 @@
       "payload": {}
     },
     "7d|(\"Switzerland inflation\" OR \"Swiss growth\" OR \"Switzerland GDP\")": {
-      "fetched_at_utc": "2026-12-25T21:46:31.535298+00:00",
-      "payload": {}
-    },
-    "96h|\"Bank of England\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-24T21:29:34.693474+00:00",
+      "fetched_at_utc": "2026-12-29T22:38:11.229490+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982",
+            "url": "https://www.swissinfo.ch/ara/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%D8%B1%D9%8A/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%D8%B1%D9%8A-%D9%81%D9%8A-2027/92567153",
             "url_mobile": "",
-            "title": "Forex Today 21 / 12 : Dollar Holds Near 21 - Month High",
-            "seendate": "20261221T131500Z",
-            "socialimage": "",
-            "domain": "dailyforex.com",
+            "title": "\u0627\u0644\u0627\u0642\u062a\u0635\u0627\u062f \u0627\u0644\u0633\u0648\u064a\u0633\u0631\u064a \u0641\u064a 2027 : \u0622\u0641\u0627\u0642 \u0627\u0644\u0646\u0645\u0648 \u0648\u0623\u0628\u0631\u0632 \u0627\u0644\u062a\u062d\u062f\u0651\u064a\u0627\u062a",
+            "seendate": "20261229T104500Z",
+            "socialimage": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/keystone-highres-570197467.jpg?ver=4929528d&fit=1200,800",
+            "domain": "swissinfo.ch",
+            "language": "Arabic",
+            "sourcecountry": "Switzerland"
+          }
+        ]
+      }
+    },
+    "96h|\"Bank of England\" (rates OR inflation OR policy OR economy)": {
+      "fetched_at_utc": "2026-12-29T22:27:35.479776+00:00",
+      "payload": {
+        "articles": [
+          {
+            "url": "https://www.aol.com/articles/six-days-2027-could-transform-060000000.html",
+            "url_mobile": "",
+            "title": "Six days in 2027 could transform the Bank of England",
+            "seendate": "20261228T070000Z",
+            "socialimage": "https://hermes.media.static.aol.com/media/2026/12/28/d7c85cee-d4d7-3c78-aaea-98941253b716/b8ec36c1-7602-4e05-af08-cc1dbf51d1d7.jpeg",
+            "domain": "aol.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.cityam.com/the-interest-rate-and-mortgage-pain-that-awaits-in-2027/",
+            "url_mobile": "",
+            "title": "The interest rate and mortgage pain that awaits in 2027",
+            "seendate": "20261229T160000Z",
+            "socialimage": "https://www.cityam.com/wp-content/uploads/2025/05/Bank-of-England.webp",
+            "domain": "cityam.com",
             "language": "English",
             "sourcecountry": "United Kingdom"
           },
           {
-            "url": "https://www.aol.co.uk/articles/barclays-sees-return-tracker-mortgage-000100000.html",
+            "url": "https://investinglive.com/central-bank-decisions-december-2026-insights-fortrade/",
             "url_mobile": "",
-            "title": "Barclays sees  return  of the tracker mortgage in 2026",
-            "seendate": "20261222T011500Z",
-            "socialimage": "https://hermes.media.static.aol.com/media/2026/12/22/06e6b200-e38a-3a84-80b6-67bcccfcaa0f/be8da68b-d675-4542-9953-6c4dd14e770e.jpg",
-            "domain": "aol.co.uk",
-            "language": "English",
-            "sourcecountry": "United Kingdom"
-          },
-          {
-            "url": "https://www.thenationalnews.com/news/uk/2026/12/22/uk-sanctions-push-second-iranian-bank-to-brink-of-collapse/",
-            "url_mobile": "",
-            "title": "UK sanctions push second Iranian bank to brink of collapse",
-            "seendate": "20261222T181500Z",
-            "socialimage": "https://www.thenationalnews.com/resizer/v2/OFJIJ33HZJC3TMFE2HMZ7S2R7E.jpg?auth=9e0c34bf0fdf79e1e400c7837b78aaa2ce2ed4d0f076b76a15a1b1a5da6062ff&focal=3509%2C1842",
-            "domain": "thenationalnews.com",
+            "title": "Central Bank Decisions in December 2026 : Insights from Fortrade",
+            "seendate": "20261228T111500Z",
+            "socialimage": "https://investinglive.com/cms/media/Processed/Categories/featured/Header-featured-1798447083-featured-1798447228.jpg?&format=webp",
+            "domain": "investinglive.com",
             "language": "English",
             "sourcecountry": ""
+          },
+          {
+            "url": "https://www.currencynews.co.uk/forecast/20261228-48058_pound-to-euro-week-ahead-forecast-buyers-to-see-1-20-before-2027.html",
+            "url_mobile": "",
+            "title": "Pound to Euro Week Ahead Forecast : Buyers to See 1 . 20 Before 2027 ? ",
+            "seendate": "20261228T074500Z",
+            "socialimage": "",
+            "domain": "currencynews.co.uk",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
+          },
+          {
+            "url": "https://www.theepochtimes.com/business/new-chair-and-rate-hikes-the-federal-reserves-2026-post-6142119",
+            "url_mobile": "",
+            "title": "New Chair and Rate Hikes : The Federal Reserve in 2026",
+            "seendate": "20261229T120000Z",
+            "socialimage": "https://img.theepochtimes.com/assets/uploads/2026/12/09/id6134853-2abd871154e4bd5c0658315b-vs-1080x720.jpg",
+            "domain": "theepochtimes.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://leseco.ma/business/marche-des-changes-le-dirham-se-renforce-face-a-leuro-et-au-dollar.html",
+            "url_mobile": "",
+            "title": "March\u00e9 des changes : le dirham se renforce face \u00e0 leuro et au dollar",
+            "seendate": "20261229T190000Z",
+            "socialimage": "https://leseco.ma/wp-content/uploads/2026/11/Dirham-Dollar.jpg",
+            "domain": "leseco.ma",
+            "language": "French",
+            "sourcecountry": "Morocco"
+          },
+          {
+            "url": "https://www.aleqt.com/%D8%A7%D9%84%D8%B1%D8%A3%D9%8A/3-%D8%B9%D9%88%D8%A7%D9%85%D9%84-%D8%AA%D8%B4%D9%83%D9%84-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D9%82%D8%AF-%D9%81%D9%8A-2027-3000228",
+            "url_mobile": "",
+            "title": "3 \u0639\u0648\u0627\u0645\u0644 \u062a\u0634\u0643\u0644 \u0623\u0633\u0648\u0627\u0642 \u0627\u0644\u0646\u0642\u062f \u0641\u064a 2027",
+            "seendate": "20261229T130000Z",
+            "socialimage": "https://assets.maestronewsroom.com/media/4e7901a2-38b4-4200-b148-f03672b4dc72/1797988807401-8a7a48fb84d76bf0.svg",
+            "domain": "aleqt.com",
+            "language": "Arabic",
+            "sourcecountry": "Saudi Arabia"
+          },
+          {
+            "url": "https://it.euronews.com/2026/12/27/prezzi-delle-case-in-calo-nel-mondo-italia-in-controtendenza-rispetto-allue-negli-ultimi-1",
+            "url_mobile": "",
+            "title": "Prezzi delle case in calo nel mondo , Italia in controtendenza rispetto allUe negli ultimi 15 anni",
+            "seendate": "20261227T153000Z",
+            "socialimage": "https://images.euronews.com/articles/stories/10/04/96/31/1200x675_cmsv2_a76f7f89-aea0-5cb5-84bd-897b4dd05861-10049631.jpg",
+            "domain": "it.euronews.com",
+            "language": "Italian",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.cityam.com/food-and-energy-inflation-set-to-surge-in-2027/",
+            "url_mobile": "",
+            "title": "Food and energy inflation set to surge in 2027",
+            "seendate": "20261229T204500Z",
+            "socialimage": "https://www.cityam.com/wp-content/uploads/2024/04/pexels-phaseexit-3028500-e1714394898248.jpg",
+            "domain": "cityam.com",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
+          },
+          {
+            "url": "https://www.bilan.ch/story/recession-pourquoi-les-experts-pourraient-se-tromper-856039318958",
+            "url_mobile": "",
+            "title": "R\u00e9cession : pourquoi les experts pourraient se tromper",
+            "seendate": "20261228T121500Z",
+            "socialimage": "https://cdn.unitycms.io/images/8QvhG_QOazoApwe5XEN14T.jpg?op=ocroped&val=1200,600,1000,571,145,0&sum=bpiFbNcBIhE",
+            "domain": "bilan.ch",
+            "language": "French",
+            "sourcecountry": "Switzerland"
+          },
+          {
+            "url": "https://www.ibtimes.com.au/10-stock-markets-shaping-global-outlook-2027-1882084",
+            "url_mobile": "",
+            "title": "10 Stock Markets to Watch in 2027 as AI Jitters , Higher Interest Rates and Oil Shocks Rattle Global Investors",
+            "seendate": "20261228T081500Z",
+            "socialimage": "https://d.ibtimes.com.au/en/full/203712/wall-street.jpg",
+            "domain": "ibtimes.com.au",
+            "language": "English",
+            "sourcecountry": "Australia"
+          },
+          {
+            "url": "https://www.cityam.com/will-there-be-a-sovereign-debt-crisis-in-2027-we-ask-the-experts/",
+            "url_mobile": "",
+            "title": "Will there be a sovereign debt crisis in 2027 ? We ask the experts",
+            "seendate": "20261229T063000Z",
+            "socialimage": "https://www.cityam.com/wp-content/uploads/2026/10/Frances-deficit-has-sparked-ECB-intervention-speculation.jpg",
+            "domain": "cityam.com",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
           }
         ]
       }
@@ -997,8 +1213,31 @@
       }
     },
     "7d|(\"Malaysia inflation\" OR \"Malaysia growth\" OR \"Malaysia GDP\")": {
-      "fetched_at_utc": "2026-12-24T21:35:26.749282+00:00",
-      "payload": {}
+      "fetched_at_utc": "2026-12-29T22:35:54.089997+00:00",
+      "payload": {
+        "articles": [
+          {
+            "url": "https://www.asiaone.com/malaysia/malaysia-new-airlines",
+            "url_mobile": "",
+            "title": "Malaysia draws 17 new airlines in 2026 , with 85 carriers now flying there , says MAHB",
+            "seendate": "20261228T070000Z",
+            "socialimage": "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/09102026-kl-airport.jpg?itok=wlXWXgzu",
+            "domain": "asiaone.com",
+            "language": "English",
+            "sourcecountry": "Singapore"
+          },
+          {
+            "url": "https://www.asiaone.com:443/malaysia/malaysia-new-airlines",
+            "url_mobile": "",
+            "title": "Malaysia draws 17 new airlines in 2026 , with 85 carriers now flying there , says MAHB",
+            "seendate": "20261228T060000Z",
+            "socialimage": "https://media.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/09102026-kl-airport.jpg?itok=wlXWXgzu",
+            "domain": "asiaone.com",
+            "language": "English",
+            "sourcecountry": "Singapore"
+          }
+        ]
+      }
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:bankofengland.co.uk": {
       "fetched_at_utc": "2026-12-29T00:53:31.714516+00:00",
@@ -1132,7 +1371,7 @@
       }
     },
     "96h|\"European Central Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-29T00:48:55.747321+00:00",
+      "fetched_at_utc": "2026-12-29T22:25:49.971092+00:00",
       "payload": {
         "articles": [
           {
@@ -1156,14 +1395,14 @@
             "sourcecountry": "Israel"
           },
           {
-            "url": "https://www.sofokleousin.gr/agores/kentrikes-trapezes-o-plithorismos-apeilei-tis-agores-to-stoixima-",
-            "url_mobile": "https://www.sofokleousin.gr/agores/kentrikes-trapezes-o-plithorismos-apeilei-tis-agores-to-stoixima-/amp",
-            "title": "\u039a\u03b5\u03bd\u03c4\u03c1\u03b9\u03ba\u03ad\u03c2 \u03c4\u03c1\u03ac\u03c0\u03b5\u03b6\u03b5\u03c2 : \u039f \u03c0\u03bb\u03b7\u03b8\u03c9\u03c1\u03b9\u03c3\u03bc\u03cc\u03c2 \u03b1\u03c0\u03b5\u03b9\u03bb\u03b5\u03af \u03c4\u03b9\u03c2 \u03b1\u03b3\u03bf\u03c1\u03ad\u03c2 \u2013 \u03a4\u03bf \u03c3\u03c4\u03bf\u03af\u03c7\u03b7\u03bc\u03b1 \u03c4\u03bf\u03c5 2027",
-            "seendate": "20261225T120000Z",
-            "socialimage": "https://cdn.sofokleousin.gr/sites/default/files/styles/ogimage/public/2026-08/1200-epitoki-katathes-.jpg?itok=h_l726pE",
-            "domain": "sofokleousin.gr",
-            "language": "Greek",
-            "sourcecountry": "Greece"
+            "url": "https://arabic.euronews.com/2026/12/29/three-ecb-hikes-later-where-in-europe-do-mortgages-cost-the-most-now",
+            "url_mobile": "",
+            "title": "\u0628\u0639\u062f 3 \u0632\u064a\u0627\u062f\u0627\u062a \u0644\u0644\u0641\u0627\u0626\u062f\u0629 \u0645\u0646 \u0627\u0644\u0628\u0646\u0643 \u0627\u0644\u0645\u0631\u0643\u0632\u064a \u0627\u0644\u0623\u0648\u0631\u0648\u0628\u064a .. \u0623\u064a\u0646 \u062a\u063a\u062f\u0648 \u0627\u0644\u0631\u0647\u0648\u0646 \u0627\u0644\u0639\u0642\u0627\u0631\u064a\u0629 \u0627\u0644\u0623\u0639\u0644\u0649 \u0643\u0644\u0641\u0629 \u061f ",
+            "seendate": "20261229T130000Z",
+            "socialimage": "https://images.euronews.com/articles/stories/10/05/10/15/1200x675_cmsv2_8691f516-44b0-5ff3-9289-961f7444f8d0-10051015.jpg",
+            "domain": "arabic.euronews.com",
+            "language": "Arabic",
+            "sourcecountry": "United States"
           },
           {
             "url": "https://www.poslovni.hr/vijesti/trump-zestoko-napao-fed-oni-su-najveci-i-najopasniji-neprijatelj-nase-zemlje-11111137",
@@ -1176,6 +1415,16 @@
             "sourcecountry": "Croatia"
           },
           {
+            "url": "https://www.madata.gr/epikairotita/economy/1003561-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia-ti-fernei-to-2027-gia-tin-elliniki-oikonomia.html",
+            "url_mobile": "https://www.madata.gr/amp/epikairotita/economy/1003561-anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia-ti-fernei-to-2027-gia-tin-elliniki-oikonomia.html",
+            "title": "\u0391\u03bd\u03ac\u03c0\u03c4\u03c5\u03be\u03b7 2 , 3 %, \u03b4\u03b7\u03bc\u03cc\u03c3\u03b9\u03b5\u03c2 \u03b5\u03c0\u03b5\u03bd\u03b4\u03cd\u03c3\u03b5\u03b9\u03c2 11 \u03b4\u03b9\u03c3 . \u03ba\u03b1\u03b9 \u03c5\u03c8\u03b7\u03bb\u03cc\u03c4\u03b5\u03c1\u03b1 \u03b5\u03c0\u03b9\u03c4\u03cc\u03ba\u03b9\u03b1 \u2013 \u03a4\u03b9 \u03c6\u03ad\u03c1\u03bd\u03b5\u03b9 \u03c4\u03bf 2027 \u03b3\u03b9\u03b1 \u03c4\u03b7\u03bd \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae \u03bf\u03b9\u03ba\u03bf\u03bd\u03bf\u03bc\u03af\u03b1",
+            "seendate": "20261229T091500Z",
+            "socialimage": "https://www.madata.gr/gimimage/1200/675/2026/12/anaptyxi-2-3-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia-ti-fernei-to-2027-gia-tin-elliniki-oikonomia.webp",
+            "domain": "madata.gr",
+            "language": "Greek",
+            "sourcecountry": "Greece"
+          },
+          {
             "url": "https://www.aol.com/articles/european-shares-muted-energy-gains-082649000.html",
             "url_mobile": "",
             "title": "European shares inch up as energy gains offset chip concerns",
@@ -1184,6 +1433,36 @@
             "domain": "aol.com",
             "language": "English",
             "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.vetogate.com/5801102",
+            "url_mobile": "",
+            "title": "\u0627\u0644\u064a\u0648\u0631\u0648 \u064a\u0648\u062f\u0639 \u0623\u0633\u0648\u0623 \u0623\u062f\u0627\u0621 \u0633\u0646\u0648\u064a \u0623\u0645\u0627\u0645 \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0645\u0646\u0630 2015 \u060c \u0648\u0631\u0647\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u0639\u0627\u0641\u064a \u062a\u062a\u062c\u0647 \u0625\u0644\u0649 2027",
+            "seendate": "20261229T084500Z",
+            "socialimage": "",
+            "domain": "vetogate.com",
+            "language": "Arabic",
+            "sourcecountry": "Egypt"
+          },
+          {
+            "url": "https://en.interfax.com.ua/news/projects/1259469.html",
+            "url_mobile": "https://en.interfax.com.ua/news/projects/1259469-amp.html",
+            "title": "Key economic indicators for Ukraine and the world as of the end of October 2026",
+            "seendate": "20261229T174500Z",
+            "socialimage": "https://media.interfax.com.ua/media/thumbs/images/2026/05/emqji/5s6a8oWcoJuC.jpg",
+            "domain": "en.interfax.com.ua",
+            "language": "English",
+            "sourcecountry": "Ukraine"
+          },
+          {
+            "url": "https://www.inewsgr.com/93/anaptyxi-23-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia--ti-fernei-to-2027-gia-tin-elliniki-oikonomia.htm",
+            "url_mobile": "https://www.inewsgr.com/93/anaptyxi-23-dimosies-ependyseis-11-dis-kai-ypsilotera-epitokia--ti-fernei-to-2027-gia-tin-elliniki-oikonomia.htm.amp",
+            "title": "\u0391\u03bd\u03ac\u03c0\u03c4\u03c5\u03be\u03b7 2 , 3 %, \u03b4\u03b7\u03bc\u03cc\u03c3\u03b9\u03b5\u03c2 \u03b5\u03c0\u03b5\u03bd\u03b4\u03cd\u03c3\u03b5\u03b9\u03c2 11 \u03b4\u03b9\u03c3 . \u03ba\u03b1\u03b9 \u03c5\u03c8\u03b7\u03bb\u03cc\u03c4\u03b5\u03c1\u03b1 \u03b5\u03c0\u03b9\u03c4\u03cc\u03ba\u03b9\u03b1 \u2013 \u03a4\u03b9 \u03c6\u03ad\u03c1\u03bd\u03b5\u03b9 \u03c4\u03bf 2027 \u03b3\u03b9\u03b1 \u03c4\u03b7\u03bd \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ae \u03bf\u03b9\u03ba\u03bf\u03bd\u03bf\u03bc\u03af\u03b1",
+            "seendate": "20261229T051500Z",
+            "socialimage": "https://images32.inewsgr.com/6118/61182720/1.jpg",
+            "domain": "inewsgr.com",
+            "language": "Greek",
+            "sourcecountry": "Greece"
           },
           {
             "url": "https://www.bankingnews.gr/diethni/articles/919551/trump-e-federal-reserve-einai-o-pio-epikindynos-echthros-tes-choras%20title=",
@@ -1206,54 +1485,14 @@
             "sourcecountry": "Greece"
           },
           {
-            "url": "https://www.tanea.gr/2026/12/27/economy/oosa-diplasia-anaptyksi-gia-tin-ellada-apo-tin-eyrozoni-ti-provlepei-gia-to-2027/",
+            "url": "https://www.heraldk.com/article/2026122816440476263",
             "url_mobile": "",
-            "title": "\u039f\u039f\u03a3\u0391 : \u0394\u03b9\u03c0\u03bb\u03ac\u03c3\u03b9\u03b1 \u03b1\u03bd\u03ac\u03c0\u03c4\u03c5\u03be\u03b7 \u03b3\u03b9\u03b1 \u03c4\u03b7\u03bd \u0395\u03bb\u03bb\u03ac\u03b4\u03b1 \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd \u0395\u03c5\u03c1\u03c9\u03b6\u03ce\u03bd\u03b7 \u2013 \u03a4\u03b9 \u03c0\u03c1\u03bf\u03b2\u03bb\u03ad\u03c0\u03b5\u03b9 \u03b3\u03b9\u03b1 \u03c4\u03bf 2027",
-            "seendate": "20261227T133000Z",
-            "socialimage": "https://www.tanea.gr/app/uploads/2026/12/metra-stiriksis-xrimata-ellada-euro-1200x630.png",
-            "domain": "tanea.gr",
-            "language": "Greek",
-            "sourcecountry": "Greece"
-          },
-          {
-            "url": "https://thepeninsulaqatar.com/category/World-Business",
-            "url_mobile": "",
-            "title": "World Business | The Peninsula Qatar",
-            "seendate": "20261227T120000Z",
-            "socialimage": "",
-            "domain": "thepeninsulaqatar.com",
-            "language": "English",
-            "sourcecountry": "Qatar"
-          },
-          {
-            "url": "https://biz.heraldcorp.com/article/10980825",
-            "url_mobile": "",
-            "title": "\uace0\uae08\ub9ac\uc5d0 \uc138\uacc4 \uc9d1\uac12 16\ubd84\uae30 \uc5f0\uc18d \ud558\ub77d \u2026 \ud1b5\uacc4 \uc791\uc131 \uc774\ud6c4 \ucd5c\uc7a5",
-            "seendate": "20261227T030000Z",
-            "socialimage": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.8b41f46352fc429b846ed6bd0f138150_P1.jpg",
-            "domain": "biz.heraldcorp.com",
+            "title": "\ud2b8\ub7fc\ud504 \uc791\uc2ec\ubc1c\uc5b8  \uc911\uad6d \u00b7 \ub7ec\uc2dc\uc544 \uc544\ub2cc  \uac00\uc7a5 \ud06c\uace0 \uc704\ud5d8\ud55c \uc801  \uc740 \uc5f0\uc900  ",
+            "seendate": "20261229T013000Z",
+            "socialimage": "https://wimg.heraldcorp.com/news/cms/2026/12/29/news-p.v1.20261219.bfbd5051456b4c01997e59145fe18e43_P1.jpg",
+            "domain": "heraldk.com",
             "language": "Korean",
             "sourcecountry": "South Korea"
-          },
-          {
-            "url": "https://english.aawsat.com/business/5357267-germany-biggest-beneficiary-euro",
-            "url_mobile": "",
-            "title": "Germany is the Biggest Beneficiary of the Euro",
-            "seendate": "20261227T070000Z",
-            "socialimage": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1926279_0.jpeg.webp?VersionId=qZwZDMWVWsWhyjHnaQ8xzaHkqaYTK40l",
-            "domain": "english.aawsat.com",
-            "language": "English",
-            "sourcecountry": "Syria"
-          },
-          {
-            "url": "https://www.rbc.ru/economics/27/12/2026/6b30cf5d0b035eb655fe1e91",
-            "url_mobile": "https://amp.rbc.ru/rbcnews/economics/27/12/2026/6b30cf5d0b035eb655fe1e91",
-            "title": "\u0413\u043b\u0430\u0432\u043d\u044b\u043c\u0438 \u0440\u0438\u0441\u043a\u0430\u043c\u0438 \u0434\u043b\u044f \u043d\u043e\u0432\u043e\u0433\u043e \u043f\u0440\u0435\u0437\u0438\u0434\u0435\u043d\u0442\u0430 \u0415\u0426\u0411 \u041f\u0430\u0431\u043b\u043e \u042d\u0440\u043d\u0430\u043d\u0434\u0435\u0441\u0430 \u0434\u0435 \u041a\u043e\u0441\u0430 \u0441\u0442\u0430\u043d\u0443\u0442 \u0440\u043e\u0441\u0442 \u0433\u043e\u0441\u0443\u0434\u0430\u0440\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0433\u043e \u0434\u043e\u043b\u0433\u0430 \u0435\u0432\u0440\u043e\u043f\u0435\u0439\u0441\u043a\u0438\u0445 \u0441\u0442\u0440\u0430\u043d \u0438 \u0440\u0438\u0441\u043a \u043d\u043e\u0432\u043e\u0433\u043e \u0434\u043e\u043b\u0433\u043e\u0432\u043e\u0433\u043e \u043a\u0440\u0438\u0437\u0438\u0441\u0430 FT \u0420\u0411\u041a",
-            "seendate": "20261227T094500Z",
-            "socialimage": "https://s0.rbk.ru/v6_top_pics/media/img/5/75/477983626600755.jpg",
-            "domain": "rbc.ru",
-            "language": "Russian",
-            "sourcecountry": "Russia"
           }
         ]
       }
@@ -1267,7 +1506,7 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:financialmarkets.bnm.gov.my": {
-      "fetched_at_utc": "2026-12-23T21:44:31.969677+00:00",
+      "fetched_at_utc": "2026-12-29T22:36:11.600756+00:00",
       "payload": {}
     },
     "7d|(\"Japan inflation\" OR \"Japan wages\" OR \"Japan GDP\")": {
