@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-30T22:39:00.371842+00:00",
-  "run_date_sgt": "2026-12-31",
-  "market_date": "2026-12-30",
+  "generated_at_utc": "2026-12-31T22:20:56.957234+00:00",
+  "run_date_sgt": "2027-01-01",
+  "market_date": "2026-12-31",
   "phase": "Phase 3A.3 \u2014 direction semantics & source-quality shadow mode",
-  "source": "Pair-aware relevance-filtered GDELT + official central-bank communications (1/7 usable; 5 thin; 57 API calls; 0 cache hits; 42 rate-limit retries)",
+  "source": "Pair-aware relevance-filtered GDELT + official central-bank communications (1/7 usable; 4 thin; 54 API calls; 0 cache hits; 40 rate-limit retries)",
   "lookback": "96h",
   "fallback_lookback": "7d",
   "official_lookback_days": 10,
@@ -12,38 +12,38 @@
   "currencies": {
     "USD": {
       "status": "Available",
-      "coverage_quality": "Strong",
+      "coverage_quality": "Adequate",
       "evidence_eligible": true,
-      "score": 2.12,
-      "label": "Mixed / neutral",
-      "confidence_pct": 64,
-      "article_count": 13,
-      "retrieved_article_count": 24,
-      "rejected_article_count": 10,
-      "directional_article_count": 3,
+      "score": 3.62,
+      "label": "Strengthening bias",
+      "confidence_pct": 73,
+      "article_count": 7,
+      "retrieved_article_count": 12,
+      "rejected_article_count": 5,
+      "directional_article_count": 2,
       "official_directional_count": 0,
-      "media_directional_count": 3,
+      "media_directional_count": 2,
       "official_article_count": 0,
-      "media_article_count": 13,
-      "source_diversity": 11,
-      "agreement_pct": 67,
+      "media_article_count": 7,
+      "source_diversity": 7,
+      "agreement_pct": 100,
       "query_attempts": 3,
-      "query_successes": 2,
+      "query_successes": 1,
       "horizon": "Short term (1\u201310 trading days)",
       "articles": [
         {
-          "title": "New Chair and Rate Hikes : The Federal Reserve in 2026",
-          "url": "https://www.theepochtimes.com/business/new-chair-and-rate-hikes-the-federal-reserves-2026-post-6142119",
-          "domain": "theepochtimes.com",
-          "seen_utc": "2026-12-29T12:00:00+00:00",
+          "title": "US Fed minutes signal further rate hikes",
+          "url": "https://www.prokerala.com/news/articles/a1855586.html",
+          "domain": "prokerala.com",
+          "seen_utc": "2026-12-31T07:00:00+00:00",
           "direction": "strengthening",
           "headline_score": 3.62,
-          "weight": 0.816,
+          "weight": 0.907,
           "signal_terms": [
             "+rate hike"
           ],
           "source_type": "media",
-          "source_name": "theepochtimes.com",
+          "source_name": "prokerala.com",
           "official": false,
           "query_tag": "plan-2:96h",
           "relevance_score": 92,
@@ -52,43 +52,23 @@
           ]
         },
         {
-          "title": "Rupee falls 9 paise to 93 . 10 against US dollar during early trade",
-          "url": "https://www.business-standard.com/finance/news/rupee-falls-9-paise-to-93-10-against-us-dollar-during-early-trade-126122800177_1.html",
-          "domain": "business-standard.com",
-          "seen_utc": "2026-12-28T07:30:00+00:00",
-          "direction": "weakening",
-          "headline_score": 1.25,
-          "weight": 0.7,
+          "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+          "url": "https://dunyanews.tv/en/Business/991126-gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook",
+          "domain": "dunyanews.tv",
+          "seen_utc": "2026-12-31T04:00:00+00:00",
+          "direction": "strengthening",
+          "headline_score": 3.62,
+          "weight": 0.816,
           "signal_terms": [
-            "-us dollar falls"
+            "+hawkish"
           ],
           "source_type": "media",
-          "source_name": "business-standard.com",
+          "source_name": "dunyanews.tv",
           "official": false,
-          "query_tag": "plan-1:96h",
-          "relevance_score": 86,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 92,
           "relevance_reasons": [
-            "target currency/economy named"
-          ]
-        },
-        {
-          "title": "Rupee Falls 9 Paise to 93 . 10 Against US Dollar in Early Trade",
-          "url": "https://www.deccanchronicle.com/business/economics/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade-2017979",
-          "domain": "deccanchronicle.com",
-          "seen_utc": "2026-12-28T07:15:00+00:00",
-          "direction": "weakening",
-          "headline_score": 1.25,
-          "weight": 0.7,
-          "signal_terms": [
-            "-us dollar falls"
-          ],
-          "source_type": "media",
-          "source_name": "deccanchronicle.com",
-          "official": false,
-          "query_tag": "plan-1:96h",
-          "relevance_score": 86,
-          "relevance_reasons": [
-            "target currency/economy named"
+            "target central bank"
           ]
         },
         {
@@ -98,7 +78,7 @@
           "seen_utc": "2026-12-30T21:45:00+00:00",
           "direction": "neutral",
           "headline_score": 2.5,
-          "weight": 0.907,
+          "weight": 0.816,
           "signal_terms": [],
           "source_type": "media",
           "source_name": "economictimes.indiatimes.com",
@@ -110,16 +90,34 @@
           ]
         },
         {
-          "title": "Will the Fed Hike Rates Again in January ? What Investors Should Watch in the Jan . 13 Data",
-          "url": "https://www.fool.com/investing/2026/12/30/will-the-fed-hike-rates-again-in-january-what-investors-should-watch-in-the-jan-13-data/",
-          "domain": "fool.com",
-          "seen_utc": "2026-12-30T15:30:00+00:00",
+          "title": "Fed Minutes May Clarify Inflation Outlook After December Rate Increase",
+          "url": "https://econotimes.com/Fed-Minutes-May-Clarify-Inflation-Outlook-After-December-Rate-Increase-1790694",
+          "domain": "econotimes.com",
+          "seen_utc": "2026-12-30T08:45:00+00:00",
           "direction": "neutral",
           "headline_score": 2.5,
-          "weight": 0.907,
+          "weight": 0.707,
           "signal_terms": [],
           "source_type": "media",
-          "source_name": "fool.com",
+          "source_name": "econotimes.com",
+          "official": false,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 92,
+          "relevance_reasons": [
+            "target central bank"
+          ]
+        },
+        {
+          "title": "Trump , The Fed , & The Real Enemy In Washington | Armstrong Economics",
+          "url": "https://www.armstrongeconomics.com/armstrongeconomics101/economics/trump-the-fed-the-real-enemy-in-washington/",
+          "domain": "armstrongeconomics.com",
+          "seen_utc": "2026-12-29T08:30:00+00:00",
+          "direction": "neutral",
+          "headline_score": 2.5,
+          "weight": 0.707,
+          "signal_terms": [],
+          "source_type": "media",
+          "source_name": "armstrongeconomics.com",
           "official": false,
           "query_tag": "plan-2:96h",
           "relevance_score": 92,
@@ -130,6 +128,7 @@
       ],
       "official_feed_errors": [],
       "query_errors": [
+        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22US+dollar%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&maxrecord",
         "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28inflation+OR+%22monetary+policy%22+OR+%22interest+rate%22+OR+economy%29+domainis%3"
       ],
       "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
@@ -145,13 +144,13 @@
       "score": 3.62,
       "label": "Relevant coverage / insufficient directional evidence",
       "confidence_pct": 42,
-      "article_count": 5,
-      "retrieved_article_count": 28,
+      "article_count": 4,
+      "retrieved_article_count": 27,
       "rejected_article_count": 23,
       "directional_article_count": 1,
       "official_directional_count": 0,
       "media_directional_count": 1,
-      "official_article_count": 4,
+      "official_article_count": 3,
       "media_article_count": 1,
       "source_diversity": 2,
       "agreement_pct": 100,
@@ -161,7 +160,7 @@
       "articles": [
         {
           "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
-          "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+          "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
           "domain": "boj.or.jp",
           "seen_utc": "2026-12-28T23:50:00+00:00",
           "direction": "neutral",
@@ -179,27 +178,9 @@
         },
         {
           "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-          "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
           "domain": "boj.or.jp",
           "seen_utc": "2026-12-27T23:50:00+00:00",
-          "direction": "neutral",
-          "headline_score": 2.5,
-          "weight": 1.124,
-          "signal_terms": [],
-          "source_type": "official",
-          "source_name": "Bank of Japan updates",
-          "official": true,
-          "query_tag": "official-feed",
-          "relevance_score": 96,
-          "relevance_reasons": [
-            "official policy/macro/FX content"
-          ]
-        },
-        {
-          "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-          "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
-          "domain": "boj.or.jp",
-          "seen_utc": "2026-12-22T23:50:00+00:00",
           "direction": "neutral",
           "headline_score": 2.5,
           "weight": 0.937,
@@ -214,10 +195,10 @@
           ]
         },
         {
-          "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-          "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+          "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
           "domain": "boj.or.jp",
-          "seen_utc": "2026-12-21T02:00:00+00:00",
+          "seen_utc": "2026-12-22T23:50:00+00:00",
           "direction": "neutral",
           "headline_score": 2.5,
           "weight": 0.937,
@@ -238,7 +219,7 @@
           "seen_utc": "2026-12-28T07:15:00+00:00",
           "direction": "strengthening",
           "headline_score": 3.62,
-          "weight": 0.707,
+          "weight": 0.589,
           "signal_terms": [
             "+rate hike"
           ],
@@ -261,45 +242,26 @@
       "event_calendar_source": "Bank of Japan MPM schedule"
     },
     "EUR": {
-      "status": "Thin",
-      "coverage_quality": "Thin",
+      "status": "Unavailable",
+      "coverage_quality": "Unavailable",
       "evidence_eligible": false,
       "score": 2.5,
-      "label": "Relevant coverage / insufficient directional evidence",
-      "confidence_pct": 41,
-      "article_count": 1,
+      "label": "Unavailable",
+      "confidence_pct": 0,
+      "article_count": 0,
       "retrieved_article_count": 1,
-      "rejected_article_count": 0,
+      "rejected_article_count": 1,
       "directional_article_count": 0,
       "official_directional_count": 0,
       "media_directional_count": 0,
-      "official_article_count": 1,
+      "official_article_count": 0,
       "media_article_count": 0,
-      "source_diversity": 1,
+      "source_diversity": 0,
       "agreement_pct": null,
-      "query_attempts": 3,
-      "query_successes": 0,
+      "query_attempts": 4,
+      "query_successes": 1,
       "horizon": "Short term (1\u201310 trading days)",
-      "articles": [
-        {
-          "title": "Philip R. Lane: The December 2026 monetary policy decision",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-          "domain": "ecb.europa.eu",
-          "seen_utc": "2026-12-21T00:00:00+00:00",
-          "direction": "neutral",
-          "headline_score": 2.5,
-          "weight": 0.937,
-          "signal_terms": [],
-          "source_type": "official",
-          "source_name": "ECB press releases and speeches",
-          "official": true,
-          "query_tag": "official-feed",
-          "relevance_score": 96,
-          "relevance_reasons": [
-            "official policy/macro/FX content"
-          ]
-        }
-      ],
+      "articles": [],
       "official_feed_errors": [],
       "query_errors": [
         "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22euro%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&maxrecords=12&",
@@ -330,7 +292,7 @@
       "source_diversity": 1,
       "agreement_pct": null,
       "query_attempts": 4,
-      "query_successes": 2,
+      "query_successes": 1,
       "horizon": "Short term (1\u201310 trading days)",
       "articles": [
         {
@@ -340,7 +302,7 @@
           "seen_utc": "2026-12-28T07:00:00+00:00",
           "direction": "neutral",
           "headline_score": 2.5,
-          "weight": 0.707,
+          "weight": 0.589,
           "signal_terms": [],
           "source_type": "media",
           "source_name": "aol.com",
@@ -355,7 +317,8 @@
       "official_feed_errors": [],
       "query_errors": [
         "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28sterling+OR+%22British+pound%22%29+%28forex+OR+currency+OR+%22exchange+rate%22%29&",
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22UK+inflation%22+OR+%22UK+wages%22+OR+%22UK+GDP%22%29&mode=ArtList&maxrecords=12"
+        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22UK+inflation%22+OR+%22UK+wages%22+OR+%22UK+GDP%22%29&mode=ArtList&maxrecords=12",
+        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28inflation+OR+%22monetary+policy%22+OR+%22interest+rate%22+OR+economy%29+domainis%3"
       ],
       "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
       "next_policy_event": null,
@@ -367,23 +330,43 @@
       "status": "Thin",
       "coverage_quality": "Thin",
       "evidence_eligible": false,
-      "score": 2.5,
+      "score": 1.38,
       "label": "Relevant coverage / insufficient directional evidence",
-      "confidence_pct": 33,
-      "article_count": 1,
-      "retrieved_article_count": 15,
-      "rejected_article_count": 14,
-      "directional_article_count": 0,
+      "confidence_pct": 42,
+      "article_count": 2,
+      "retrieved_article_count": 22,
+      "rejected_article_count": 20,
+      "directional_article_count": 1,
       "official_directional_count": 0,
-      "media_directional_count": 0,
+      "media_directional_count": 1,
       "official_article_count": 0,
-      "media_article_count": 1,
-      "source_diversity": 1,
-      "agreement_pct": null,
+      "media_article_count": 2,
+      "source_diversity": 2,
+      "agreement_pct": 100,
       "query_attempts": 4,
-      "query_successes": 3,
+      "query_successes": 4,
       "horizon": "Short term (1\u201310 trading days)",
       "articles": [
+        {
+          "title": "Experts tip an Australian dollar recovery by 2027 despite interest rate cuts",
+          "url": "https://www.afr.com/markets/debt-markets/dollar-to-rebound-even-as-rba-breaks-with-its-global-peers-20261231-p61pb7",
+          "domain": "afr.com",
+          "seen_utc": "2026-12-30T19:00:00+00:00",
+          "direction": "weakening",
+          "headline_score": 1.38,
+          "weight": 0.807,
+          "signal_terms": [
+            "-rate cut"
+          ],
+          "source_type": "media",
+          "source_name": "afr.com",
+          "official": false,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 86,
+          "relevance_reasons": [
+            "target currency/economy named"
+          ]
+        },
         {
           "title": "Weaker Australian dollar putting pressure on Reserve Bank , travellers",
           "url": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776",
@@ -404,9 +387,7 @@
         }
       ],
       "official_feed_errors": [],
-      "query_errors": [
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Reserve+Bank+of+Australia%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=Ar"
-      ],
+      "query_errors": [],
       "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
       "next_policy_event": null,
       "days_to_policy_event": null,
@@ -414,6 +395,56 @@
       "event_calendar_source": "Reserve Bank of Australia board schedule"
     },
     "MYR": {
+      "status": "Thin",
+      "coverage_quality": "Thin",
+      "evidence_eligible": false,
+      "score": 2.5,
+      "label": "Relevant coverage / insufficient directional evidence",
+      "confidence_pct": 34,
+      "article_count": 1,
+      "retrieved_article_count": 7,
+      "rejected_article_count": 6,
+      "directional_article_count": 0,
+      "official_directional_count": 0,
+      "media_directional_count": 0,
+      "official_article_count": 0,
+      "media_article_count": 1,
+      "source_diversity": 1,
+      "agreement_pct": null,
+      "query_attempts": 4,
+      "query_successes": 3,
+      "horizon": "Short term (1\u201310 trading days)",
+      "articles": [
+        {
+          "title": "BNM caps medical insurance premium hikes",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/31/bnm-caps-medical-insurance-premium-hikes",
+          "domain": "freemalaysiatoday.com",
+          "seen_utc": "2026-12-31T03:00:00+00:00",
+          "direction": "neutral",
+          "headline_score": 2.5,
+          "weight": 0.816,
+          "signal_terms": [],
+          "source_type": "media",
+          "source_name": "freemalaysiatoday.com",
+          "official": false,
+          "query_tag": "plan-2:96h",
+          "relevance_score": 92,
+          "relevance_reasons": [
+            "target central bank"
+          ]
+        }
+      ],
+      "official_feed_errors": [],
+      "query_errors": [
+        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Malaysian+ringgit%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&m"
+      ],
+      "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
+      "next_policy_event": null,
+      "days_to_policy_event": null,
+      "event_risk_label": "Calendar rollover needed",
+      "event_calendar_source": "Bank Negara Malaysia MPC schedule"
+    },
+    "CHF": {
       "status": "Unavailable",
       "coverage_quality": "Unavailable",
       "evidence_eligible": false,
@@ -421,8 +452,8 @@
       "label": "Unavailable",
       "confidence_pct": 0,
       "article_count": 0,
-      "retrieved_article_count": 0,
-      "rejected_article_count": 0,
+      "retrieved_article_count": 1,
+      "rejected_article_count": 1,
       "directional_article_count": 0,
       "official_directional_count": 0,
       "media_directional_count": 0,
@@ -436,77 +467,9 @@
       "articles": [],
       "official_feed_errors": [],
       "query_errors": [
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Malaysian+ringgit%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&m",
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Bank+Negara+Malaysia%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=ArtList",
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Malaysia+inflation%22+OR+%22Malaysia+growth%22+OR+%22Malaysia+GDP%22%29&mode=Ar"
-      ],
-      "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
-      "next_policy_event": null,
-      "days_to_policy_event": null,
-      "event_risk_label": "Calendar rollover needed",
-      "event_calendar_source": "Bank Negara Malaysia MPC schedule"
-    },
-    "CHF": {
-      "status": "Thin",
-      "coverage_quality": "Thin",
-      "evidence_eligible": false,
-      "score": 2.5,
-      "label": "Relevant coverage / insufficient directional evidence",
-      "confidence_pct": 35,
-      "article_count": 2,
-      "retrieved_article_count": 15,
-      "rejected_article_count": 13,
-      "directional_article_count": 0,
-      "official_directional_count": 0,
-      "media_directional_count": 0,
-      "official_article_count": 0,
-      "media_article_count": 2,
-      "source_diversity": 2,
-      "agreement_pct": null,
-      "query_attempts": 4,
-      "query_successes": 3,
-      "horizon": "Short term (1\u201310 trading days)",
-      "articles": [
-        {
-          "title": "What the outlook for Swiss economy in 2027 ?",
-          "url": "https://www.thelocal.ch/20261229/whats-the-outlook-for-swiss-economy-in-2027",
-          "domain": "thelocal.ch",
-          "seen_utc": "2026-12-29T16:30:00+00:00",
-          "direction": "neutral",
-          "headline_score": 2.5,
-          "weight": 0.795,
-          "signal_terms": [],
-          "source_type": "media",
-          "source_name": "thelocal.ch",
-          "official": false,
-          "query_tag": "plan-2:96h",
-          "relevance_score": 78,
-          "relevance_reasons": [
-            "target-country macro"
-          ]
-        },
-        {
-          "title": "Trump hits out at Switzerland for its key interest rate of zero",
-          "url": "https://www.swissinfo.ch/eng/swiss-economy/trump-hits-out-at-switzerland-for-its-key-interest-rate-of-zero/92604144",
-          "domain": "swissinfo.ch",
-          "seen_utc": "2026-12-28T12:15:00+00:00",
-          "direction": "neutral",
-          "headline_score": 2.5,
-          "weight": 0.689,
-          "signal_terms": [],
-          "source_type": "media",
-          "source_name": "swissinfo.ch",
-          "official": false,
-          "query_tag": "plan-2:96h",
-          "relevance_score": 78,
-          "relevance_reasons": [
-            "target-country macro"
-          ]
-        }
-      ],
-      "official_feed_errors": [],
-      "query_errors": [
-        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22Switzerland+inflation%22+OR+%22Swiss+growth%22+OR+%22Switzerland+GDP%22%29&mode"
+        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Swiss+franc%22+%28forex+OR+currency+OR+%22exchange+rate%22%29&mode=ArtList&maxreco",
+        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22Swiss+National+Bank%22+%28rates+OR+inflation+OR+policy+OR+economy%29&mode=ArtList&",
+        "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28inflation+OR+%22monetary+policy%22+OR+%22interest+rate%22+OR+economy%29+domainis%3"
       ],
       "method": "Target relevance gate + pair-aware direction semantics + strict official-content gate + paced/cached GDELT",
       "next_policy_event": null,
