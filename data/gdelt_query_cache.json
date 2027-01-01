@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T22:19:58.085261+00:00",
+  "updated_at_utc": "2027-01-01T22:46:32.747843+00:00",
   "entries": {
     "96h|\"US dollar\" (forex OR currency OR \"exchange rate\")": {
       "fetched_at_utc": "2026-12-30T22:20:44.319768+00:00",
@@ -129,128 +129,128 @@
       }
     },
     "7d|(\"US inflation\" OR \"US jobs\" OR \"US GDP\")": {
-      "fetched_at_utc": "2026-12-25T21:29:09.446075+00:00",
+      "fetched_at_utc": "2027-01-01T22:26:35.322658+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.ntv.com.tr/ntvpara/altin/galeri-altin-fiyatlari-2013ten-bu-yana-en-kotu-yilina-gidiyor-1756488",
+            "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70488478-amundi-us-inflation-expectations-10y-ucits-etf-gbp-hedged-dist-net-asset-value-s-015.htm",
             "url_mobile": "",
-            "title": "Alt\u0131n fiyatlar\u0131 2013  ten bu yana en k\u00f6t\u00fc y\u0131l\u0131na gidiyor",
-            "seendate": "20261221T061500Z",
-            "socialimage": "https://images.ntv.com.tr/images/altin21-260810.jpg?format=webp",
-            "domain": "ntv.com.tr",
-            "language": "Turkish",
-            "sourcecountry": "Turkey"
-          },
-          {
-            "url": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/altin-3-haftanin-dibini-gordu-ons-icin-yeni-hedef-fiyat-geldi-1837500",
-            "url_mobile": "",
-            "title": "Alt\u0131n 3 haftan\u0131n dibini g\u00f6rd\u00fc ! Ons i\u00e7in yeni hedef fiyat geldi",
-            "seendate": "20261222T063000Z",
-            "socialimage": "https://i.turkiyegazetesi.com.tr/images/2026/12/22/altin-3-haftanin-dibini-gordu-ons-icin-yeni-hedef-fiyat-geldi-1837500_20261222071243.jpg",
-            "domain": "turkiyegazetesi.com.tr",
-            "language": "Turkish",
-            "sourcecountry": "Turkey"
-          },
-          {
-            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/ringgit-opens-higher-against-us-dollar-on-sustained-demand",
-            "url_mobile": "",
-            "title": "Ringgit opens higher against US dollar on sustained demand",
-            "seendate": "20261222T040000Z",
-            "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/14ac9f2a-ringgit.webp",
-            "domain": "freemalaysiatoday.com",
+            "title": "Amundi US Inflation Expectations 10Y UCITS ETF GBP Hedged Dist : Net Asset Value ( s ) ",
+            "seendate": "20261230T090000Z",
+            "socialimage": "https://www.finanznachrichten.de/content/g/fb.png",
+            "domain": "finanznachrichten.de",
             "language": "English",
-            "sourcecountry": "Malaysia"
+            "sourcecountry": "Germany"
           },
           {
-            "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
+            "url": "https://www.rp.pl/komentarze/art45700021-prof-witold-orlowski-zycze-nam-dalszego-cudu",
             "url_mobile": "",
-            "title": "Gold rises on softer greenback ahead of key US inflation data",
-            "seendate": "20261221T061500Z",
-            "socialimage": "https://cassette.sphdigital.com.sg/image/businesstimes/3b690a6594aefc71a098c8ebe6182c829634d21efb93790f22e5ad731bc82050?t=og&f=webp",
-            "domain": "businesstimes.com.sg",
-            "language": "English",
-            "sourcecountry": "Singapore"
+            "title": "Polska prze\u017cywa cud gospodarczy . \u015awiat go dostrzega , Polacy - niekoniecznie",
+            "seendate": "20261231T060000Z",
+            "socialimage": "https://i.gremicdn.pl/image/free/067a93ee64161f408dac448d8c5b3773/?t=crop:6364:3947:nowe:0:413,resize:fill:2000:1250&ctx=preview",
+            "domain": "rp.pl",
+            "language": "Polish",
+            "sourcecountry": "Poland"
           },
           {
-            "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
+            "url": "https://www.haberturk.com/ekonomi/foto/2027-de-piyasalari-sarsabilecek-10-surpriz-3938282",
             "url_mobile": "",
-            "title": "Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows",
-            "seendate": "20261221T131500Z",
-            "socialimage": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg",
-            "domain": "cointelegraph.com",
-            "language": "English",
-            "sourcecountry": "China"
-          },
-          {
-            "url": "https://www.prabhasakshi.com/international/donald-trump-orders-review-of-us-job-offshoring-to-global-capability-centers",
-            "url_mobile": "https://www.prabhasakshi.com/amp/news/donald-trump-orders-review-of-us-job-offshoring-to-global-capability-centers",
-            "title": "donald trump orders review of us job offshoring to global capability centers",
-            "seendate": "20261225T101500Z",
-            "socialimage": "https://images.prabhasakshi.com/2026/12/25/donald-trump_large_143649_21.jpg",
-            "domain": "prabhasakshi.com",
-            "language": "Hindi",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.ntv.com.tr/yazarlar/dogan-ozkan/dunya-2027ye-siki-durusla-giriyor-1757091",
-            "url_mobile": "",
-            "title": "D\u00fcnya 2027  ye s\u0131k\u0131 duru\u015fla giriyor",
-            "seendate": "20261224T160000Z",
+            "title": "2027  de piyasalar\u0131 sarsabilecek 10 s\u00fcrpriz",
+            "seendate": "20261228T063000Z",
             "socialimage": "",
-            "domain": "ntv.com.tr",
+            "domain": "haberturk.com",
             "language": "Turkish",
             "sourcecountry": "Turkey"
           },
           {
-            "url": "https://www.nikkei.com/article/DGXZQOFL220IU0S6A221C2000000/",
+            "url": "https://digg.com/world-business/p1i9qpfx",
             "url_mobile": "",
-            "title": "\u5916\u70ba8\u664230\u5206 \u5186\u76f8\u5834 \u3001 \u5c0f\u5e45\u4e0a\u6607\u3057161\u5186\u53f0\u5f8c\u534a \u5bfe\u30e6\u30fc\u30ed\u3067\u306f\u4e0b\u843d",
-            "seendate": "20261222T011500Z",
-            "socialimage": "https://www.nikkei.com/.resources/k-components/rectangle.rev-d54ea30.png",
-            "domain": "nikkei.com",
-            "language": "Japanese",
-            "sourcecountry": "Japan"
-          },
-          {
-            "url": "https://www.sozcu.com.tr/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor-p392601",
-            "url_mobile": "https://www.sozcu.com.tr/amp/kuresel-piyasalarda-cip-kisitlamalari-risk-istahini-torpuluyor-p392601",
-            "title": "K\u00fcresel piyasalarda \u00e7ip k\u0131s\u0131tlamalar\u0131 risk i\u015ftah\u0131n\u0131 t\u00f6rp\u00fcl\u00fcyor",
-            "seendate": "20261222T063000Z",
-            "socialimage": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/327jpg-qk3JihAjr0_4Idy23ITkqw.jpg?&mode=crop&scale=both",
-            "domain": "sozcu.com.tr",
-            "language": "Turkish",
-            "sourcecountry": "Turkey"
-          },
-          {
-            "url": "http://www.irishsun.com/news/279521173/us-inflation-stands-at-38-in-november-as-consumer-spending-picks-up",
-            "url_mobile": "",
-            "title": "US inflation stands at 3 . 8 % in November as consumer spending picks up",
-            "seendate": "20261223T211500Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/59ee3a4/11f3ffe5-aa82-4713-b311-eae27280dd09/0/ANI-20261223140129-600x315.jpg",
-            "domain": "irishsun.com",
-            "language": "English",
-            "sourcecountry": "Ireland"
-          },
-          {
-            "url": "http://www.batonrougepost.com/news/279521173/us-inflation-stands-at-38-in-november-as-consumer-spending-picks-up",
-            "url_mobile": "",
-            "title": "US inflation stands at 3 . 8 % in November as consumer spending picks up",
-            "seendate": "20261223T211500Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/59ee3a4/11f3ffe5-aa82-4713-b311-eae27280dd09/0/ANI-20261223140129-600x315.jpg",
-            "domain": "batonrougepost.com",
+            "title": "Wall Street banks forecast gold 2027 rebound after sell - off , FT reports \u00b7 Digg",
+            "seendate": "20261226T063000Z",
+            "socialimage": "https://digg.com/world-business/p1i9qpfx/opengraph-image?d05e320490a96d63",
+            "domain": "digg.com",
             "language": "English",
             "sourcecountry": "United States"
           },
           {
-            "url": "http://www.bangladeshsun.com/news/279521173/us-inflation-stands-at-38-in-november-as-consumer-spending-picks-up",
+            "url": "https://www.deccanherald.com/business/gold-silver-slide-as-firm-dollar-us-rate-hike-jitters-weigh-4270141",
             "url_mobile": "",
-            "title": "US inflation stands at 3 . 8 % in November as consumer spending picks up",
-            "seendate": "20261223T211500Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/59ee3a4/11f3ffe5-aa82-4713-b311-eae27280dd09/0/ANI-20261223140129-600x315.jpg",
-            "domain": "bangladeshsun.com",
+            "title": "Gold , silver slide as firm dollar , US rate hike jitters weigh",
+            "seendate": "20261228T154500Z",
+            "socialimage": "https://media.assettype.com/deccanherald%2F2026-12-28%2Fdn5fvmic%2FiStock-2253483135.jpg?rect=0%2C130%2C3643%2C1913&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+            "domain": "deccanherald.com",
             "language": "English",
-            "sourcecountry": "Bangladesh"
+            "sourcecountry": "India"
+          },
+          {
+            "url": "https://www.standard.co.uk/business/business-news/london-reckitt-benckiser-donald-trump-european-new-york-b1310684.html",
+            "url_mobile": "",
+            "title": "FTSE 100 makes fractional gain in listless trade",
+            "seendate": "20261230T183000Z",
+            "socialimage": "https://static.standard.co.uk/2026/12/30/17/b97e3b1952eade7a6d1e29741dc432fcY29udGVudHNlYXJjaGFwaSwxNzk4NzM4NzY4-2.83117615.jpg?crop=5:3,smart&auto=webp&quality=75",
+            "domain": "standard.co.uk",
+            "language": "English",
+            "sourcecountry": "United Kingdom"
+          },
+          {
+            "url": "https://www.vz.lt/rinkos/2026/12/31/posedzio-protokolas-dauguma-fed-nariu-mano-kad-pazanga-mazinant-jav-infliacija-sustojo-594838",
+            "url_mobile": "",
+            "title": "Pos\u0117d\u017eio protokolas : dauguma FED nari\u0173 mano , kad pa\u017eanga ma\u017einant JAV infliacij\u0105 sustojo",
+            "seendate": "20261231T151500Z",
+            "socialimage": "https://www.vz.lt/image/1201/story/image/wRlRjLN7-ahqtlowh-20260112-znp-l312-008-v1.jpg",
+            "domain": "vz.lt",
+            "language": "Lithuanian",
+            "sourcecountry": "Lithuania"
+          },
+          {
+            "url": "https://www.insidermonkey.com/news/5-monthly-dividend-stocks-for-passive-income-1882041/",
+            "url_mobile": "",
+            "title": "5 Monthly Dividend Stocks for Passive Income",
+            "seendate": "20261227T211500Z",
+            "socialimage": "",
+            "domain": "insidermonkey.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.insidermonkey.com/news/what-rbc-capital-sees-in-main-street-capital-main-1882037/",
+            "url_mobile": "",
+            "title": "What RBC Capital Sees in Main Street Capital ( MAIN ) ",
+            "seendate": "20261227T211500Z",
+            "socialimage": "",
+            "domain": "insidermonkey.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.insidermonkey.com/news/keefe-bruyette-woods-still-likes-dynex-capital-dx-heres-why-1882040/",
+            "url_mobile": "",
+            "title": "Keefe , Bruyette & Woods Still Likes Dynex Capital ( DX ). Here Why . ",
+            "seendate": "20261227T211500Z",
+            "socialimage": "",
+            "domain": "insidermonkey.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.insidermonkey.com/news/why-bofa-and-keybanc-upgraded-apple-hospitality-aple-1882039/",
+            "url_mobile": "",
+            "title": "Why BofA and KeyBanc Upgraded Apple Hospitality ( APLE ) ",
+            "seendate": "20261227T211500Z",
+            "socialimage": "",
+            "domain": "insidermonkey.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.insidermonkey.com/news/why-raymond-james-turned-more-cautious-on-four-corners-fcpt-1882036/",
+            "url_mobile": "",
+            "title": "Why Raymond James Turned More Cautious on Four Corners ( FCPT ) ",
+            "seendate": "20261227T211500Z",
+            "socialimage": "",
+            "domain": "insidermonkey.com",
+            "language": "English",
+            "sourcecountry": "United States"
           }
         ]
       }
@@ -260,18 +260,18 @@
       "payload": {}
     },
     "96h|\"Japanese yen\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-31T22:06:23.320735+00:00",
+      "fetched_at_utc": "2027-01-01T22:28:39.111176+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.stiripesurse.ro/euro-trades-at-ron-53484_3947712",
-            "url_mobile": "",
-            "title": "Euro trades at RON 5 . 3484",
-            "seendate": "20261228T161500Z",
-            "socialimage": "https://www.stiripesurse.ro/media/images/202505/1600x900/media-174661003228105400.webp",
-            "domain": "stiripesurse.ro",
+            "url": "https://www.moneycontrol.com/news/business/banks/india-s-forex-reserves-rebound-by-1-56-billion-to-702-43-billion-despite-fall-in-gold-holdings-14115060.html",
+            "url_mobile": "https://www.moneycontrol.com/news/business/banks/india-s-forex-reserves-rebound-by-1-56-billion-to-702-43-billion-despite-fall-in-gold-holdings-14115060.html/amp",
+            "title": "India forex reserves rebound by $1 . 56 billion to $702 . 43 billion despite fall in gold holdings",
+            "seendate": "20270101T123000Z",
+            "socialimage": "https://images.moneycontrol.com/static-mcnews/2026/12/20261204061739_RBI.jpg",
+            "domain": "moneycontrol.com",
             "language": "English",
-            "sourcecountry": "Romania"
+            "sourcecountry": "India"
           },
           {
             "url": "https://www.stiripesurse.ro/euro-trades-at-ron-53491_3947926",
@@ -284,16 +284,6 @@
             "sourcecountry": "Romania"
           },
           {
-            "url": "https://www.money.pl/pieniadze/ile-kosztuje-frank-szwajcarski-kurs-franka-do-zlotego-pln-chf-28-12-2026-7366401485494752a.html",
-            "url_mobile": "",
-            "title": "Ile kosztuje frank szwajcarski ? Kurs franka do z\u0142otego PLN / CHF 28 . 12 . 2026",
-            "seendate": "20261228T081500Z",
-            "socialimage": "https://v.wpimg.pl/ZDdiMGFkdSUFCzt0aRB4MEZTby4vSXZmEUt3ZWlaY3ZUEWIhLwc_NgEZImkhGS80BR49aTYHdSUUAGIxd0Q-LRcZISY_RD8pBgwpaCRaOXRQDH4ha1w4JwFEeSR1XncmVFouanEKYiBTC30mIghscUYU",
-            "domain": "money.pl",
-            "language": "Polish",
-            "sourcecountry": "Poland"
-          },
-          {
             "url": "https://www.money.pl/pieniadze/ile-kosztuje-frank-szwajcarski-kurs-franka-do-zlotego-pln-chf-31-12-2026-7367463339182496a.html",
             "url_mobile": "",
             "title": "Ile kosztuje frank szwajcarski ? Kurs franka do z\u0142otego PLN / CHF 31 . 12 . 2026",
@@ -304,11 +294,21 @@
             "sourcecountry": "Poland"
           },
           {
-            "url": "https://www.tarunmitra.in/business/rupee-crosses-93-against-dollar-weak-against-euro-and-yen/article-178764",
+            "url": "https://www.money.pl/pieniadze/ile-kosztuje-frank-szwajcarski-kurs-franka-do-zlotego-pln-chf-01-01-2027-7367816714045920a.html",
             "url_mobile": "",
-            "title": "\u0921\u0949\u0932\u0930 \u0915\u0947 \u092e\u0941\u0915\u093e\u092c\u0932\u0947 \u0930\u0941\u092a\u092f\u093e 93 \u0915\u0947 \u092a\u093e\u0930 , \u092f\u0942\u0930\u094b \u0914\u0930 \u092f\u0947\u0928 \u0915\u0947 \u0938\u093e\u092e\u0928\u0947 \u092d\u0940 \u0915\u092e\u091c\u094b\u0930",
-            "seendate": "20261228T070000Z",
-            "socialimage": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/8f60f841156b5eabbb70ca699d0d26a0_65692185.jpg",
+            "title": "Ile kosztuje frank szwajcarski ? Kurs franka do z\u0142otego PLN / CHF 01 . 01 . 2027",
+            "seendate": "20270101T063000Z",
+            "socialimage": "https://v.wpimg.pl/ZDdiMGFkdSUFCzt0aRB4MEZTby4vSXZmEUt3ZWlaY3ZUEWIhLwc_NgEZImkhGS80BR49aTYHdSUUAGIxd0Q-LRcZISY_RD8pBgwpaCRaOXRQDH4ha1w4JwFEeSR1XncmVFouanEKYiBTC30mIghscUYU",
+            "domain": "money.pl",
+            "language": "Polish",
+            "sourcecountry": "Poland"
+          },
+          {
+            "url": "https://www.tarunmitra.in/business/rupee-weak-against-dollar-pound-strong-against-euro/article-179391",
+            "url_mobile": "",
+            "title": "\u0921\u0949\u0932\u0930 \u0915\u0947 \u092e\u0941\u0915\u093e\u092c\u0932\u0947 \u0930\u0941\u092a\u092f\u093e \u0915\u092e\u091c\u094b\u0930 , \u092a\u093e\u0909\u0902\u0921 - \u092f\u0942\u0930\u094b \u0915\u0947 \u0938\u093e\u092e\u0928\u0947 \u092e\u091c\u092c\u0942\u0924",
+            "seendate": "20270101T053000Z",
+            "socialimage": "https://www.tarunmitra.in/media-webp/c600x315/2027-01/af0ca8d7d8aedb006b8993f784babf93_1574006191.jpg",
             "domain": "tarunmitra.in",
             "language": "Hindi",
             "sourcecountry": "India"
@@ -324,16 +324,6 @@
             "sourcecountry": "India"
           },
           {
-            "url": "https://www.tarunmitra.in/business/rupee-strengthened-against-pound-euro-but-remained-weak-against-dollar/article-179110",
-            "url_mobile": "",
-            "title": "\u092a\u093e\u0909\u0902\u0921 - \u092f\u0942\u0930\u094b \u0915\u0947 \u092e\u0941\u0915\u093e\u092c\u0932\u0947 \u092e\u091c\u092c\u0942\u0924 \u0939\u0941\u0906 \u0930\u0941\u092a\u092f\u093e , \u0921\u0949\u0932\u0930 \u0915\u0947 \u0938\u093e\u092e\u0928\u0947 \u0915\u092e\u091c\u094b\u0930\u0940 \u092c\u0930\u0915\u0930\u093e\u0930",
-            "seendate": "20261230T063000Z",
-            "socialimage": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/d76fe2aa000a7a2985ac29bb81a66da1_189996157.jpg",
-            "domain": "tarunmitra.in",
-            "language": "Hindi",
-            "sourcecountry": "India"
-          },
-          {
             "url": "https://www.arthosuchak.com/archives/990081/%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%A4%E0%A7%8D/",
             "url_mobile": "",
             "title": "\u099f\u09be\u0995\u09be\u09b0 \u09ac\u09bf\u09aa\u09b0\u09c0\u09a4\u09c7 \u09a1\u09b2\u09be\u09b0\u09c7\u09b0 \u0989\u09a4\u09cd\u09a5\u09be\u09a8 , \u09a6\u09b0 \u09b9\u09be\u09b0\u09be\u09b2 \u0987\u0989\u09b0\u09cb - \u09aa\u09be\u0989\u09a8\u09cd\u09a1",
@@ -342,6 +332,16 @@
             "domain": "arthosuchak.com",
             "language": "Bengali",
             "sourcecountry": "Bangladesh"
+          },
+          {
+            "url": "https://www.tarunmitra.in/business/rupee-strengthened-against-pound-euro-but-remained-weak-against-dollar/article-179110",
+            "url_mobile": "",
+            "title": "\u092a\u093e\u0909\u0902\u0921 - \u092f\u0942\u0930\u094b \u0915\u0947 \u092e\u0941\u0915\u093e\u092c\u0932\u0947 \u092e\u091c\u092c\u0942\u0924 \u0939\u0941\u0906 \u0930\u0941\u092a\u092f\u093e , \u0921\u0949\u0932\u0930 \u0915\u0947 \u0938\u093e\u092e\u0928\u0947 \u0915\u092e\u091c\u094b\u0930\u0940 \u092c\u0930\u0915\u0930\u093e\u0930",
+            "seendate": "20261230T063000Z",
+            "socialimage": "https://www.tarunmitra.in/media-webp/c600x315/2026-12/d76fe2aa000a7a2985ac29bb81a66da1_189996157.jpg",
+            "domain": "tarunmitra.in",
+            "language": "Hindi",
+            "sourcecountry": "India"
           },
           {
             "url": "https://www.ntvbd.com/economy/news-1859493",
@@ -364,6 +364,16 @@
             "sourcecountry": "Bangladesh"
           },
           {
+            "url": "https://www.tarunmitra.in/business/increase-in-indias-foreign-exchange-reserves-forex-reserves-reach-702429/article-179459",
+            "url_mobile": "",
+            "title": "\u092d\u093e\u0930\u0924 \u0915\u0947 \u0935\u093f\u0926\u0947\u0936\u0940 \u092e\u0941\u0926\u094d\u0930\u093e \u092d\u0902\u0921\u093e\u0930 \u092e\u0947\u0902 \u092c\u0922\u093c\u094b\u0924\u0930\u0940 , 702 . 429 \u0905\u0930\u092c \u0921\u0949\u0932\u0930 \u092a\u0939\u0941\u0902\u091a\u093e \u092b\u0949\u0930\u0947\u0915\u094d\u0938 \u0930\u093f\u091c\u0930\u094d\u0935",
+            "seendate": "20270101T134500Z",
+            "socialimage": "https://www.tarunmitra.in/media-webp/c600x315/2027-01/202701014069013.jpg",
+            "domain": "tarunmitra.in",
+            "language": "Hindi",
+            "sourcecountry": "India"
+          },
+          {
             "url": "https://www.ntvbd.com/economy/news-1860017",
             "url_mobile": "https://www.ntvbd.com/economy/news-1860017?amp",
             "title": "\u09a1\u09b2\u09be\u09b0\u09c7\u09b0 \u09a6\u09b0 \u09ac\u09be\u09dc\u09b2\u09c7\u0993 \u0987\u0989\u09b0\u09cb - \u09aa\u09be\u0989\u09a8\u09cd\u09a1 \u0995\u09ae\u09c7\u099b\u09c7",
@@ -372,16 +382,6 @@
             "domain": "ntvbd.com",
             "language": "Bengali",
             "sourcecountry": "Bangladesh"
-          },
-          {
-            "url": "https://www.tanjug.rs/ekonomija/svet/311045/dolar-ojacao-devet-odsto-u-2026-godini-evro-zabelezio-najveci-pad-za-11-godina/vest",
-            "url_mobile": "https://www.tanjug.rs/ekonomija/svet/311045/dolar-ojacao-devet-odsto-u-2026-godini-evro-zabelezio-najveci-pad-za-11-godina/amp",
-            "title": "Dolar oja\u010dao devet odsto u 2026 godini , evro zabele\u017eio najve\u0107i pad za 11 godina",
-            "seendate": "20261231T161500Z",
-            "socialimage": "https://www.tanjug.rs/data/images/2025-04-27/238743_shutterstock-2527359363_s.jpg",
-            "domain": "tanjug.rs",
-            "language": "Serbian",
-            "sourcecountry": "Serbia"
           }
         ]
       }
@@ -514,9 +514,29 @@
       }
     },
     "7d|(\"euro area inflation\" OR \"euro area growth\" OR \"eurozone GDP\")": {
-      "fetched_at_utc": "2026-12-29T22:26:09.763846+00:00",
+      "fetched_at_utc": "2027-01-01T22:34:04.271309+00:00",
       "payload": {
         "articles": [
+          {
+            "url": "https://www.vesti.bg/bulgaria/visoka-inflaciia-v-bylgariia-i-dogodina-ochakva-ek-6280291",
+            "url_mobile": "",
+            "title": "\u0412\u0438\u0441\u043e\u043a\u0430 \u0438\u043d\u0444\u043b\u0430\u0446\u0438\u044f \u0432 \u0411\u044a\u043b\u0433\u0430\u0440\u0438\u044f \u0438 \u0434\u043e\u0433\u043e\u0434\u0438\u043d\u0430 \u043e\u0447\u0430\u043a\u0432\u0430 \u0415\u041a",
+            "seendate": "20261230T163000Z",
+            "socialimage": "https://m4.netinfo.bg/media/images/48768/48768612/1920-1080-f.jpg",
+            "domain": "vesti.bg",
+            "language": "Bulgarian",
+            "sourcecountry": "Bulgaria"
+          },
+          {
+            "url": "https://www.zerohedge.com/energy/nord-stream-down-ukraine-route-dead-norway-near-its-limits-and-now-europe-bans-russian-lng",
+            "url_mobile": "",
+            "title": "Nord Stream Down , Ukraine Route Dead , Norway Near Its Limits , And Now Europe Bans Russian LNG",
+            "seendate": "20261231T103000Z",
+            "socialimage": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/2026-12-28_fjypwda6ou.jpg",
+            "domain": "zerohedge.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
           {
             "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
             "url_mobile": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.amp.html",
@@ -526,6 +546,26 @@
             "domain": "oilprice.com",
             "language": "English",
             "sourcecountry": "United States"
+          },
+          {
+            "url": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/",
+            "url_mobile": "",
+            "title": "China E - Methanol Gain Is Russia LNG Loss",
+            "seendate": "20261231T174500Z",
+            "socialimage": "https://cleantechnica.com/wp-content/uploads/2026/12/Carbon-Recycling-International-e-methanol.png",
+            "domain": "cleantechnica.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.plovdiv24.bg/novini/plovdiv/Finansov-konsultant-Ne-vyarvah-che-horata-shte-priemat-za-normalno-neshto-ot-5-leva-da-stane-5-evro-3079746",
+            "url_mobile": "",
+            "title": "\u0424\u0438\u043d\u0430\u043d\u0441\u043e\u0432 \u043a\u043e\u043d\u0441\u0443\u043b\u0442\u0430\u043d\u0442 : \u041d\u0435 \u0432\u044f\u0440\u0432\u0430\u0445 , \u0447\u0435 \u0445\u043e\u0440\u0430\u0442\u0430 \u0449\u0435 \u043f\u0440\u0438\u0435\u043c\u0430\u0442 \u0437\u0430 \u043d\u043e\u0440\u043c\u0430\u043b\u043d\u043e \u043d\u0435\u0449\u043e \u043e\u0442 5 \u043b\u0435\u0432\u0430 \u0434\u0430 \u0441\u0442\u0430\u043d\u0435 5 \u0435\u0432\u0440\u043e",
+            "seendate": "20261231T101500Z",
+            "socialimage": "https://i.id24.bg/i/3079746.webp",
+            "domain": "plovdiv24.bg",
+            "language": "Bulgarian",
+            "sourcecountry": "Bulgaria"
           },
           {
             "url": "https://investinglive.com/education/market-playbook-three-things-traders-should-do-before-the-first-trading-week-of-2027/",
@@ -538,44 +578,34 @@
             "sourcecountry": ""
           },
           {
-            "url": "http://www.afghanistannews.net/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+            "url": "https://peakoil.com/publicpolicy/europes-russian-lng-ban-arrives-with-gas-storage-at-five-year-low",
             "url_mobile": "",
-            "title": "Rising living costs weigh on holiday celebrations across Europe",
-            "seendate": "20261225T101500Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/82ab4a9/1b76dd44-061c-423a-9d42-e9a3a9ea9ac1/0/XxjidwE000012-20261225-CBMFN0A001-600x315.jpg",
-            "domain": "afghanistannews.net",
+            "title": "Europe Russian LNG Ban Arrives With Gas Storage at Five - Year Low \u00a0| Peak Oil News and Message Boards",
+            "seendate": "20261230T170000Z",
+            "socialimage": "",
+            "domain": "peakoil.com",
             "language": "English",
-            "sourcecountry": "Afghanistan"
+            "sourcecountry": "United States"
           },
           {
-            "url": "http://www.zimbabwestar.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+            "url": "https://cyprus-mail.com/2026/12/31/cyprus-short-term-rental-demand-eases-as-supply-increases-protaras-most-expensive",
             "url_mobile": "",
-            "title": "Rising living costs weigh on holiday celebrations across Europe",
-            "seendate": "20261225T101500Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/82ab4a9/1b76dd44-061c-423a-9d42-e9a3a9ea9ac1/0/XxjidwE000012-20261225-CBMFN0A001-600x315.jpg",
-            "domain": "zimbabwestar.com",
+            "title": "Cyprus short - term rental demand eases as supply increases Protaras most expensive",
+            "seendate": "20261231T091500Z",
+            "socialimage": "https://cyprus-mail.com/wp-content/uploads/2026/12/airbnb-tourist-apartment-holiday-tourism-flat-short-term-rental-short-term.jpg",
+            "domain": "cyprus-mail.com",
             "language": "English",
-            "sourcecountry": "Zimbabwe"
+            "sourcecountry": "Cyprus"
           },
           {
-            "url": "http://www.japanherald.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+            "url": "https://investinglive.com/forex/this-chart-shows-europe-is-still-in-trouble/",
             "url_mobile": "",
-            "title": "Rising living costs weigh on holiday celebrations across Europe",
-            "seendate": "20261225T120000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/82ab4a9/1b76dd44-061c-423a-9d42-e9a3a9ea9ac1/0/XxjidwE000012-20261225-CBMFN0A001-600x315.jpg",
-            "domain": "japanherald.com",
+            "title": "This chart shows Europe is ( still ) in trouble",
+            "seendate": "20270101T104500Z",
+            "socialimage": "https://investinglive.com/cms/media/Processed/Categories/featured/EURUSD-2027-featured-featured-1798798092.jpg?&format=webp",
+            "domain": "investinglive.com",
             "language": "English",
-            "sourcecountry": "Japan"
-          },
-          {
-            "url": "http://www.irishsun.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
-            "url_mobile": "",
-            "title": "Rising living costs weigh on holiday celebrations across Europe",
-            "seendate": "20261225T120000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/82ab4a9/1b76dd44-061c-423a-9d42-e9a3a9ea9ac1/0/XxjidwE000012-20261225-CBMFN0A001-600x315.jpg",
-            "domain": "irishsun.com",
-            "language": "English",
-            "sourcecountry": "Ireland"
+            "sourcecountry": ""
           },
           {
             "url": "https://www.fixygen.ua/news/20261229/osnovni-ekonomichni-indikatori-ukrayini-ta-svitu-stanom-na-kinets-zhovtnya-2026-roku.html",
@@ -591,134 +621,134 @@
       }
     },
     "96h|(sterling OR \"British pound\") (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-24T21:29:17.216435+00:00",
+      "fetched_at_utc": "2027-01-01T22:35:06.614905+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.libyaakhbar.com/business-news/2945211.html",
+            "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollar-riyal-dirham-euro-29-december-2026/",
             "url_mobile": "",
-            "title": "\u0627\u0631\u062a\u0641\u0627\u0639 \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0648\u0627\u0644\u064a\u0648\u0631\u0648 \u0648\u0627\u0644\u0635\u0643\u0648\u0643 \u0641\u064a \u0627\u0644\u0633\u0648\u0642 \u0627\u0644\u0645\u0648\u0627\u0632\u064a\u0629 \u0628\u0644\u064a\u0628\u064a\u0627 \u0645\u0646\u062a\u0635\u0641 \u062a\u0639\u0627\u0645\u0644\u0627\u062a \u0627\u0644\u062e\u0645\u064a\u0633",
-            "seendate": "20261224T160000Z",
-            "socialimage": "https://www.libyaakhbar.com/wp-content/uploads/2026/11/Dollar_11.jpg",
+            "title": "Currency exchange rates in Pakistan today : Dollar , Riyal , Dirham & Euro 29 December 2026",
+            "seendate": "20261229T080000Z",
+            "socialimage": "https://pakobserver.net/wp-content/uploads/2025/02/pakistans-first-current-account-deficit-in-over-six-months-hits-420-million-pakobserver-665536.jpg",
+            "domain": "pakobserver.net",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollar-riyal-dirham-euro-30-december-2026/",
+            "url_mobile": "",
+            "title": "Currency exchange rates in Pakistan today : Dollar , Riyal , Dirham & Euro 30 December 2026",
+            "seendate": "20261230T080000Z",
+            "socialimage": "https://pakobserver.net/wp-content/uploads/2025/01/how-much-foreign-currency-an-individual-can-buy-per-day-in-pakistan-pakobserver-654526.jpg",
+            "domain": "pakobserver.net",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollar-riyal-dirham-euro-31-december-2026/",
+            "url_mobile": "",
+            "title": "Currency exchange rates in Pakistan today : Dollar , Riyal , Dirham & Euro 31 December 2026",
+            "seendate": "20261231T073000Z",
+            "socialimage": "https://pakobserver.net/wp-content/uploads/2025/01/how-much-foreign-currency-an-individual-can-buy-per-day-in-pakistan-pakobserver-654526.jpg",
+            "domain": "pakobserver.net",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "https://pakobserver.net/currency-exchange-rates-in-pakistan-today-dollar-riyal-dirham-euro-1-january-2027/",
+            "url_mobile": "",
+            "title": "Currency exchange rates in Pakistan today : Dollar , Riyal , Dirham & Euro 1 January 2027",
+            "seendate": "20270101T081500Z",
+            "socialimage": "https://pakobserver.net/wp-content/uploads/2027/01/currency-exchange-rates-in-pakistan-today-dollar-riyal-dirham-euro-1-january-2027-pakobserver-796003.jpg",
+            "domain": "pakobserver.net",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "https://www.myjoyonline.com/cedi-closes-2026-at-gh%C2%A212-03-to-the-dollar/",
+            "url_mobile": "",
+            "title": "Cedi closes 2026 at GH\u00a212 . 03 to the dollar",
+            "seendate": "20270101T043000Z",
+            "socialimage": "https://www.myjoyonline.com/wp-content/uploads/2026/07/68fa628265a6efe05544f9d2_Ghana-Cedisc.jpg",
+            "domain": "myjoyonline.com",
+            "language": "English",
+            "sourcecountry": "Ghana"
+          },
+          {
+            "url": "https://econotimes.com/Dollar-Reaches-162-91-Yen-Its-Highest-Level-Since-Late-July-1790335",
+            "url_mobile": "",
+            "title": "Dollar Reaches 162 . 91 Yen , Its Highest Level Since Late July",
+            "seendate": "20261229T051500Z",
+            "socialimage": "https://f1.econotimes.com/article-media/articles/e989474fc6ea50d51b0e6f11dddc8710d792d7f52155f425e0bd00b9a680e689.webp",
+            "domain": "econotimes.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          },
+          {
+            "url": "https://www.kanald.ro/curs-valutar-bnr-miercuri-30-decembrie-2026-dolarul-american-ia-avant-fata-de-leul-romanesc-cat-valoreaza-azi-moneda-euro-20553292",
+            "url_mobile": "https://www.kanald.ro/curs-valutar-bnr-miercuri-30-decembrie-2026-dolarul-american-ia-avant-fata-de-leul-romanesc-cat-valoreaza-azi-moneda-euro-20553292/amp",
+            "title": "Curs valutar BNR miercuri , 30 decembrie 2026 . Dolarul american ia av\u00e2nt fa\u021b\u0103 de leul rom\u00e2nesc . C\u00e2t valoreaz\u0103 azi moneda euro",
+            "seendate": "20261230T114500Z",
+            "socialimage": "https://cdn.knd.ro/media/521/2862/1792/20553292/1/curs-1.jpg",
+            "domain": "kanald.ro",
+            "language": "Romanian",
+            "sourcecountry": "Romania"
+          },
+          {
+            "url": "https://www.stiripesurse.ro/euro-trades-at-ron-53491_3947926",
+            "url_mobile": "",
+            "title": "Euro trades at RON 5 . 3491",
+            "seendate": "20261229T141500Z",
+            "socialimage": "https://www.stiripesurse.ro/media/images/202505/1600x900/media-174661003228105400.webp",
+            "domain": "stiripesurse.ro",
+            "language": "English",
+            "sourcecountry": "Romania"
+          },
+          {
+            "url": "https://www.ghanamma.com/2027/01/01/cedi-closes-2026-at-gh%C2%A212-03-to-the-dollar/",
+            "url_mobile": "",
+            "title": "Cedi closes 2026 at GH\u00a212 . 03 to the dollar \u2013 Ghanamma . com",
+            "seendate": "20270101T034500Z",
+            "socialimage": "",
+            "domain": "ghanamma.com",
+            "language": "English",
+            "sourcecountry": "Ghana"
+          },
+          {
+            "url": "https://www.ghanamma.com/2027/01/01/cedi-closes-2026-at-gh%C2%A212-03-to-the-dollar-2/",
+            "url_mobile": "",
+            "title": "Cedi closes 2026 at GH\u00a212 . 03 to the dollar \u2013 Ghanamma . com",
+            "seendate": "20270101T040000Z",
+            "socialimage": "",
+            "domain": "ghanamma.com",
+            "language": "English",
+            "sourcecountry": "Ghana"
+          },
+          {
+            "url": "https://glavcom.ua/economics/personal-money/kurs-valjut-na-1-sichnja-2027-skilki-koshtujut-dolar-jevro-i-zlotij-1166196.html",
+            "url_mobile": "https://glavcom.ua/amp/economics/personal-money/kurs-valjut-na-1-sichnja-2027-skilki-koshtujut-dolar-jevro-i-zlotij-1166196.html",
+            "title": "\u041a\u0443\u0440\u0441 \u0432\u0430\u043b\u044e\u0442 \u043d\u0430 1 \u0441\u0456\u0447\u043d\u044f 2027 : \u0441\u043a\u0456\u043b\u044c\u043a\u0438 \u043a\u043e\u0448\u0442\u0443\u044e\u0442\u044c \u0434\u043e\u043b\u0430\u0440 , \u0454\u0432\u0440\u043e \u0456 \u0437\u043b\u043e\u0442\u0438\u0439",
+            "seendate": "20270101T094500Z",
+            "socialimage": "",
+            "domain": "glavcom.ua",
+            "language": "Ukrainian",
+            "sourcecountry": "Ukraine"
+          },
+          {
+            "url": "https://www.libyaakhbar.com/business-news/2947939.html",
+            "url_mobile": "",
+            "title": "\u0627\u0631\u062a\u0641\u0627\u0639 \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0648\u0627\u0646\u062e\u0641\u0627\u0636 \u0627\u0644\u064a\u0648\u0631\u0648 \u0648\u0627\u0644\u0628\u0627\u0648\u0646\u062f .. \u0623\u0633\u0639\u0627\u0631 \u0635\u0631\u0641 \u0627\u0644\u0639\u0645\u0644\u0627\u062a \u0627\u0644\u0623\u062c\u0646\u0628\u064a\u0629 \u0641\u064a \u0627\u0644\u0633\u0648\u0642 \u0627\u0644\u0631\u0633\u0645\u064a\u0629 ( 30 \u062f\u064a\u0633\u0645\u0628\u0631 2026 ) ",
+            "seendate": "20261230T091500Z",
+            "socialimage": "https://www.libyaakhbar.com/wp-content/uploads/2026/11/1795340937455_11zon.jpg",
             "domain": "libyaakhbar.com",
             "language": "Arabic",
             "sourcecountry": "Libya"
-          },
-          {
-            "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/ringgit-opens-higher-against-us-dollar-on-sustained-demand",
-            "url_mobile": "",
-            "title": "Ringgit opens higher against US dollar on sustained demand",
-            "seendate": "20261222T040000Z",
-            "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2026/06/14ac9f2a-ringgit.webp",
-            "domain": "freemalaysiatoday.com",
-            "language": "English",
-            "sourcecountry": "Malaysia"
-          },
-          {
-            "url": "https://jo24.net/article/586794",
-            "url_mobile": "",
-            "title": "\u062c\u0648 24 : \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u064a\u062d\u0627\u0641\u0638 \u0639\u0644\u0649 \u0642\u0648\u062a\u0647 \u0642\u0628\u064a\u0644 \u0635\u062f\u0648\u0631 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062a\u0636\u062e\u0645 \u0627\u0644\u0623\u0645\u064a\u0631\u0643\u064a\u0629",
-            "seendate": "20261222T063000Z",
-            "socialimage": "https://media.jo24.net/7241696f-68ed-404b-89ac-18b4115bedc5.webp?v=1797917041958",
-            "domain": "jo24.net",
-            "language": "Arabic",
-            "sourcecountry": "Jordan"
-          },
-          {
-            "url": "https://sana.sy/economy/2671886/",
-            "url_mobile": "",
-            "title": "\u0627\u0633\u062a\u0642\u0631\u0627\u0631 \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0642\u0628\u064a\u0644 \u0642\u0631\u0627\u0621\u0629 \u0631\u0626\u064a\u0633\u0629 \u0644\u0644\u062a\u0636\u062e\u0645 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a",
-            "seendate": "20261222T063000Z",
-            "socialimage": "https://sana.sy/wp-content/uploads/2026/12/%D8%AF%D9%88%D9%84%D8%A7%D8%B1-11.jpg",
-            "domain": "sana.sy",
-            "language": "Arabic",
-            "sourcecountry": "Syria"
-          },
-          {
-            "url": "https://www.onlinekhabar.com/2026/12/2081925/the-dollar-euro-pound-and-swiss-franc-rose-in-value-4",
-            "url_mobile": "",
-            "title": "\u0921\u0932\u0930 , \u092f\u0941\u0930\u094b , \u092a\u093e\u0909\u0928\u094d\u0921 \u0930 \u0938\u094d\u0935\u0940\u0938 \u092b\u094d\u0930\u092f\u093e\u0919\u094d\u0915\u0915\u094b \u092d\u093e\u0909 \u092c\u0922\u094d\u092f\u094b",
-            "seendate": "20261222T011500Z",
-            "socialimage": "https://www.onlinekhabar.com/wp-content/uploads/2016/06/dollar-and-euro.jpg",
-            "domain": "onlinekhabar.com",
-            "language": "Nepali",
-            "sourcecountry": "Nepal"
-          },
-          {
-            "url": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html",
-            "url_mobile": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html/amp",
-            "title": "Currency Check | Rupee opens marginally lower at 92 . 43 per dollar ; Asian peers mixed",
-            "seendate": "20261222T040000Z",
-            "socialimage": "https://images.moneycontrol.com/static-mcnews/2026/08/20260824104219_rupeertr1.jpg",
-            "domain": "moneycontrol.com",
-            "language": "English",
-            "sourcecountry": "India"
-          },
-          {
-            "url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982",
-            "url_mobile": "",
-            "title": "Forex Today 21 / 12 : Dollar Holds Near 21 - Month High",
-            "seendate": "20261221T131500Z",
-            "socialimage": "",
-            "domain": "dailyforex.com",
-            "language": "English",
-            "sourcecountry": "United Kingdom"
-          },
-          {
-            "url": "http://www.dallassun.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-            "url_mobile": "",
-            "title": "U . S . stock markets kick off new week with moderate gains",
-            "seendate": "20261221T233000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
-            "domain": "dallassun.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "http://www.africaleader.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-            "url_mobile": "",
-            "title": "U . S . stock markets kick off new week with moderate gains",
-            "seendate": "20261221T233000Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
-            "domain": "africaleader.com",
-            "language": "English",
-            "sourcecountry": "South Africa"
-          },
-          {
-            "url": "http://www.ohiostandard.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-            "url_mobile": "",
-            "title": "U . S . stock markets kick off new week with moderate gains",
-            "seendate": "20261221T231500Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
-            "domain": "ohiostandard.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "http://www.pittsburghstar.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-            "url_mobile": "",
-            "title": "U . S . stock markets kick off new week with moderate gains",
-            "seendate": "20261221T231500Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
-            "domain": "pittsburghstar.com",
-            "language": "English",
-            "sourcecountry": "United States"
-          },
-          {
-            "url": "http://www.mainemirror.com/news/279517465/u-s-stock-markets-kick-off-new-week-with-moderate-gains",
-            "url_mobile": "",
-            "title": "U . S . stock markets kick off new week with moderate gains",
-            "seendate": "20261221T231500Z",
-            "socialimage": "https://chitra-api.kreatio.com/api/v1/wps/d947085/48f83616-9bdd-4c6f-9c55-d91f53e06070/2/Wall-St-generic-600x315.jpg",
-            "domain": "mainemirror.com",
-            "language": "English",
-            "sourcecountry": "United States"
           }
         ]
       }
     },
     "7d|(\"UK inflation\" OR \"UK wages\" OR \"UK GDP\")": {
-      "fetched_at_utc": "2026-12-29T00:53:10.880074+00:00",
+      "fetched_at_utc": "2027-01-01T22:36:36.275219+00:00",
       "payload": {}
     },
     "96h|\"Australian dollar\" (forex OR currency OR \"exchange rate\")": {
@@ -890,24 +920,44 @@
       "payload": {}
     },
     "96h|\"Malaysian ringgit\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-25T21:40:50.595588+00:00",
+      "fetched_at_utc": "2027-01-01T22:42:10.607929+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html",
-            "url_mobile": "https://www.moneycontrol.com/news/currency/currency-check-rupee-opens-marginally-lower-at-92-43-per-dollar-asian-peers-mixed-14108558.html/amp",
-            "title": "Currency Check | Rupee opens marginally lower at 92 . 43 per dollar ; Asian peers mixed",
-            "seendate": "20261222T040000Z",
-            "socialimage": "https://images.moneycontrol.com/static-mcnews/2026/08/20260824104219_rupeertr1.jpg",
-            "domain": "moneycontrol.com",
+            "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/29/5-ways-to-make-your-ringgit-go-further-on-holiday",
+            "url_mobile": "",
+            "title": "5 ways to make your ringgit go further on holiday",
+            "seendate": "20261229T010000Z",
+            "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/d9d6945b-8d28-4438-be99-33e277a856e2-travel-lifestyle-resize-281226.jpg",
+            "domain": "freemalaysiatoday.com",
             "language": "English",
-            "sourcecountry": "India"
+            "sourcecountry": "Malaysia"
+          },
+          {
+            "url": "https://en.dailypakistan.com.pk/29-Dec-2026/us-dollar-euro-and-pound-rates-in-pakistan-currency-market-update-29-december-2026",
+            "url_mobile": "",
+            "title": "US Dollar , Euro and Pound Rates in Pakistan : Currency Market Update",
+            "seendate": "20261229T060000Z",
+            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/08/today-currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-26-august-2024-1724643528-6895.jpg",
+            "domain": "en.dailypakistan.com.pk",
+            "language": "English",
+            "sourcecountry": "Pakistan"
+          },
+          {
+            "url": "https://en.dailypakistan.com.pk/31-Dec-2026/us-dollar-euro-and-pound-rates-in-pakistan-currency-market-update-31-december-2026",
+            "url_mobile": "",
+            "title": "US Dollar , Euro and Pound Rates in Pakistan : Currency Market Update",
+            "seendate": "20261231T054500Z",
+            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/08/today-currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-26-august-2024-1724643528-6895.jpg",
+            "domain": "en.dailypakistan.com.pk",
+            "language": "English",
+            "sourcecountry": "Pakistan"
           }
         ]
       }
     },
     "96h|\"Bank Negara Malaysia\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-31T22:16:56.396431+00:00",
+      "fetched_at_utc": "2027-01-01T22:42:46.488121+00:00",
       "payload": {
         "articles": [
           {
@@ -931,12 +981,42 @@
             "sourcecountry": "Malaysia"
           },
           {
+            "url": "https://www.asiaone.com/malaysia/malaysia-banks-compensate-customers-unauthorised-transactions-security-failures",
+            "url_mobile": "",
+            "title": "Malaysia banks must compensate customers if unauthorised transactions stem from security failures",
+            "seendate": "20270101T053000Z",
+            "socialimage": "https://media.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Jan2027/Malaysia%20banks%20compensate%20customers%20unauthorised%20transactions.png?itok=NZ0arVgC",
+            "domain": "asiaone.com",
+            "language": "English",
+            "sourcecountry": "Singapore"
+          },
+          {
             "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/31/mediasas-the-nasi-lemak-of-medical-insurance-for-the-sandwich-generation",
             "url_mobile": "",
             "title": "MediAsas : the  nasi lemak  of medical insurance for the sandwich generation",
             "seendate": "20261231T090000Z",
             "socialimage": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/dea83e72-58d9-40c4-a721-7e01abe1855a-family-lifestyle-emelpic-311226.jpg",
             "domain": "freemalaysiatoday.com",
+            "language": "English",
+            "sourcecountry": "Malaysia"
+          },
+          {
+            "url": "https://www.therakyatpost.com/news/malaysia/2027/01/01/malaysia-rings-in-2027-with-fireworks-drones-and-new-rules-from-midnight/",
+            "url_mobile": "",
+            "title": "Malaysia Rings In 2027 With Fireworks , Drones , And New Rules From Midnight",
+            "seendate": "20270101T193000Z",
+            "socialimage": "https://www.therakyatpost.com/wp-content/uploads/2027/01/Untitled15.jpg",
+            "domain": "therakyatpost.com",
+            "language": "English",
+            "sourcecountry": "Malaysia"
+          },
+          {
+            "url": "https://www.thestar.com.my/business/business-news/2027/01/01/economy-roars-in-2026-but-bursa-stumbles",
+            "url_mobile": "",
+            "title": "Economy roars in 2026 , but Bursa stumbles",
+            "seendate": "20270101T010000Z",
+            "socialimage": "https://apicms.thestar.com.my/uploads/images/2027/01/01/4288321.jpeg",
+            "domain": "thestar.com.my",
             "language": "English",
             "sourcecountry": "Malaysia"
           },
@@ -964,28 +1044,28 @@
       }
     },
     "96h|\"Swiss franc\" (forex OR currency OR \"exchange rate\")": {
-      "fetched_at_utc": "2026-12-30T22:37:25.420008+00:00",
+      "fetched_at_utc": "2027-01-01T22:45:17.151086+00:00",
       "payload": {
         "articles": [
           {
-            "url": "https://www.money.pl/pieniadze/ile-kosztuje-frank-szwajcarski-kurs-franka-do-zlotego-pln-chf-28-12-2026-7366401485494752a.html",
+            "url": "https://www.money.pl/pieniadze/ile-kosztuje-frank-szwajcarski-kurs-franka-do-zlotego-pln-chf-31-12-2026-7367463339182496a.html",
             "url_mobile": "",
-            "title": "Ile kosztuje frank szwajcarski ? Kurs franka do z\u0142otego PLN / CHF 28 . 12 . 2026",
-            "seendate": "20261228T081500Z",
+            "title": "Ile kosztuje frank szwajcarski ? Kurs franka do z\u0142otego PLN / CHF 31 . 12 . 2026",
+            "seendate": "20261231T070000Z",
             "socialimage": "https://v.wpimg.pl/ZDdiMGFkdSUFCzt0aRB4MEZTby4vSXZmEUt3ZWlaY3ZUEWIhLwc_NgEZImkhGS80BR49aTYHdSUUAGIxd0Q-LRcZISY_RD8pBgwpaCRaOXRQDH4ha1w4JwFEeSR1XncmVFouanEKYiBTC30mIghscUYU",
             "domain": "money.pl",
             "language": "Polish",
             "sourcecountry": "Poland"
           },
           {
-            "url": "https://glavcom.ua/economics/personal-money/kurs-valjut-na-28-hrudnja-2026-skilki-koshtujut-dolar-jevro-i-zlotij-1165130.html",
-            "url_mobile": "https://glavcom.ua/amp/economics/personal-money/kurs-valjut-na-28-hrudnja-2026-skilki-koshtujut-dolar-jevro-i-zlotij-1165130.html",
-            "title": "\u041a\u0443\u0440\u0441 \u0432\u0430\u043b\u044e\u0442 \u043d\u0430 28 \u0433\u0440\u0443\u0434\u043d\u044f 2026 : \u0441\u043a\u0456\u043b\u044c\u043a\u0438 \u043a\u043e\u0448\u0442\u0443\u044e\u0442\u044c \u0434\u043e\u043b\u0430\u0440 , \u0454\u0432\u0440\u043e \u0456 \u0437\u043b\u043e\u0442\u0438\u0439",
-            "seendate": "20261228T110000Z",
-            "socialimage": "",
-            "domain": "glavcom.ua",
-            "language": "Ukrainian",
-            "sourcecountry": "Ukraine"
+            "url": "https://www.money.pl/pieniadze/ile-kosztuje-frank-szwajcarski-kurs-franka-do-zlotego-pln-chf-01-01-2027-7367816714045920a.html",
+            "url_mobile": "",
+            "title": "Ile kosztuje frank szwajcarski ? Kurs franka do z\u0142otego PLN / CHF 01 . 01 . 2027",
+            "seendate": "20270101T063000Z",
+            "socialimage": "https://v.wpimg.pl/ZDdiMGFkdSUFCzt0aRB4MEZTby4vSXZmEUt3ZWlaY3ZUEWIhLwc_NgEZImkhGS80BR49aTYHdSUUAGIxd0Q-LRcZISY_RD8pBgwpaCRaOXRQDH4ha1w4JwFEeSR1XncmVFouanEKYiBTC30mIghscUYU",
+            "domain": "money.pl",
+            "language": "Polish",
+            "sourcecountry": "Poland"
           },
           {
             "url": "https://econotimes.com/Dollar-Reaches-162-91-Yen-Its-Highest-Level-Since-Late-July-1790335",
@@ -998,16 +1078,6 @@
             "sourcecountry": "United States"
           },
           {
-            "url": "https://www.stiripesurse.ro/euro-trades-at-ron-53484_3947712",
-            "url_mobile": "",
-            "title": "Euro trades at RON 5 . 3484",
-            "seendate": "20261228T161500Z",
-            "socialimage": "https://www.stiripesurse.ro/media/images/202505/1600x900/media-174661003228105400.webp",
-            "domain": "stiripesurse.ro",
-            "language": "English",
-            "sourcecountry": "Romania"
-          },
-          {
             "url": "https://www.stiripesurse.ro/euro-trades-at-ron-53491_3947926",
             "url_mobile": "",
             "title": "Euro trades at RON 5 . 3491",
@@ -1018,14 +1088,44 @@
             "sourcecountry": "Romania"
           },
           {
-            "url": "https://al-sharq.com/article/28/12/2026/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A-213",
+            "url": "https://glavcom.ua/economics/personal-money/kurs-valjut-na-1-sichnja-2027-skilki-koshtujut-dolar-jevro-i-zlotij-1166196.html",
+            "url_mobile": "https://glavcom.ua/amp/economics/personal-money/kurs-valjut-na-1-sichnja-2027-skilki-koshtujut-dolar-jevro-i-zlotij-1166196.html",
+            "title": "\u041a\u0443\u0440\u0441 \u0432\u0430\u043b\u044e\u0442 \u043d\u0430 1 \u0441\u0456\u0447\u043d\u044f 2027 : \u0441\u043a\u0456\u043b\u044c\u043a\u0438 \u043a\u043e\u0448\u0442\u0443\u044e\u0442\u044c \u0434\u043e\u043b\u0430\u0440 , \u0454\u0432\u0440\u043e \u0456 \u0437\u043b\u043e\u0442\u0438\u0439",
+            "seendate": "20270101T094500Z",
+            "socialimage": "",
+            "domain": "glavcom.ua",
+            "language": "Ukrainian",
+            "sourcecountry": "Ukraine"
+          },
+          {
+            "url": "https://www.finanzen.ch/nachrichten/devisen/snb-hat-im-dritten-quartal-wieder-devisen-verkauft-1036857058",
             "url_mobile": "",
-            "title": "\u202b \u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0639\u0645\u0644\u0627\u062a \u0645\u0642\u0627\u0628\u0644 \u0627\u0644\u0631\u064a\u0627\u0644 \u0627\u0644\u0642\u0637\u0631\u064a",
-            "seendate": "20261228T073000Z",
-            "socialimage": "https://al-sharq.com/get/maximage/20240810_1723302560-400.jpg?t=1723302560",
-            "domain": "al-sharq.com",
-            "language": "Arabic",
-            "sourcecountry": "Qatar"
+            "title": "SNB hat im dritten Quartal wieder Devisen verkauft",
+            "seendate": "20261231T091500Z",
+            "socialimage": "https://images.finanzen.ch/images/content/blob/own-20-1795698826701-6pgwqtkg4-660x303__HqLSizpAREQM_660x303.jpg",
+            "domain": "finanzen.ch",
+            "language": "German",
+            "sourcecountry": "Switzerland"
+          },
+          {
+            "url": "https://www.finanzen.ch/nachrichten/devisen/schweizerische-nationalbank-aktie-snb-verkauft-erstmals-seit-ende-2025-wieder-devisen-1036857058",
+            "url_mobile": "",
+            "title": "Schweizerische Nationalbank - Aktie : SNB verkauft erstmals seit Ende 2025 wieder Devisen",
+            "seendate": "20261231T094500Z",
+            "socialimage": "https://images.finanzen.ch/images/content/blob/own-20-1795698826701-6pgwqtkg4-660x303__HqLSizpAREQM_660x303.jpg",
+            "domain": "finanzen.ch",
+            "language": "German",
+            "sourcecountry": "Switzerland"
+          },
+          {
+            "url": "https://www.moneycab.com/finanz/snb-hat-im-dritten-quartal-wieder-devisen-verkauft/",
+            "url_mobile": "https://www.moneycab.com/finanz/snb-hat-im-dritten-quartal-wieder-devisen-verkauft/amp/",
+            "title": "SNB hat im dritten Quartal wieder Devisen verkauft",
+            "seendate": "20261231T111500Z",
+            "socialimage": "https://www.moneycab.com/wp-content/uploads/2019/06/190607_ps_10.jpg",
+            "domain": "moneycab.com",
+            "language": "German",
+            "sourcecountry": "Switzerland"
           },
           {
             "url": "https://www.pb.pl/dolar-konczy-2026-r-najmocniejszym-wzrostem-od-dwoch-lat-inwestorzy-licza-na-dalsze-umocnienie-1272866",
@@ -1038,16 +1138,6 @@
             "sourcecountry": "Poland"
           },
           {
-            "url": "https://net.hr/webcafe/kvizovi/kviz-euro-i-dolar-svi-znaju-ali-mozes-li-prepoznati-i-ostale-svjetske-valute-po-oznaci-8dcd9bf5-fdfb-11f1-96ed-9600040c8f8e",
-            "url_mobile": "https://net.hr/webcafe/kvizovi/kviz-euro-i-dolar-svi-znaju-ali-mozes-li-prepoznati-i-ostale-svjetske-valute-po-oznaci-8dcd9bf5-fdfb-11f1-96ed-9600040c8f8e/amp.html",
-            "title": " [ KVIZ ] Euro i dolar svi znaju , ali mo\u017ee\u0161 li prepoznati i ostale svjetske valute po oznaci ? ",
-            "seendate": "20261228T064500Z",
-            "socialimage": "https://net.hr/media/2026/12/22/1659549/H-5a493bf9-e900-4c18-a0f5-09fd6c28f6bc-1200.webp",
-            "domain": "net.hr",
-            "language": "Bosnian",
-            "sourcecountry": "Croatia"
-          },
-          {
             "url": "https://www.rsi.ch/info/economia/Verso-un-franco-forte-anche-nel-2027-soprattutto-contro-il-dollaro--4349851.html",
             "url_mobile": "",
             "title": "Verso un franco forte anche nel 2027 , soprattutto contro il dollaro",
@@ -1058,14 +1148,14 @@
             "sourcecountry": "Switzerland"
           },
           {
-            "url": "https://en.dailypakistan.com.pk/28-Dec-2026/us-dollar-euro-and-pound-rates-in-pakistan-currency-market-update-28-december-2026",
-            "url_mobile": "",
-            "title": "US Dollar , Euro and Pound Rates in Pakistan : Currency Market Update",
-            "seendate": "20261228T063000Z",
-            "socialimage": "https://en.dailypakistan.com.pk/wp-content/uploads/2024/08/today-currency-rates-in-pakistan-rupee-to-us-dollar-euro-pound-dirham-riyal-26-august-2024-1724643528-6895.jpg",
-            "domain": "en.dailypakistan.com.pk",
-            "language": "English",
-            "sourcecountry": "Pakistan"
+            "url": "https://www.inewsgr.com/239/dolario-pros-tin-kalyteri-chronia-apo-to-2015-me-kerdi-9.htm",
+            "url_mobile": "https://www.inewsgr.com/239/dolario-pros-tin-kalyteri-chronia-apo-to-2015-me-kerdi-9.htm.amp",
+            "title": "\u0394\u03bf\u03bb\u03ac\u03c1\u03b9\u03bf : \u03a0\u03c1\u03bf\u03c2 \u03c4\u03b7\u03bd \u03ba\u03b1\u03bb\u03cd\u03c4\u03b5\u03c1\u03b7 \u03c7\u03c1\u03bf\u03bd\u03b9\u03ac \u03b1\u03c0\u03cc \u03c4\u03bf 2015 \u03bc\u03b5 \u03ba\u03ad\u03c1\u03b4\u03b7 9 % ",
+            "seendate": "20261231T194500Z",
+            "socialimage": "",
+            "domain": "inewsgr.com",
+            "language": "Greek",
+            "sourcecountry": "Greece"
           },
           {
             "url": "https://en.dailypakistan.com.pk/29-Dec-2026/us-dollar-euro-and-pound-rates-in-pakistan-currency-market-update-29-december-2026",
@@ -1076,34 +1166,14 @@
             "domain": "en.dailypakistan.com.pk",
             "language": "English",
             "sourcecountry": "Pakistan"
-          },
-          {
-            "url": "https://forsal.pl/finanse/waluty/artykuly/11422505,cena-euro-dolara-i-franka-kursy-walut-28122026.html",
-            "url_mobile": "",
-            "title": "Cena euro , dolara i franka . Kursy walut 28 . 12 . 2026",
-            "seendate": "20261228T133000Z",
-            "socialimage": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLWZvcnNhbC5pbm/Nkbi5wbC9mb3JzYWwvZG9jdW1lbnRzL0ZPQjAwMDAwMDAwMDAwMDc3/MzczNDQvZmlsZXMvY2VuYS1ldXJvLWRvbGFyYS1pLWZyYW5rYS1rdX/JzeS13YWx1dC0yODEyMjAyNi0zOTM2ODUzMi5qcGciLCJ3IjozODQwfQ",
-            "domain": "forsal.pl",
-            "language": "Polish",
-            "sourcecountry": "Poland"
           }
         ]
       }
     },
     "96h|\"Swiss National Bank\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-30T22:37:42.032871+00:00",
+      "fetched_at_utc": "2027-01-01T22:45:53.713693+00:00",
       "payload": {
         "articles": [
-          {
-            "url": "https://www.swissinfo.ch/eng/swiss-economy/trump-hits-out-at-switzerland-for-its-key-interest-rate-of-zero/92604144",
-            "url_mobile": "",
-            "title": "Trump hits out at Switzerland for its key interest rate of zero",
-            "seendate": "20261228T121500Z",
-            "socialimage": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/700813505_highres.jpg?ver=1bad03e8&fit=1200,800",
-            "domain": "swissinfo.ch",
-            "language": "English",
-            "sourcecountry": "Switzerland"
-          },
           {
             "url": "https://www.thelocal.ch/20261229/whats-the-outlook-for-swiss-economy-in-2027",
             "url_mobile": "",
@@ -1115,12 +1185,52 @@
             "sourcecountry": "Switzerland"
           },
           {
-            "url": "https://www.bilanz.ch/konjunktur/schweiz-2027-ausblick-auf-hypotheken-gold-und-bitcoin/z0gx2v3",
+            "url": "https://www.finanzen.ch/nachrichten/devisen/snb-hat-im-dritten-quartal-wieder-devisen-verkauft-1036857058",
             "url_mobile": "",
-            "title": "Schweiz 2027 : Ausblick auf Hypotheken , Gold und Bitcoin",
-            "seendate": "20261228T100000Z",
-            "socialimage": "https://img.bilanz.ch/1/61Ak9lGaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iMDBkYWU4Ni0xODQzLTQwZTAtYmQ0Yy05NzVhMTMwM2Q0ZjkuanBlZ5KTDM0DwM0CgZMFzQSwzQJ23gACoTAHoTEE",
-            "domain": "bilanz.ch",
+            "title": "SNB hat im dritten Quartal wieder Devisen verkauft",
+            "seendate": "20261231T091500Z",
+            "socialimage": "https://images.finanzen.ch/images/content/blob/own-20-1795698826701-6pgwqtkg4-660x303__HqLSizpAREQM_660x303.jpg",
+            "domain": "finanzen.ch",
+            "language": "German",
+            "sourcecountry": "Switzerland"
+          },
+          {
+            "url": "https://www.finanzen.ch/nachrichten/devisen/schweizerische-nationalbank-aktie-snb-verkauft-erstmals-seit-ende-2025-wieder-devisen-1036857058",
+            "url_mobile": "",
+            "title": "Schweizerische Nationalbank - Aktie : SNB verkauft erstmals seit Ende 2025 wieder Devisen",
+            "seendate": "20261231T094500Z",
+            "socialimage": "https://images.finanzen.ch/images/content/blob/own-20-1795698826701-6pgwqtkg4-660x303__HqLSizpAREQM_660x303.jpg",
+            "domain": "finanzen.ch",
+            "language": "German",
+            "sourcecountry": "Switzerland"
+          },
+          {
+            "url": "https://www.finanzen.ch/nachrichten/devisen/snb-hat-im-dritten-quartal-wieder-devisen-verkauft-1036857054",
+            "url_mobile": "",
+            "title": "SNB hat im dritten Quartal wieder Devisen verkauft",
+            "seendate": "20261231T091500Z",
+            "socialimage": "https://images.finanzen.ch/images/content/blob/own-20-1795698817131-rcsbeeocf-660x303__HzdQhijC17Fx_660x303.jpg",
+            "domain": "finanzen.ch",
+            "language": "German",
+            "sourcecountry": "Switzerland"
+          },
+          {
+            "url": "https://www.fuw.ch/snb-devisenverkauf-von-13-mio-franken-im-dritten-quartal-603672257170",
+            "url_mobile": "",
+            "title": "SNB : Devisenverkauf von 13 Mio . Franken im dritten Quartal",
+            "seendate": "20261231T130000Z",
+            "socialimage": "",
+            "domain": "fuw.ch",
+            "language": "German",
+            "sourcecountry": "Switzerland"
+          },
+          {
+            "url": "https://www.moneycab.com/finanz/snb-hat-im-dritten-quartal-wieder-devisen-verkauft/",
+            "url_mobile": "https://www.moneycab.com/finanz/snb-hat-im-dritten-quartal-wieder-devisen-verkauft/amp/",
+            "title": "SNB hat im dritten Quartal wieder Devisen verkauft",
+            "seendate": "20261231T111500Z",
+            "socialimage": "https://www.moneycab.com/wp-content/uploads/2019/06/190607_ps_10.jpg",
+            "domain": "moneycab.com",
             "language": "German",
             "sourcecountry": "Switzerland"
           }
@@ -1128,7 +1238,7 @@
       }
     },
     "7d|(\"Switzerland inflation\" OR \"Swiss growth\" OR \"Switzerland GDP\")": {
-      "fetched_at_utc": "2026-12-31T22:19:58.085243+00:00",
+      "fetched_at_utc": "2027-01-01T22:46:32.747815+00:00",
       "payload": {
         "articles": [
           {
@@ -1272,7 +1382,7 @@
       }
     },
     "96h|\"Reserve Bank of Australia\" (rates OR inflation OR policy OR economy)": {
-      "fetched_at_utc": "2026-12-31T22:14:27.110523+00:00",
+      "fetched_at_utc": "2027-01-01T22:38:55.399092+00:00",
       "payload": {
         "articles": [
           {
@@ -1292,6 +1402,16 @@
             "seendate": "20261230T190000Z",
             "socialimage": "https://static.ffx.io/images/$zoom_0.4314%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_157%2C$y_92/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/eb43699e9c1c2cbef38b04c59b49220ecd004b2c",
             "domain": "afr.com",
+            "language": "English",
+            "sourcecountry": "Australia"
+          },
+          {
+            "url": "https://www.sbs.com.au/news/article/how-will-australias-economy-land-in-2027-is-recession-next/ordkuzp2b",
+            "url_mobile": "",
+            "title": "The big economic question hanging over Australia in 2027",
+            "seendate": "20270101T210000Z",
+            "socialimage": "https://sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/57/96/8040a7bf47bb9bacec5aba580bba/australia-economy-recession-header-16x9.jpg",
+            "domain": "sbs.com.au",
             "language": "English",
             "sourcecountry": "Australia"
           },
@@ -1334,22 +1454,12 @@
             "domain": "theadviser.com.au",
             "language": "English",
             "sourcecountry": "Australia"
-          },
-          {
-            "url": "https://www.ibtimes.com.au/asx-closed-boxing-day-trading-reopens-tuesday-1882057",
-            "url_mobile": "",
-            "title": "Is the ASX Closed Today ? Boxing Day Holiday Shuts Australian Stock Market as Asian Shares Slide on Monday",
-            "seendate": "20261228T041500Z",
-            "socialimage": "https://d.ibtimes.com.au/en/full/1895874/asx.png",
-            "domain": "ibtimes.com.au",
-            "language": "English",
-            "sourcecountry": "Australia"
           }
         ]
       }
     },
     "7d|(\"Malaysia inflation\" OR \"Malaysia growth\" OR \"Malaysia GDP\")": {
-      "fetched_at_utc": "2026-12-31T22:17:12.650415+00:00",
+      "fetched_at_utc": "2027-01-01T22:43:50.604899+00:00",
       "payload": {
         "articles": [
           {
@@ -1376,7 +1486,7 @@
       }
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:bankofengland.co.uk": {
-      "fetched_at_utc": "2026-12-30T22:30:53.067307+00:00",
+      "fetched_at_utc": "2027-01-01T22:37:39.327267+00:00",
       "payload": {}
     },
     "96h|\"Federal Reserve\" (rates OR inflation OR policy OR economy)": {
@@ -1634,7 +1744,7 @@
       }
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:ecb.europa.eu": {
-      "fetched_at_utc": "2026-12-31T22:10:36.313012+00:00",
+      "fetched_at_utc": "2027-01-01T22:34:42.432440+00:00",
       "payload": {
         "articles": [
           {
@@ -1655,7 +1765,7 @@
       "payload": {}
     },
     "7d|(inflation OR \"monetary policy\" OR \"interest rate\" OR economy) domainis:financialmarkets.bnm.gov.my": {
-      "fetched_at_utc": "2026-12-31T22:17:36.992052+00:00",
+      "fetched_at_utc": "2027-01-01T22:44:06.524759+00:00",
       "payload": {}
     },
     "7d|(\"Japan inflation\" OR \"Japan wages\" OR \"Japan GDP\")": {
